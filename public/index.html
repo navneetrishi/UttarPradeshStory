@@ -1,10 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Uttar Pradesh Story · every UP story, every day</title>
-<meta name="description" content="Every story from all 75 districts of Uttar Pradesh, the top national headlines, and good news from UP.">
+<title>Uttar Pradesh Story · उत्तर प्रदेश की हर खबर</title>
+<meta name="description" content="उत्तर प्रदेश के सभी 75 जिलों की हर खबर, देश की बड़ी खबरें और यूपी की अच्छी खबरें। Every story from all 75 districts of Uttar Pradesh.">
+<link rel="canonical" href="https://www.uttarpradeshstory.com/">
+<meta property="og:site_name" content="Uttar Pradesh Story">
+<meta property="og:title" content="Uttar Pradesh Story · उत्तर प्रदेश की हर खबर">
+<meta property="og:description" content="उत्तर प्रदेश के सभी 75 जिलों की हर खबर, देश की बड़ी खबरें और यूपी की अच्छी खबरें।">
+<meta property="og:url" content="https://www.uttarpradeshstory.com/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1514907351870-bd69558b9f20?auto=format&fit=crop&w=1200&h=630&q=80">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
@@ -134,6 +142,7 @@ async function load(force){
  catch{if(l===lang&&!up.length)$('feed').innerHTML=`<li class="empty">${esc(t('fail'))}</li>`;}
 }
 onLangChange(()=>{up=[];data=null;filter='All';render();load();});
+try{const q0=new URLSearchParams(location.search).get('q');if(q0){query=q0;$('q').value=q0}}catch{}
 applyText();render();load();
 // The news refreshes every 6 hours; an open page picks it up without a reload.
 setInterval(()=>load(true),6*60*60*1000);

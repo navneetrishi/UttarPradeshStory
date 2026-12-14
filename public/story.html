@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -87,14 +87,14 @@ function show(){
  const pool=(data.up||[]).filter(x=>x.id!==id);
  const same=s&&s.division?pool.filter(x=>x.division===s.division):[];
  const rel=(same.length>=3?same:[...same,...(s&&s.positive?(data.positive||[]).filter(x=>x.id!==id):[]),...pool]).filter((x,i,a)=>a.findIndex(y=>y.id===x.id)===i).slice(0,6);
- $('relh').textContent=s&&same.length?`${t('moreFrom')} ${lang==='hi'?(s.divisionHi||s.division):s.division}`:t('top');
+ $('relh').textContent=s&&same.length?t('moreFrom').replace('{d}',lang==='hi'?(s.divisionHi||s.division):s.division):t('top');
  $('rel').innerHTML=rel.map(card).join('');
  $('relband').hidden=!rel.length;
  const used=new Set(rel.map(x=>x.id));
  const latest=pool.filter(x=>!used.has(x.id)).slice(0,10);
  $('latest').innerHTML=latest.map(x=>`<li><a class="ph" href="${href(x)}"><div class="d">${esc(dn(x))}<small>${esc(ago(x.time))}</small></div><div><h3>${esc(x.title)}</h3></div>${photo(x)}</a></li>`).join('');
  $('latestband').hidden=!latest.length;
- $('back').href=lang==='hi'?'/?lang=hi':'/';
+ $('back').href='/?lang='+lang;
  const tk=(data.up||[]).slice(0,8).map(x=>`${dn(x)}: ${x.title}`).join('   ·   ');
  $('tick').textContent=tk?tk+'   ·   '+tk:'';
 }
@@ -104,7 +104,7 @@ async function load(){
 }
 // The story id is the same in both languages only for stories both editions carry; otherwise the related list still works.
 onLangChange(load);
-$('sf').addEventListener('submit',e=>{e.preventDefault();const q=$('q').value.trim();location.href='/'+(lang==='hi'?'?lang=hi':'')+(q?'#up':'');});
+$('sf').addEventListener('submit',e=>{e.preventDefault();const q=$('q').value.trim();location.href='/?lang='+lang+(q?'&q='+encodeURIComponent(q):'')+'#up';});
 applyText();load();
 }
 </script>

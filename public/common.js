@@ -6,22 +6,23 @@ const T={
   loadingLead:"Loading today's top story…",pics:'Aaj ki badi tasveer',picsSub:"Today's stories in pictures",upH:'Har khabar Uttar Pradesh ki',more:'Show more UP stories',
   natH:'Desh ki badi khabrein',natSub:'Top national',posH:'Achhi Khabar · Good news from UP',posSub:'People, villages and towns doing well',
   about:'Every story from all 75 districts, the national news that matters, and the good news from home.',sections:'Sections',national:'National',
-  credit:'Headlines link to the original publishers. Photos marked representative are from Unsplash (Frank Holleman, Julian Yu, Manas Aggarwal, Gautam Krishnan, Jagamohan Senapati).',
-  all:'All',good:'Achhi khabar',rep:'Representative photo',updated:'Updated',noMatch:'No stories match. Try another division or clear the search.',loading:'Loading the latest stories…',
-  fail:'Could not load the news right now. Please refresh in a minute.',posEmpty:'Good news from UP will appear here.',min:' min ago',hr:' hr ago',day:' d ago',toggle:'हिंदी',locale:'en-IN',
-  readFull:'Read the full story at',readFullNoSrc:'Read the full story',moreFrom:'More from',latest:'Latest from Uttar Pradesh',notFound:'This story has moved out of the latest news.',back:'See all of today’s stories',goodH:'More good news',top:'Top stories'},
+  credit:'Each story here is a short summary with a link to the original publisher for the full article. Photos marked representative are from Unsplash (Frank Holleman, Julian Yu, Manas Aggarwal, Gautam Krishnan, Jagamohan Senapati).',
+  all:'All',good:'Achhi khabar',rep:'Representative photo',updated:'Updated',noMatch:'No stories match. Try another area or clear the search.',loading:'Loading the latest stories…',
+  fail:'Could not load the news right now. Please refresh in a minute.',posEmpty:'Good news from UP will appear here.',min:' min ago',hr:' hr ago',day:' days ago',toggle:'हिंदी',locale:'en-IN',
+  readFull:'Read the full story at',readFullNoSrc:'Read the full story',moreFrom:'More from {d}',latest:'Latest from Uttar Pradesh',notFound:'This story has moved out of the latest news.',back:'See all of today’s stories',goodH:'More good news',top:'Top stories'},
  hi:{live:'लाइव',tagline:'सभी 75 जिलों की हर खबर',searchPh:'जिला या खबर खोजें',search:'खोजें',navUp:'उत्तर प्रदेश',navNat:'देश',navPos:'अच्छी खबर',
   loadingLead:'आज की बड़ी खबर लोड हो रही है…',pics:'आज की बड़ी तस्वीर',picsSub:'तस्वीरों में आज की खबरें',upH:'उत्तर प्रदेश की हर खबर',more:'यूपी की और खबरें',
   natH:'देश की बड़ी खबरें',natSub:'राष्ट्रीय',posH:'अच्छी खबर · यूपी से',posSub:'लोग, गांव और शहर जो आगे बढ़ रहे हैं',
   about:'सभी 75 जिलों की हर खबर, देश की जरूरी खबरें और घर से अच्छी खबरें।',sections:'सेक्शन',national:'देश',
-  credit:'शीर्षक मूल प्रकाशकों से जुड़े हैं। प्रतीकात्मक तस्वीरें Unsplash से (Frank Holleman, Julian Yu, Manas Aggarwal, Gautam Krishnan, Jagamohan Senapati)।',
-  all:'सभी',good:'अच्छी खबर',rep:'प्रतीकात्मक तस्वीर',updated:'अपडेट',noMatch:'कोई खबर नहीं मिली। दूसरा मंडल चुनें या खोज हटाएं।',loading:'ताज़ा खबरें लोड हो रही हैं…',
+  credit:'यहां हर खबर का संक्षिप्त सार है, पूरी खबर के लिए मूल प्रकाशक का लिंक दिया गया है। प्रतीकात्मक तस्वीरें Unsplash से (Frank Holleman, Julian Yu, Manas Aggarwal, Gautam Krishnan, Jagamohan Senapati)।',
+  all:'सभी',good:'अच्छी खबर',rep:'प्रतीकात्मक तस्वीर',updated:'अपडेट',noMatch:'कोई खबर नहीं मिली। दूसरा क्षेत्र चुनें या खोज हटाएं।',loading:'ताज़ा खबरें लोड हो रही हैं…',
   fail:'अभी खबरें लोड नहीं हो सकीं। कृपया एक मिनट बाद रिफ्रेश करें।',posEmpty:'यूपी की अच्छी खबरें यहां दिखेंगी।',min:' मिनट पहले',hr:' घंटे पहले',day:' दिन पहले',toggle:'English',locale:'hi-IN',
-  readFull:'पूरी खबर पढ़ें:',readFullNoSrc:'पूरी खबर पढ़ें',moreFrom:'और खबरें:',latest:'उत्तर प्रदेश की ताज़ा खबरें',notFound:'यह खबर अब ताज़ा खबरों में नहीं है।',back:'आज की सभी खबरें देखें',goodH:'और अच्छी खबरें',top:'मुख्य खबरें'}
+  readFull:'पूरी खबर पढ़ें:',readFullNoSrc:'पूरी खबर पढ़ें',moreFrom:'{d} की और खबरें',latest:'उत्तर प्रदेश की ताज़ा खबरें',notFound:'यह खबर अब ताज़ा खबरों में नहीं है।',back:'आज की सभी खबरें देखें',goodH:'और अच्छी खबरें',top:'मुख्य खबरें'}
 };
-let lang='en';
-try{lang=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ups-lang')||'en'}catch{}
-if(lang!=='hi')lang='en';
+let lang='hi';
+try{lang=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ups-lang')||'hi'}catch{}
+// Hindi is the default until a reader switches; their choice is remembered.
+if(lang!=='en')lang='hi';
 const t=k=>T[lang][k]??T.en[k];
 const ago=v=>{if(!v)return'';const m=Math.max(1,Math.round((Date.now()-new Date(v))/60000));return m<60?m+t('min'):m<1440?Math.round(m/60)+t('hr'):Math.round(m/1440)+t('day')};
 const dn=s=>lang==='hi'?(s.districtHi||s.district):s.district;
@@ -43,7 +44,9 @@ const stockImg=s=>`<img src="${stockFor(s)}" alt="" data-stock="1" referrerpolic
 // A story's own photo, or a representative one with a label.
 const photo=s=>s.image?img(s.image,s.title).replace('<img',`<img data-div="${esc(s.division||'')}"`):`<figure class="th">${stockImg(s)}<figcaption>${esc(t('rep'))}</figcaption></figure>`;
 // A photo that fails to load: the hero falls back to the cover photo, own photos swap to a representative one.
-document.addEventListener('error',e=>{const el=e.target;if(el.tagName!=='IMG')return;
+// Only story photos (not the logo or other page images) are swapped or removed.
+const isStory=el=>el.tagName==='IMG'&&!!el.closest('.feed,.pc,.big,.pic-grid,.hero-ph,.hero');
+document.addEventListener('error',e=>{const el=e.target;if(!isStory(el))return;
  if(el.classList.contains('ph')||el.classList.contains('bg')){el.remove();return}
  const g=el.closest('.pic-grid a');if(g){g.remove();return}
  if(el.dataset.stock){(el.closest('figure')||el).remove();return}
@@ -58,17 +61,17 @@ function applyText(){
  $('today').textContent=new Date().toLocaleDateString(t('locale'),{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 }
 // A link to a story's own page on this site.
-const href=s=>`story?id=${encodeURIComponent(s.id||'')}${lang==='hi'?'&lang=hi':''}`;
+const href=s=>`/story?id=${encodeURIComponent(s.id||'')}&lang=${lang}`;
 function onLangChange(cb){
  $('lang').addEventListener('click',()=>{
   lang=lang==='hi'?'en':'hi';
   try{localStorage.setItem('ups-lang',lang)}catch{}
-  try{const u=new URL(location.href);if(lang==='hi')u.searchParams.set('lang','hi');else u.searchParams.delete('lang');history.replaceState(null,'',u)}catch{}
+  try{const u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState(null,'',u)}catch{}
   applyText();cb();
  });
 }
 // Backup for blur: a story photo that turns out narrower than 600 px is swapped for a sharp representative one.
-document.addEventListener('load',e=>{const el=e.target;if(el.tagName!=='IMG'||el.dataset.stock||el.classList.contains('bg'))return;
+document.addEventListener('load',e=>{const el=e.target;if(!isStory(el)||el.dataset.stock||el.classList.contains('bg'))return;
  if(el.naturalWidth&&el.naturalWidth<600){
   if(el.classList.contains('ph')){el.remove();return}
   const g=el.closest('.pic-grid a');if(g){g.remove();return}

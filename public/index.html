@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uttar Pradesh Story · every UP story, every day</title>
+<meta name="description" content="Every story from all 75 districts of Uttar Pradesh, the top national headlines, and good news from UP.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#140c19);--ink:light-dark(#1d1222,#f3ecf5);--mute:light-dark(#5d4f63,#b7a8bd);
+--jam:#3b1749;--jam2:light-dark(#f4eef6,#21142a);--mari:#ff9a1a;--teal:light-dark(#0b6f6c,#3cc3bb);--tealbg:light-dark(#0b6f6c,#0a3d3b);
+--rule:light-dark(#e6dde9,#33233c);--card:light-dark(#ffffff,#1b1121)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}a:hover h3,a:hover h2{text-decoration:underline;text-decoration-color:var(--mari);text-decoration-thickness:3px}
+h1,h2,h3{font-family:"Rozha One",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw)}
+button,input,select{font:inherit}
+:focus-visible{outline:3px solid var(--mari);outline-offset:2px}
+
+/* top strip */
+.strip{background:var(--jam);color:#f6e9fa;font-size:14px}
+.strip .wrap{display:flex;gap:16px;align-items:center;min-height:38px}
+.live{background:var(--mari);color:#2a1004;font-weight:800;padding:2px 10px;border-radius:3px;flex:none}
+.tick{overflow:hidden;white-space:nowrap;flex:1;mask-image:linear-gradient(90deg,#000 90%,transparent)}
+.tick span{display:inline-block;animation:run 60s linear infinite;padding-left:20px}
+@keyframes run{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.tick span{animation:none}}
+.date{flex:none;opacity:.8}
+@media(max-width:600px){.date{display:none}}
+
+/* masthead */
+header{background:var(--jam);color:#fff;border-top:1px solid #ffffff22}
+.mast{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding-block:18px 10px;flex-wrap:wrap}
+.logo{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap}
+.logo img{display:block;height:clamp(56px,8vw,84px);width:auto}
+.logo b{font-family:"Rozha One",serif;font-weight:400;font-size:clamp(38px,6vw,56px);line-height:1;color:#fff}
+.logo b i{font-style:normal;color:var(--mari)}
+.logo small{font-size:15px;color:#d9c6df}
+.search{display:flex;background:#ffffff18;border-radius:999px;padding:4px 4px 4px 16px;align-items:center;width:min(320px,100%)}
+.search input{background:none;border:0;color:#fff;font-size:16px;flex:1;height:40px;outline:none}
+.search input::placeholder{color:#cbb6d2}
+.search button{background:var(--mari);border:0;border-radius:999px;height:40px;padding:0 16px;font-weight:800;color:#2a1004;cursor:pointer}
+nav{display:flex;gap:4px;overflow-x:auto;padding-bottom:0}
+nav a{flex:none;padding:12px 14px;font-weight:600;color:#e9dcee;border-bottom:4px solid transparent}
+nav a.on,nav a:hover{color:#fff;border-color:var(--mari)}
+
+/* hero */
+.hero{position:relative;background:#2b0f37;color:#fff;overflow:hidden}
+.hero svg{display:block;width:100%;height:clamp(300px,46vw,520px)}
+.lead{position:absolute;inset:auto 0 0 0}
+.lead .wrap{padding-bottom:clamp(18px,3vw,36px)}
+.lead a{display:block;max-width:720px;background:#1a0822e6;padding:clamp(16px,2.4vw,28px);border-left:6px solid var(--mari)}
+.kick{font-weight:800;font-size:14px;color:var(--mari)}
+.lead h1{font-size:clamp(28px,4.2vw,50px);margin:6px 0 10px;color:#fff}
+.lead p{margin:0;color:#e5d6ea;max-width:60ch}
+.meta{font-size:14px;color:var(--mute)}
+.lead .meta{color:#c9b5d0;margin-top:10px}
+
+/* main grid */
+.main{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);padding-block:clamp(28px,4vw,52px)}
+@media(max-width:860px){.main{grid-template-columns:minmax(0,1fr)}}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:3px solid var(--ink);padding-bottom:8px;margin-bottom:14px;flex-wrap:wrap}
+.sec-h h2{font-size:clamp(28px,3.4vw,38px)}
+.sec-h span{color:var(--mute);font-size:15px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:8px}
+.chips button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer;font-weight:600}
+.chips button[aria-pressed=true]{background:var(--jam);border-color:var(--jam);color:#fff}
+:root[data-theme=dark] .chips button[aria-pressed=true]{background:var(--mari);border-color:var(--mari);color:#2a1004}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .chips button[aria-pressed=true]{background:var(--mari);border-color:var(--mari);color:#2a1004}}
+.feed{list-style:none;margin:0;padding:0}
+.feed li{border-bottom:1px solid var(--rule)}
+.feed a{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:16px 0}
+.feed .d{font-weight:800;color:var(--jam);font-size:14px;line-height:1.3}
+:root[data-theme=dark] .feed .d{color:var(--mari)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .feed .d{color:var(--mari)}}
+.feed .d small{display:block;font-weight:400;color:var(--mute)}
+.feed h3{font-size:clamp(20px,2.1vw,24px);margin-bottom:4px}
+.feed p{margin:0;color:var(--mute);font-size:16px}
+.feed .top h3{font-size:clamp(24px,2.8vw,32px)}
+.tag{display:inline-block;font-size:13px;font-weight:800;padding:1px 8px;border-radius:3px;background:var(--mari);color:#2a1004;margin-right:6px;vertical-align:2px}
+.tag.g{background:var(--teal);color:#fff}
+@media(max-width:520px){.feed a{grid-template-columns:minmax(0,1fr);gap:4px}.feed .d small{display:inline;margin-left:6px}}
+.empty{padding:28px 0;color:var(--mute)}
+.more{margin-top:16px;min-height:44px;padding:0 22px;border:2px solid var(--ink);background:none;color:var(--ink);font-weight:800;border-radius:999px;cursor:pointer}
+
+/* national rail */
+aside{display:flex;flex-direction:column;gap:clamp(28px,3vw,40px)}
+.nat{list-style:none;margin:0;padding:0;counter-reset:n}
+.nat li{border-bottom:1px solid var(--rule)}
+.nat a{display:grid;grid-template-columns:40px minmax(0,1fr);gap:10px;padding:12px 0}
+.nat a::before{counter-increment:n;content:counter(n);font-family:"Rozha One",serif;font-size:30px;line-height:1;color:var(--mari)}
+.nat h3{font-size:19px}
+.nat .meta{margin-top:4px}
+
+/* division bars */
+.bars{display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 34px;gap:10px;align-items:center;font-size:15px;background:none;border:0;color:var(--ink);padding:4px 0;cursor:pointer;text-align:left;min-height:36px}
+.bar i{display:block;height:14px;background:var(--jam);border-radius:0 3px 3px 0}
+:root[data-theme=dark] .bar i{background:var(--mari)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .bar i{background:var(--mari)}}
+.bar b{text-align:right}
+
+/* positive band */
+.pos{background:var(--tealbg);color:#fff;padding-block:clamp(32px,5vw,64px)}
+.pos .sec-h{border-color:#ffffffaa}
+.pos .sec-h span{color:#d3f1ee}
+.pos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(16px,2vw,28px)}
+.pc{display:flex;flex-direction:column;gap:10px}
+.pc svg{width:100%;height:auto;border-radius:4px;display:block}
+.pc h3{font-size:clamp(21px,2.2vw,25px);color:#fff}
+.pc p{margin:0;color:#d3f1ee;font-size:16px}
+.pc .meta{color:#a9e0da}
+.pos .big{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center;margin-bottom:clamp(26px,3vw,40px)}
+.pos .big h3{font-size:clamp(28px,3.6vw,44px)}
+@media(max-width:760px){.pos .big{grid-template-columns:minmax(0,1fr)}}
+
+/* footer */
+footer{background:var(--jam);color:#e5d6ea;padding-block:36px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:24px}
+footer b{color:#fff;display:block;margin-bottom:6px}
+footer a{display:block;padding:3px 0}
+footer .logo b{font-size:36px}
+.note{font-size:14px;color:var(--mute);margin:0 0 10px}
+footer .note{color:#c9b5d0;margin-top:24px}
+</style>
+</head>
+<body>
+
+<div class="strip"><div class="wrap">
+  <span class="live">Live</span>
+  <div class="tick" aria-label="Latest headlines"><span id="tick"></span></div>
+  <span class="date" id="today"></span>
+</div></div>
+
+<header>
+  <div class="wrap mast">
+    <a class="logo" href="#top" id="top"><img src="logo.png" alt="Uttar Pradesh Story" width="464" height="192"><small>Every story from all 75 districts</small></a>
+    <form class="search" id="sf" role="search"><input id="q" type="search" placeholder="Search a district or story" aria-label="Search stories"><button>Search</button></form>
+  </div>
+  <div class="wrap"><nav class="scroll" aria-label="Sections">
+    <a class="on" href="#up">Uttar Pradesh</a><a href="#desh">Desh · National</a><a href="#achhi">Achhi Khabar</a><a href="#mandal">Divisions</a>
+  </nav></div>
+</header>
+
+<section class="hero" aria-label="Lead story">
+  <svg viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Sunrise over the Ganga with the ghats of Varanasi, the Rumi Darwaza of Lucknow and the Taj Mahal on the skyline">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b0f37"/><stop offset="1" stop-color="#c2473a"/></linearGradient>
+      <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#ff9a1a"/></linearGradient>
+      <linearGradient id="riv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9693a"/><stop offset="1" stop-color="#1c3f4a"/></linearGradient>
+    </defs>
+    <rect width="1440" height="520" fill="url(#sky)"/>
+    <circle cx="1040" cy="330" r="120" fill="url(#sun)"/>
+    <!-- far skyline: Taj Mahal -->
+    <g fill="#8a3449" opacity=".85">
+      <rect x="760" y="250" width="12" height="90"/><rect x="1000" y="250" width="12" height="90"/>
+      <circle cx="766" cy="248" r="9"/><circle cx="1006" cy="248" r="9"/>
+      <rect x="800" y="270" width="170" height="70"/>
+      <path d="M830 270 Q885 150 940 270Z"/><rect x="881" y="168" width="8" height="18"/>
+      <path d="M808 272 Q822 240 836 272Z M934 272 Q948 240 962 272Z"/>
+    </g>
+    <!-- mid: Rumi Darwaza -->
+    <g fill="#5e1f45">
+      <path d="M180 360 L180 240 Q260 150 340 240 L340 360 L300 360 L300 260 Q260 205 220 260 L220 360Z"/>
+      <rect x="160" y="230" width="22" height="130"/><rect x="338" y="230" width="22" height="130"/>
+      <path d="M160 230 l11 -26 l11 26Z M338 230 l11 -26 l11 26Z"/>
+      <path d="M240 175 q20 -30 40 0Z"/>
+      <rect x="0" y="330" width="560" height="40"/>
+      <path d="M420 330 v-60 h50 v60Z M480 330 v-40 h30 v40Z M60 330 v-50 h40 v50Z"/>
+    </g>
+    <!-- near: Varanasi ghats -->
+    <g fill="#3a1030">
+      <path d="M0 400 L0 340 h80 v-30 h40 v30 h60 v-50 l20 -30 l20 30 v50 h90 v-20 h70 v20 h120 v-40 h60 v-30 l14 -34 l14 34 v30 h40 v40 h140 v-24 h80 v24 h110 v-60 h50 v60 h120 v-30 h70 v30 h100 v-40 l18 -36 l18 36 v40 h120 V400Z"/>
+    </g>
+    <g fill="#2a0c25">
+      <path d="M0 420 h1440 v-16 H0Z"/>
+      <path d="M0 404 h1440 l-20 -10 H20Z"/>
+    </g>
+    <!-- river -->
+    <rect y="420" width="1440" height="100" fill="url(#riv)"/>
+    <g fill="#ffc46b" opacity=".55">
+      <rect x="980" y="436" width="120" height="3" rx="1.5"/><rect x="1000" y="452" width="80" height="3" rx="1.5"/><rect x="1015" y="470" width="50" height="3" rx="1.5"/>
+    </g>
+    <!-- boat -->
+    <g transform="translate(560 452)"><path d="M0 0 h120 l-18 18 h-84Z" fill="#1a0822"/><rect x="58" y="-34" width="3" height="34" fill="#1a0822"/><path d="M61 -34 l30 30 h-30Z" fill="#ff9a1a"/></g>
+    <!-- diyas -->
+    <g fill="#ffcf73"><circle cx="220" cy="398" r="3"/><circle cx="250" cy="398" r="3"/><circle cx="280" cy="398" r="3"/><circle cx="640" cy="398" r="3"/><circle cx="670" cy="398" r="3"/><circle cx="1210" cy="398" r="3"/><circle cx="1240" cy="398" r="3"/></g>
+  </svg>
+  <div class="lead"><div class="wrap"><a href="#up" id="lead"><div class="kick">Uttar Pradesh</div><h1>Loading today's top story…</h1></a></div></div>
+</section>
+
+<div class="wrap main">
+  <section id="up" aria-labelledby="uph">
+    <div class="sec-h"><h2 id="uph">Har khabar Uttar Pradesh ki</h2><span id="count"></span></div>
+    <p class="note" id="updated"></p>
+    <div class="chips" id="chips" role="group" aria-label="Filter by district"></div>
+    <ul class="feed" id="feed"></ul>
+    <button class="more" id="more">Show more UP stories</button>
+  </section>
+
+  <aside>
+    <section id="desh" aria-labelledby="dh">
+      <div class="sec-h"><h2 id="dh">Desh ki badi khabrein</h2><span>Top national</span></div>
+      <ol class="nat" id="nat"></ol>
+    </section>
+    <section id="mandal" aria-labelledby="mh">
+      <div class="sec-h"><h2 id="mh">Stories by division</h2><span>Tap to filter</span></div>
+      <div class="bars" id="bars"></div>
+    </section>
+  </aside>
+</div>
+
+<section class="pos" id="achhi" aria-labelledby="ah">
+  <div class="wrap">
+    <div class="sec-h"><h2 id="ah">Achhi Khabar · Good news from UP</h2><span>People, villages and towns doing well</span></div>
+    <a class="big" id="posbig" href="#achhi"></a>
+    <div class="pos-grid" id="posgrid"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><a class="logo" href="#top"><img src="logo.png" alt="Uttar Pradesh Story" width="464" height="192" style="height:64px"></a><p>Every story from all 75 districts, the national news that matters, and the good news from home.</p></div>
+      <div><b>Sections</b><a href="#up">Uttar Pradesh</a><a href="#desh">National</a><a href="#achhi">Achhi Khabar</a><a href="#mandal">Divisions</a></div>
+      
+      
+    </div>
+    <p class="note">Headlines link to the original publishers.</p>
+  </div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const ago=t=>{if(!t)return'';const m=Math.max(1,Math.round((Date.now()-new Date(t))/60000));return m<60?m+' min ago':m<1440?Math.round(m/60)+' hr ago':Math.round(m/1440)+' d ago'};
+const ext=u=>/^https?:\/\//.test(u)?esc(u):'#';
+const art={
+ sun:`<rect width="400" height="220" fill="#0e5553"/><circle cx="300" cy="80" r="44" fill="#ff9a1a"/><rect x="60" y="110" width="150" height="110" fill="#f2e3c9"/><path d="M50 112 L135 60 L220 112Z" fill="#c2473a"/><rect x="85" y="140" width="34" height="80" fill="#3b1749"/><rect x="140" y="140" width="46" height="34" fill="#ffd27a"/><rect y="200" width="400" height="20" fill="#0b3f3d"/>`,
+ leaf:`<rect width="400" height="220" fill="#0e5553"/><ellipse cx="200" cy="170" rx="120" ry="34" fill="#c99a4b"/><path d="M90 168 q110 -120 220 0Z" fill="#e2b866"/><path d="M110 160 h180 M120 145 h160 M140 130 h120" stroke="#a87a33" stroke-width="5"/><circle cx="330" cy="60" r="26" fill="#ff9a1a"/>`,
+ water:`<rect width="400" height="220" fill="#0e5553"/><rect y="120" width="400" height="100" fill="#2fa6a0"/><path d="M0 150 q50 -12 100 0 t100 0 t100 0 t100 0" stroke="#bdeeea" stroke-width="4" fill="none"/><path d="M40 120 l30 -50 l30 50Z M290 120 l24 -40 l24 40Z" fill="#3b1749"/><circle cx="200" cy="54" r="30" fill="#ffd27a"/>`,
+ ball:`<rect width="400" height="220" fill="#0e5553"/><rect y="150" width="400" height="70" fill="#1f7a4a"/><rect x="40" y="70" width="8" height="90" fill="#fff"/><rect x="40" y="70" width="90" height="8" fill="#fff"/><rect x="122" y="70" width="8" height="90" fill="#fff"/><circle cx="260" cy="150" r="30" fill="#fff"/><path d="M260 128 l14 10 l-5 16 h-18 l-5 -16Z" fill="#1d1222"/><circle cx="340" cy="50" r="22" fill="#ff9a1a"/>`
+};
+const pickArt=t=>/school|student|girl|boy|sport|cricket|football|medal|games|team/i.test(t)?'ball':/water|pond|river|ganga|lake|rain/i.test(t)?'water':/farm|crop|craft|women|artisan|weav/i.test(t)?'leaf':'sun';
+const pic=t=>`<svg viewBox="0 0 400 220" aria-hidden="true">${art[pickArt(t)]}</svg>`;
+const d=new Date();
+$('today').textContent=d.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+
+let up=[],filter='All',query='',shown=12,leadKey='';
+const chips=$('chips');
+function setF(v){filter=v;shown=12;for(const b of chips.children)b.setAttribute('aria-pressed',b.dataset.d===v);render();}
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setF(b.dataset.d)});
+$('more').addEventListener('click',()=>{shown+=12;render()});
+$('sf').addEventListener('submit',e=>{e.preventDefault();query=$('q').value.trim();render();$('up').scrollIntoView({behavior:'smooth'})});
+$('q').addEventListener('input',e=>{query=e.target.value.trim();render()});
+$('bars').addEventListener('click',e=>{const b=e.target.closest('.bar');if(b){setF(b.dataset.d);$('up').scrollIntoView({behavior:'smooth'})}});
+
+function render(){
+ const q=query.toLowerCase();
+ const list=up.filter(s=>!(s.link===leadKey&&filter==='All'&&!q)&&(filter==='All'||s.division===filter)&&(!q||(s.district+' '+s.title+' '+s.summary+' '+s.source).toLowerCase().includes(q)));
+ $('count').textContent=`${list.length} stories${filter!=='All'?' in '+filter+' division':''}`;
+ $('feed').innerHTML=list.length?list.slice(0,shown).map((s,i)=>`<li class="${i===0&&filter==='All'&&!q?'top':''}"><a href="${ext(s.link)}" target="_blank" rel="noopener"><div class="d">${esc(s.district)}<small>${esc(ago(s.time))}</small></div><div><h3>${s.positive?'<span class="tag g">Achhi khabar</span>':''}${esc(s.title)}</h3><p>${esc(s.summary||s.source)}</p></div></a></li>`).join(''):`<li class="empty">${up.length?'No stories match. Try another division or clear the search.':'Loading the latest stories…'}</li>`;
+ $('more').hidden=list.length<=shown;
+}
+
+function show(data){
+ up=data.up||[];
+ const L=up[0];
+ if(L){leadKey=L.link;const a=$('lead');a.href=L.link;a.target='_blank';a.rel='noopener';
+  a.innerHTML=`<div class="kick">${esc(L.district)} · ${esc(ago(L.time))}</div><h1>${esc(L.title)}</h1>${L.summary?`<p>${esc(L.summary)}</p>`:''}<div class="meta">${esc(L.source)}</div>`;}
+ const tk=up.slice(1,9).map(s=>`${s.district}: ${s.title}`).join('   ·   ');
+ $('tick').textContent=tk?tk+'   ·   '+tk:'';
+ const divs={};for(const s of up)divs[s.division]=(divs[s.division]||0)+1;
+ const counts=Object.entries(divs).sort((a,b)=>b[1]-a[1]);
+ chips.innerHTML=['All',...counts.map(c=>c[0])].map(v=>`<button type="button" data-d="${esc(v)}" aria-pressed="${v===filter}">${esc(v)}</button>`).join('');
+ const mx=counts[0]?.[1]||1;
+ $('bars').innerHTML=counts.map(([v,n])=>`<button type="button" class="bar" data-d="${esc(v)}"><span>${esc(v)}</span><i style="width:${(n/mx*100).toFixed(1)}%"></i><b>${n}</b></button>`).join('')+'<p class="note" style="margin-top:6px">Stories in the latest update</p>';
+ $('nat').innerHTML=(data.national||[]).map(n=>`<li><a href="${ext(n.link)}" target="_blank" rel="noopener"><div><h3>${esc(n.title)}</h3><div class="meta">${esc(n.source)} · ${esc(ago(n.time))}</div></div></a></li>`).join('');
+ const [b,...rest]=data.positive||[];
+ if(b){const big=$('posbig');big.href=b.link;big.target='_blank';big.rel='noopener';
+  big.innerHTML=`${pic(b.title)}<div class="pc"><div><span class="tag">${esc(b.district)}</span></div><h3>${esc(b.title)}</h3>${b.summary?`<p>${esc(b.summary)}</p>`:''}<div class="meta">${esc(b.source)} · ${esc(ago(b.time))}</div></div>`;}
+ else $('posbig').innerHTML='<p>Good news from UP will appear here.</p>';
+ $('posgrid').innerHTML=rest.slice(0,rest.length>=8?8:4).map(p=>`<a class="pc" href="${ext(p.link)}" target="_blank" rel="noopener">${pic(p.title)}<div><span class="tag">${esc(p.district)}</span></div><h3>${esc(p.title)}</h3><div class="meta">${esc(p.source)} · ${esc(ago(p.time))}</div></a>`).join('');
+ $('updated').textContent=data.updated?'Updated '+new Date(data.updated).toLocaleTimeString('en-IN',{hour:'numeric',minute:'2-digit'}):'';
+ render();
+}
+
+async function load(){
+ try{const r=await fetch('/api/news');if(!r.ok)throw 0;show(await r.json());}
+ catch{if(!up.length){$('feed').innerHTML='<li class="empty">Could not load the news right now. Please refresh in a minute.</li>';}}
+}
+render();load();setInterval(load,10*60*1000);
+}
+</script>
+</body>
+</html>

@@ -52,7 +52,8 @@ nav a.on,nav a:hover{color:#fff;border-color:var(--mari)}
 
 /* hero */
 .hero{position:relative;background:#2b0f37;color:#fff;overflow:hidden}
-.hero svg{display:block;width:100%;height:clamp(300px,46vw,520px)}
+.hero{min-height:clamp(360px,46vw,560px)}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .lead{position:absolute;inset:auto 0 0 0}
 .lead .wrap{padding-bottom:clamp(18px,3vw,36px)}
 .lead a{display:block;max-width:720px;background:#1a0822e6;padding:clamp(16px,2.4vw,28px);border-left:6px solid var(--mari)}
@@ -91,8 +92,9 @@ nav a.on,nav a:hover{color:#fff;border-color:var(--mari)}
 @media(max-width:520px){.feed a{grid-template-columns:minmax(0,1fr);gap:4px}.feed .d small{display:inline;margin-left:6px}
  .feed a.ph{grid-template-columns:minmax(0,1fr) 108px;gap:4px 12px}.feed a.ph .d{grid-column:1/-1}}
 .hero .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero.has-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#2b0f3700 30%,#1a0822d9 100%)}
-.lead{z-index:1}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,#2b0f3700 30%,#1a0822d9 100%)}
+.lead{z-index:2}
+.hero .ph{z-index:1}
 .empty{padding:28px 0;color:var(--mute)}
 .more{margin-top:16px;min-height:44px;padding:0 22px;border:2px solid var(--ink);background:none;color:var(--ink);font-weight:800;border-radius:999px;cursor:pointer}
 
@@ -124,7 +126,6 @@ aside{display:flex;flex-direction:column;gap:clamp(28px,3vw,40px)}
 .pos .sec-h span{color:#d3f1ee}
 .pos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(16px,2vw,28px)}
 .pc{display:flex;flex-direction:column;gap:10px}
-.pc svg{width:100%;height:auto;aspect-ratio:3/2;border-radius:4px;display:block}
 .pc h3{font-size:clamp(21px,2.2vw,25px);color:#fff}
 .pc p{margin:0;color:#d3f1ee;font-size:16px}
 .pc .meta{color:#a9e0da}
@@ -161,49 +162,7 @@ footer .note{color:#c9b5d0;margin-top:24px}
 </header>
 
 <section class="hero" aria-label="Lead story">
-  <svg viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Sunrise over the Ganga with the ghats of Varanasi, the Rumi Darwaza of Lucknow and the Taj Mahal on the skyline">
-    <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b0f37"/><stop offset="1" stop-color="#c2473a"/></linearGradient>
-      <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#ff9a1a"/></linearGradient>
-      <linearGradient id="riv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9693a"/><stop offset="1" stop-color="#1c3f4a"/></linearGradient>
-    </defs>
-    <rect width="1440" height="520" fill="url(#sky)"/>
-    <circle cx="1040" cy="330" r="120" fill="url(#sun)"/>
-    <!-- far skyline: Taj Mahal -->
-    <g fill="#8a3449" opacity=".85">
-      <rect x="760" y="250" width="12" height="90"/><rect x="1000" y="250" width="12" height="90"/>
-      <circle cx="766" cy="248" r="9"/><circle cx="1006" cy="248" r="9"/>
-      <rect x="800" y="270" width="170" height="70"/>
-      <path d="M830 270 Q885 150 940 270Z"/><rect x="881" y="168" width="8" height="18"/>
-      <path d="M808 272 Q822 240 836 272Z M934 272 Q948 240 962 272Z"/>
-    </g>
-    <!-- mid: Rumi Darwaza -->
-    <g fill="#5e1f45">
-      <path d="M180 360 L180 240 Q260 150 340 240 L340 360 L300 360 L300 260 Q260 205 220 260 L220 360Z"/>
-      <rect x="160" y="230" width="22" height="130"/><rect x="338" y="230" width="22" height="130"/>
-      <path d="M160 230 l11 -26 l11 26Z M338 230 l11 -26 l11 26Z"/>
-      <path d="M240 175 q20 -30 40 0Z"/>
-      <rect x="0" y="330" width="560" height="40"/>
-      <path d="M420 330 v-60 h50 v60Z M480 330 v-40 h30 v40Z M60 330 v-50 h40 v50Z"/>
-    </g>
-    <!-- near: Varanasi ghats -->
-    <g fill="#3a1030">
-      <path d="M0 400 L0 340 h80 v-30 h40 v30 h60 v-50 l20 -30 l20 30 v50 h90 v-20 h70 v20 h120 v-40 h60 v-30 l14 -34 l14 34 v30 h40 v40 h140 v-24 h80 v24 h110 v-60 h50 v60 h120 v-30 h70 v30 h100 v-40 l18 -36 l18 36 v40 h120 V400Z"/>
-    </g>
-    <g fill="#2a0c25">
-      <path d="M0 420 h1440 v-16 H0Z"/>
-      <path d="M0 404 h1440 l-20 -10 H20Z"/>
-    </g>
-    <!-- river -->
-    <rect y="420" width="1440" height="100" fill="url(#riv)"/>
-    <g fill="#ffc46b" opacity=".55">
-      <rect x="980" y="436" width="120" height="3" rx="1.5"/><rect x="1000" y="452" width="80" height="3" rx="1.5"/><rect x="1015" y="470" width="50" height="3" rx="1.5"/>
-    </g>
-    <!-- boat -->
-    <g transform="translate(560 452)"><path d="M0 0 h120 l-18 18 h-84Z" fill="#1a0822"/><rect x="58" y="-34" width="3" height="34" fill="#1a0822"/><path d="M61 -34 l30 30 h-30Z" fill="#ff9a1a"/></g>
-    <!-- diyas -->
-    <g fill="#ffcf73"><circle cx="220" cy="398" r="3"/><circle cx="250" cy="398" r="3"/><circle cx="280" cy="398" r="3"/><circle cx="640" cy="398" r="3"/><circle cx="670" cy="398" r="3"/><circle cx="1210" cy="398" r="3"/><circle cx="1240" cy="398" r="3"/></g>
-  </svg>
+  <img class="bg" src="https://images.unsplash.com/photo-1514907351870-bd69558b9f20?auto=format&fit=crop&w=2000&q=80" alt="Boats on the Ganga at sunrise, Varanasi" referrerpolicy="no-referrer">
   <div class="lead"><div class="wrap"><a href="#up" id="lead"><div class="kick">Uttar Pradesh</div><h1>Loading today's top story…</h1></a></div></div>
 </section>
 
@@ -247,7 +206,7 @@ footer .note{color:#c9b5d0;margin-top:24px}
       
       
     </div>
-    <p class="note">Headlines link to the original publishers.</p>
+    <p class="note">Headlines link to the original publishers. Cover photos by Frank Holleman and Julian Yu on Unsplash.</p>
   </div>
 </footer>
 
@@ -257,22 +216,19 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const $=id=>document.getElementById(id);
 const ago=t=>{if(!t)return'';const m=Math.max(1,Math.round((Date.now()-new Date(t))/60000));return m<60?m+' min ago':m<1440?Math.round(m/60)+' hr ago':Math.round(m/1440)+' d ago'};
 const ext=u=>/^https?:\/\//.test(u)?esc(u):'#';
-const art={
- sun:`<rect width="400" height="220" fill="#0e5553"/><circle cx="300" cy="80" r="44" fill="#ff9a1a"/><rect x="60" y="110" width="150" height="110" fill="#f2e3c9"/><path d="M50 112 L135 60 L220 112Z" fill="#c2473a"/><rect x="85" y="140" width="34" height="80" fill="#3b1749"/><rect x="140" y="140" width="46" height="34" fill="#ffd27a"/><rect y="200" width="400" height="20" fill="#0b3f3d"/>`,
- leaf:`<rect width="400" height="220" fill="#0e5553"/><ellipse cx="200" cy="170" rx="120" ry="34" fill="#c99a4b"/><path d="M90 168 q110 -120 220 0Z" fill="#e2b866"/><path d="M110 160 h180 M120 145 h160 M140 130 h120" stroke="#a87a33" stroke-width="5"/><circle cx="330" cy="60" r="26" fill="#ff9a1a"/>`,
- water:`<rect width="400" height="220" fill="#0e5553"/><rect y="120" width="400" height="100" fill="#2fa6a0"/><path d="M0 150 q50 -12 100 0 t100 0 t100 0 t100 0" stroke="#bdeeea" stroke-width="4" fill="none"/><path d="M40 120 l30 -50 l30 50Z M290 120 l24 -40 l24 40Z" fill="#3b1749"/><circle cx="200" cy="54" r="30" fill="#ffd27a"/>`,
- ball:`<rect width="400" height="220" fill="#0e5553"/><rect y="150" width="400" height="70" fill="#1f7a4a"/><rect x="40" y="70" width="8" height="90" fill="#fff"/><rect x="40" y="70" width="90" height="8" fill="#fff"/><rect x="122" y="70" width="8" height="90" fill="#fff"/><circle cx="260" cy="150" r="30" fill="#fff"/><path d="M260 128 l14 10 l-5 16 h-18 l-5 -16Z" fill="#1d1222"/><circle cx="340" cy="50" r="22" fill="#ff9a1a"/>`
-};
-const pickArt=t=>/school|student|girl|boy|sport|cricket|football|medal|games|team/i.test(t)?'ball':/water|pond|river|ganga|lake|rain/i.test(t)?'water':/farm|crop|craft|women|artisan|weav/i.test(t)?'leaf':'sun';
-const pic=t=>`<svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${art[pickArt(t)]}</svg>`;
+// Real photos used where a good news story has none of its own (free under the Unsplash License).
+const stock=['https://images.unsplash.com/photo-1514907351870-bd69558b9f20?auto=format&fit=crop&w=1200&q=75','https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=75'];
+let si=0;
+const pic=t=>`<img src="${stock[si++%stock.length]}" alt="" data-stock="1" referrerpolicy="no-referrer" loading="lazy">`;
 const img=(u,alt,lazy=true)=>/^https:\/\//.test(u||'')?`<img src="${esc(u)}" alt="${esc(alt)}" referrerpolicy="no-referrer" ${lazy?'loading="lazy"':''} decoding="async">`:'';
 const photo=(s)=>img(s.image,s.title)||pic(s.title);
 // A photo that fails to load: story rows drop it, cards fall back to the drawing, the hero goes back to the panorama.
 document.addEventListener('error',e=>{const el=e.target;if(el.tagName!=='IMG')return;
- if(el.classList.contains('ph')){el.closest('.hero').classList.remove('has-ph');el.remove();return}
+ if(el.classList.contains('ph')){el.remove();return}
  const g=el.closest('.pic-grid a');if(g){g.remove();return}
  const a=el.closest('a.ph');if(a){a.classList.remove('ph');el.remove();return}
- const c=el.closest('.pc,.big');if(c){el.outerHTML=pic(el.alt);}},true);
+ if(el.classList.contains('bg')){el.remove();return}
+ const c=el.closest('.pc,.big');if(c){if(el.dataset.stock)el.remove();else el.outerHTML=pic(el.alt);}},true);
 const d=new Date();
 $('today').textContent=d.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 
@@ -295,7 +251,7 @@ function show(data){
  up=data.up||[];
  const L=up.slice(0,8).find(s=>s.image)||up[0];
  if(L){leadKey=L.link;const a=$('lead');a.href=L.link;a.target='_blank';a.rel='noopener';
-  const hero=document.querySelector('.hero');hero.querySelector('img.ph')?.remove();hero.classList.toggle('has-ph',!!L.image);
+  const hero=document.querySelector('.hero');hero.querySelector('img.ph')?.remove();
   if(L.image)hero.insertAdjacentHTML('afterbegin',img(L.image,'','').replace('<img','<img class="ph"'));
   a.innerHTML=`<div class="kick">${esc(L.district)} · ${esc(ago(L.time))}</div><h1>${esc(L.title)}</h1>${L.summary?`<p>${esc(L.summary)}</p>`:''}`;}
  const pics=up.filter(s=>s.image&&s.link!==leadKey).slice(0,5);
@@ -320,7 +276,9 @@ async function load(){
  try{const r=await fetch('/api/news');if(!r.ok)throw 0;show(await r.json());}
  catch{if(!up.length){$('feed').innerHTML='<li class="empty">Could not load the news right now. Please refresh in a minute.</li>';}}
 }
-render();load();setInterval(load,10*60*1000);
+render();load();
+// The news refreshes every 6 hours; an open page picks it up without a reload.
+setInterval(load,6*60*60*1000);
 }
 </script>
 </body>

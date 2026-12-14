@@ -76,3 +76,24 @@ test('price tickers and politics stay out', () => {
   assert.ok(!isPositive({ title: 'Pak drones were like sparklers during Op Sindoor', summary: '' }));
   assert.ok(isPositive({ title: 'Lulu Group opens food processing hub in Greater Noida', summary: '' }));
 });
+
+test('GNews API stories are merged in with their photos', async () => {
+  const cfg = require('../lib/config');
+  const saved = { ...cfg };
+  cfg.upFeeds = ['https://rss.example/up']; cfg.nationalFeeds = []; cfg.positiveFeeds = [];
+  process.env.GNEWS_API_KEY = 'test-key';
+  const rssXml = `<rss><channel><item><title>Agra metro trial run begins - Paper</title><link>https://news.google.com/rss/articles/a</link><pubDate>${new Date().toUTCString()}</pubDate></item></channel></rss>`;
+  const api = { articles: [
+    { title: 'Agra metro trial run begins', url: 'https://paper.example/agra', description: 'Trial on the first stretch.', image: 'https://img.example.com/agra.jpg', publishedAt: new Date().toISOString(), source: { name: 'Paper' } },
+    { title: 'Silver Rate Today in Lucknow', url: 'https://x.example/s', image: 'https://img.example.com/s.jpg', publishedAt: new Date().toISOString(), source: { name: 'X' } },
+  ] };
+  const seen = [];
+  const fake = async (url) => { seen.push(url); return url.includes('gnews.io') ? { ok: true, json: async () => api } : { ok: true, text: async () => (url.includes('rss.example') ? rssXml : '') }; };
+  const d = await buildNews(fake);
+  delete process.env.GNEWS_API_KEY; Object.assign(cfg, saved);
+  assert.ok(seen.some((u) => u.includes('gnews.io/api/v4/search') && u.includes('apikey=test-key')));
+  const agra = d.up.filter((x) => x.title === 'Agra metro trial run begins');
+  assert.strictEqual(agra.length, 1);
+  assert.strictEqual(agra[0].image, 'https://img.example.com/agra.jpg');
+  assert.ok(!d.up.some((x) => /Silver Rate/.test(x.title)));
+});

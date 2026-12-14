@@ -36,9 +36,33 @@ test('buildNews splits UP, national and positive', async () => {
     nat: rss(item('Parliament passes new bill on data', 'D', 1), item('Gorakhpur student wins gold medal in national games', 'E', 1)),
     pos: rss(item('Uttar Pradesh women self-help group transforms village', 'F', 600)),
   };
-  const fake = async (url) => ({ ok: true, text: async () => (url.includes('NATION') ? feeds.nat : /wins|success/.test(decodeURIComponent(url)) ? feeds.pos : feeds.up) });
+  const fake = async (url) => ({ ok: true, text: async () => (!url.includes('news.google.com') ? '' : url.includes('NATION') ? feeds.nat : /wins|success/.test(decodeURIComponent(url)) ? feeds.pos : feeds.up) });
   const d = await buildNews(fake);
   assert.deepStrictEqual(d.up.map((x) => x.district), ['Gorakhpur', 'Meerut']);
   assert.deepStrictEqual(d.national.map((x) => x.title), ['Parliament passes new bill on data']);
   assert.deepStrictEqual(d.positive.map((x) => x.title), ['Gorakhpur student wins gold medal in national games', 'Uttar Pradesh women self-help group transforms village']);
+});
+
+test('findImage picks the largest media image and skips logos', () => {
+  const { findImage } = require('../lib/news');
+  const raw = `<item><media:content url="https://img.example.com/a-small.jpg" width="300" medium="image"/><media:content url="https://img.example.com/a-big.jpg" width="1200" medium="image"/><media:thumbnail url="https://img.example.com/logo.png"/></item>`;
+  assert.strictEqual(findImage(raw, ''), 'https://img.example.com/a-big.jpg');
+  assert.strictEqual(findImage('<item></item>', '&lt;img src="http://img.example.com/p.jpg"&gt;'), 'https://img.example.com/p.jpg');
+  assert.strictEqual(findImage('<item><enclosure url="https://img.example.com/e.jpg" type="image/jpeg"/></item>', ''), 'https://img.example.com/e.jpg');
+});
+
+test('city feeds tag stories, photos carry over between copies, og:image fills gaps', async () => {
+  const cfg = require('../lib/config');
+  const saved = { ...cfg };
+  cfg.upFeeds = [{ url: 'https://city.example/feed', district: 'Lucknow' }, 'https://gn.example/up'];
+  cfg.nationalFeeds = []; cfg.positiveFeeds = [];
+  const city = `<rss><channel><item><title>Man saves child from drain in Alambagh - City Paper</title><link>https://paper.example/one</link><pubDate>${new Date().toUTCString()}</pubDate></item></channel></rss>`;
+  const gnFeed = `<rss><channel><item><title>Kanpur bridge reopens for traffic - Paper Two</title><link>https://news.google.com/rss/articles/x</link><pubDate>${new Date().toUTCString()}</pubDate></item><item><title>Man saves child from drain in Alambagh - City Paper</title><link>https://news.google.com/rss/articles/y</link><media:content url="https://img.example.com/drain.jpg" medium="image"/></item></channel></rss>`;
+  const fake = async (url) => ({ ok: true, text: async () => (url.includes('city.example') ? city : url.includes('gn.example') ? gnFeed : '<html><meta property="og:image" content="https://img.example.com/og.jpg"></html>') });
+  const d = await buildNews(fake);
+  Object.assign(cfg, saved);
+  const drain = d.up.find((x) => x.title.startsWith('Man saves'));
+  assert.strictEqual(drain.district, 'Lucknow');
+  assert.strictEqual(drain.image, 'https://img.example.com/drain.jpg');
+  assert.strictEqual(d.up.find((x) => x.title.startsWith('Kanpur')).image, '');
 });

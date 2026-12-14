@@ -9,7 +9,9 @@ A news portal for Uttar Pradesh. It shows every story from the state's 75 distri
 - `lib/districts.js` lists all 75 districts by division and tags each story with its district.
 - `lib/config.js` holds the feed list and the words that decide what counts as good news. Edit it to add sources or tune the filter.
 
-Headlines link to the original publishers; the site shows only the headline, source and time.
+Photos come from the publishers' own feeds (media:content, enclosures or images in the description). When a story arrives without one, the function reads the article's `og:image`. A story with no photo falls back to a drawn illustration in the good news section and to the Ganga panorama in the hero, and a photo that fails to load is swapped out the same way.
+
+Headlines link to the original publishers; the site shows only the headline, photo, source and time.
 
 ## Deploy on Vercel
 

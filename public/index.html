@@ -85,7 +85,14 @@ nav a.on,nav a:hover{color:#fff;border-color:var(--mari)}
 .feed .top h3{font-size:clamp(24px,2.8vw,32px)}
 .tag{display:inline-block;font-size:13px;font-weight:800;padding:1px 8px;border-radius:3px;background:var(--mari);color:#2a1004;margin-right:6px;vertical-align:2px}
 .tag.g{background:var(--teal);color:#fff}
-@media(max-width:520px){.feed a{grid-template-columns:minmax(0,1fr);gap:4px}.feed .d small{display:inline;margin-left:6px}}
+.feed a.ph{grid-template-columns:96px minmax(0,1fr) 176px}
+.feed img,.pc img,.big img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px;background:var(--jam2)}
+.feed .top img{aspect-ratio:4/3}
+@media(max-width:520px){.feed a{grid-template-columns:minmax(0,1fr);gap:4px}.feed .d small{display:inline;margin-left:6px}
+ .feed a.ph{grid-template-columns:minmax(0,1fr) 108px;gap:4px 12px}.feed a.ph .d{grid-column:1/-1}}
+.hero .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero.has-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#2b0f3700 30%,#1a0822d9 100%)}
+.lead{z-index:1}
 .empty{padding:28px 0;color:var(--mute)}
 .more{margin-top:16px;min-height:44px;padding:0 22px;border:2px solid var(--ink);background:none;color:var(--ink);font-weight:800;border-radius:999px;cursor:pointer}
 
@@ -112,7 +119,7 @@ aside{display:flex;flex-direction:column;gap:clamp(28px,3vw,40px)}
 .pos .sec-h span{color:#d3f1ee}
 .pos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(16px,2vw,28px)}
 .pc{display:flex;flex-direction:column;gap:10px}
-.pc svg{width:100%;height:auto;border-radius:4px;display:block}
+.pc svg{width:100%;height:auto;aspect-ratio:3/2;border-radius:4px;display:block}
 .pc h3{font-size:clamp(21px,2.2vw,25px);color:#fff}
 .pc p{margin:0;color:#d3f1ee;font-size:16px}
 .pc .meta{color:#a9e0da}
@@ -249,7 +256,14 @@ const art={
  ball:`<rect width="400" height="220" fill="#0e5553"/><rect y="150" width="400" height="70" fill="#1f7a4a"/><rect x="40" y="70" width="8" height="90" fill="#fff"/><rect x="40" y="70" width="90" height="8" fill="#fff"/><rect x="122" y="70" width="8" height="90" fill="#fff"/><circle cx="260" cy="150" r="30" fill="#fff"/><path d="M260 128 l14 10 l-5 16 h-18 l-5 -16Z" fill="#1d1222"/><circle cx="340" cy="50" r="22" fill="#ff9a1a"/>`
 };
 const pickArt=t=>/school|student|girl|boy|sport|cricket|football|medal|games|team/i.test(t)?'ball':/water|pond|river|ganga|lake|rain/i.test(t)?'water':/farm|crop|craft|women|artisan|weav/i.test(t)?'leaf':'sun';
-const pic=t=>`<svg viewBox="0 0 400 220" aria-hidden="true">${art[pickArt(t)]}</svg>`;
+const pic=t=>`<svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${art[pickArt(t)]}</svg>`;
+const img=(u,alt,lazy=true)=>/^https:\/\//.test(u||'')?`<img src="${esc(u)}" alt="${esc(alt)}" referrerpolicy="no-referrer" ${lazy?'loading="lazy"':''} decoding="async">`:'';
+const photo=(s)=>img(s.image,s.title)||pic(s.title);
+// A photo that fails to load: story rows drop it, cards fall back to the drawing, the hero goes back to the panorama.
+document.addEventListener('error',e=>{const el=e.target;if(el.tagName!=='IMG')return;
+ if(el.classList.contains('ph')){el.closest('.hero').classList.remove('has-ph');el.remove();return}
+ const a=el.closest('a.ph');if(a){a.classList.remove('ph');el.remove();return}
+ const c=el.closest('.pc,.big');if(c){el.outerHTML=pic(el.alt);}},true);
 const d=new Date();
 $('today').textContent=d.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 
@@ -266,14 +280,16 @@ function render(){
  const q=query.toLowerCase();
  const list=up.filter(s=>!(s.link===leadKey&&filter==='All'&&!q)&&(filter==='All'||s.division===filter)&&(!q||(s.district+' '+s.title+' '+s.summary+' '+s.source).toLowerCase().includes(q)));
  $('count').textContent=`${list.length} stories${filter!=='All'?' in '+filter+' division':''}`;
- $('feed').innerHTML=list.length?list.slice(0,shown).map((s,i)=>`<li class="${i===0&&filter==='All'&&!q?'top':''}"><a href="${ext(s.link)}" target="_blank" rel="noopener"><div class="d">${esc(s.district)}<small>${esc(ago(s.time))}</small></div><div><h3>${s.positive?'<span class="tag g">Achhi khabar</span>':''}${esc(s.title)}</h3><p>${esc(s.summary||s.source)}</p></div></a></li>`).join(''):`<li class="empty">${up.length?'No stories match. Try another division or clear the search.':'Loading the latest stories…'}</li>`;
+ $('feed').innerHTML=list.length?list.slice(0,shown).map((s,i)=>`<li class="${i===0&&filter==='All'&&!q?'top':''}"><a class="${s.image?'ph':''}" href="${ext(s.link)}" target="_blank" rel="noopener"><div class="d">${esc(s.district)}<small>${esc(ago(s.time))}</small></div><div><h3>${s.positive?'<span class="tag g">Achhi khabar</span>':''}${esc(s.title)}</h3><p>${esc(s.summary||s.source)}</p></div>${img(s.image,'')}</a></li>`).join(''):`<li class="empty">${up.length?'No stories match. Try another division or clear the search.':'Loading the latest stories…'}</li>`;
  $('more').hidden=list.length<=shown;
 }
 
 function show(data){
  up=data.up||[];
- const L=up[0];
+ const L=up.slice(0,8).find(s=>s.image)||up[0];
  if(L){leadKey=L.link;const a=$('lead');a.href=L.link;a.target='_blank';a.rel='noopener';
+  const hero=document.querySelector('.hero');hero.querySelector('img.ph')?.remove();hero.classList.toggle('has-ph',!!L.image);
+  if(L.image)hero.insertAdjacentHTML('afterbegin',img(L.image,'','').replace('<img','<img class="ph"'));
   a.innerHTML=`<div class="kick">${esc(L.district)} · ${esc(ago(L.time))}</div><h1>${esc(L.title)}</h1>${L.summary?`<p>${esc(L.summary)}</p>`:''}<div class="meta">${esc(L.source)}</div>`;}
  const tk=up.slice(1,9).map(s=>`${s.district}: ${s.title}`).join('   ·   ');
  $('tick').textContent=tk?tk+'   ·   '+tk:'';
@@ -285,9 +301,9 @@ function show(data){
  $('nat').innerHTML=(data.national||[]).map(n=>`<li><a href="${ext(n.link)}" target="_blank" rel="noopener"><div><h3>${esc(n.title)}</h3><div class="meta">${esc(n.source)} · ${esc(ago(n.time))}</div></div></a></li>`).join('');
  const [b,...rest]=data.positive||[];
  if(b){const big=$('posbig');big.href=b.link;big.target='_blank';big.rel='noopener';
-  big.innerHTML=`${pic(b.title)}<div class="pc"><div><span class="tag">${esc(b.district)}</span></div><h3>${esc(b.title)}</h3>${b.summary?`<p>${esc(b.summary)}</p>`:''}<div class="meta">${esc(b.source)} · ${esc(ago(b.time))}</div></div>`;}
+  big.innerHTML=`${photo(b)}<div class="pc"><div><span class="tag">${esc(b.district)}</span></div><h3>${esc(b.title)}</h3>${b.summary?`<p>${esc(b.summary)}</p>`:''}<div class="meta">${esc(b.source)} · ${esc(ago(b.time))}</div></div>`;}
  else $('posbig').innerHTML='<p>Good news from UP will appear here.</p>';
- $('posgrid').innerHTML=rest.slice(0,rest.length>=8?8:4).map(p=>`<a class="pc" href="${ext(p.link)}" target="_blank" rel="noopener">${pic(p.title)}<div><span class="tag">${esc(p.district)}</span></div><h3>${esc(p.title)}</h3><div class="meta">${esc(p.source)} · ${esc(ago(p.time))}</div></a>`).join('');
+ $('posgrid').innerHTML=rest.slice(0,rest.length>=8?8:4).map(p=>`<a class="pc" href="${ext(p.link)}" target="_blank" rel="noopener">${photo(p)}<div><span class="tag">${esc(p.district)}</span></div><h3>${esc(p.title)}</h3><div class="meta">${esc(p.source)} · ${esc(ago(p.time))}</div></a>`).join('');
  $('updated').textContent=data.updated?'Updated '+new Date(data.updated).toLocaleTimeString('en-IN',{hour:'numeric',minute:'2-digit'}):'';
  render();
 }

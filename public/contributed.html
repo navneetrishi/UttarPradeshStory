@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uttar Pradesh Story</title>
+<meta name="description" content="A story from Uttar Pradesh, sent in by a reader.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="contrib.css">
+</head>
+<body>
+<header>
+  <div class="wrap mast">
+    <a class="logo" href="/"><img src="logo.png" alt="Uttar Pradesh Story" width="464" height="192"><small data-t="tagline">Every story from all 75 districts</small></a>
+    <div class="tools"><span id="today" hidden></span><button type="button" class="lang" id="lang" lang="en">English</button></div>
+  </div>
+  <div class="wrap"><nav class="scroll" aria-label="Sections">
+    <a href="/#up" data-t="navUp">Uttar Pradesh</a><a href="/#desh" data-t="navNat">Desh · National</a><a href="/#achhi" data-t="navPos">Achhi Khabar</a><a href="/#aapki" data-t="rH">Readers’ stories</a>
+  </nav></div>
+</header>
+
+<main class="story wrap" id="story"><p class="note" data-t="loading">Loading…</p></main>
+
+<section class="band rel" id="relband" hidden>
+  <div class="wrap"><div class="sec-h"><h2 data-t="rH">Readers’ stories</h2></div><div class="rel-grid" id="rel"></div></div>
+</section>
+
+<footer><div class="wrap"><p class="note" data-t="rNote">This story was sent in by a reader and checked by our editor before publishing.</p></div></footer>
+
+<script src="common.js"></script>
+<script src="contrib-text.js"></script>
+<script>
+{
+const id=new URLSearchParams(location.search).get('id')||'';
+let story=null,others=[];
+function show(){
+ const main=$('story');
+ if(!story){main.innerHTML=`<h1 class="nf">${esc(t('rNotFound'))}</h1><p><a class="more" href="/">${esc(t('back'))}</a></p>`;return}
+ const s=story;
+ document.title=s.title+' · Uttar Pradesh Story';
+ const when=new Date(s.time).toLocaleDateString(t('locale'),{day:'numeric',month:'long',year:'numeric'});
+ const figs=Array.from({length:s.photos},(_,n)=>`<figure class="cph"><img src="${rImg(s,n)}" alt="${esc(s.captions[n]||s.title)}" ${n?'loading="lazy"':''}>${s.captions[n]?`<figcaption>${esc(s.captions[n])}</figcaption>`:''}</figure>`);
+ const paras=s.body.split(/\n+/).filter(Boolean).map(p=>`<p>${esc(p)}</p>`);
+ // The first photo leads; the others go after every second paragraph, and any left over at the end.
+ const rest=figs.slice(1),body=[];
+ paras.forEach((p,i)=>{body.push(p);if(i%2===1&&rest.length)body.push(rest.shift())});
+ body.push(...rest);
+ main.innerHTML=`<article lang="${s.lang}">
+  <span class="badge">${esc(t('rBadge'))}</span>
+  <div class="kick">${esc(rPlace(s))} · ${esc(when)}</div>
+  <h1>${esc(s.title)}</h1>
+  <p class="byline">${esc(t('rBy'))} <b>${esc(s.name)}</b></p>
+  ${figs[0]||''}
+  <div class="body">${body.join('')}</div>
+ </article>`;
+ const rel=others.filter(x=>x.id!==s.id).slice(0,6);
+ $('rel').innerHTML=rel.map(x=>`<a class="pc" href="${rHref(x)}">${x.photos?`<img src="${rImg(x,0)}" alt="" loading="lazy">`:''}<div><span class="tag">${esc(dn(x))}</span></div><h3 lang="${x.lang}">${esc(x.title)}</h3><div class="meta">${esc(t('rBy'))} ${esc(x.name)}</div></a>`).join('');
+ $('relband').hidden=!rel.length;
+}
+async function load(){
+ try{const r=await fetch('/api/stories?id='+encodeURIComponent(id));story=r.ok?(await r.json()).story:null}catch{story=null}
+ show();
+ try{others=(await (await fetch('/api/stories')).json()).stories||[]}catch{}
+ show();
+}
+onLangChange(show);
+applyText();load();
+}
+</script>
+</body>
+</html>

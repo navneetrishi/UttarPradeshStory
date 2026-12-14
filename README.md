@@ -52,3 +52,21 @@ The news is fetched again every 6 hours (`s-maxage` in `api/news.js`), and an op
 ```
 npm test
 ```
+
+## Readers' stories (contributors)
+
+Contributors can send their own UP stories with photos from **/contribute**. Nothing they send appears until the editor approves it at **/admin**. Contributors can only send stories: they can't see other submissions, edit the site, or reach the admin page without the admin password.
+
+- `/contribute`: headline, district, town or village, the story (Hindi or English), up to 4 photos with captions, name and phone or email. Photos are shrunk in the browser to about 1600 px. The name is shown with the story; the phone or email is only ever shown to the editor.
+- `/admin`: sign in with the admin password, read each story with its photos and contact details, fix the headline, text, district or place, then **Approve and publish** or **Reject and delete**. Published stories can be taken down from the same page.
+- Approved stories appear in the "आपकी कहानी · Readers' stories" band on the home page (both editions, in the language they were written in) and on their own page, `/contributed?id=…`.
+
+Set up (all free):
+1. Connect **Upstash Redis** from Vercel → Storage (the same free database the full stories use). Stories and photos are kept there. The free plan holds 256 MB, about 600 to 800 stories with photos; rejected stories are deleted straight away.
+2. The admin page works straight away with the password given to the editor privately (only its SHA-256 hash is in `lib/contrib.js`). To change it, add `ADMIN_PASSWORD` in Vercel → Settings → Environment Variables; that replaces the built-in one.
+3. Optional but recommended: add `CONTRIBUTOR_CODES`, a comma-separated list such as `ramesh-4821,sita-7730`, one per contributor. Each contributor gets the link `https://www.uttarpradeshstory.com/contribute?code=their-code`. Without codes, anyone who finds `/contribute` can send a story (it still waits for approval). To stop one contributor, delete their code and redeploy.
+4. Redeploy.
+
+Spam protection: a hidden field that only bots fill in, at most 5 stories an hour from one address and 100 a day in total, and size checks on every field and photo. Ten wrong admin passwords from one address lock it out for 15 minutes.
+
+Code: `lib/contrib.js` (checks and storage), `api/contribute.js`, `api/admin.js`, `api/stories.js`, `api/image.js`, and `public/contribute.html`, `admin.html`, `contributed.html`, `contrib-*.js`, `contrib.css`.

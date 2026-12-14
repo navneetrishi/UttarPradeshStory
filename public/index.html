@@ -17,6 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="contrib.css">
 </head>
 <body>
 
@@ -73,6 +74,13 @@
   </div>
 </section>
 
+<section class="readers" id="aapki" aria-labelledby="rh" hidden>
+  <div class="wrap">
+    <div class="sec-h"><h2 id="rh" data-t="rH">Readers’ stories</h2><span data-t="rSub">Sent in by people across UP</span></div>
+    <div class="rel-grid" id="aapkigrid"></div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
     <div class="cols">
@@ -86,6 +94,7 @@
 </footer>
 
 <script src="common.js"></script>
+<script src="contrib-text.js"></script>
 <script>
 {
 let up=[],data=null,filter='All',query='',shown=12,leadKey='';
@@ -149,5 +158,6 @@ applyText();render();load();
 setInterval(()=>load(true),6*60*60*1000);
 }
 </script>
+<script src="contrib-home.js"></script>
 </body>
 </html>

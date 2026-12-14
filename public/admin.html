@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review stories · Uttar Pradesh Story</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="contrib.css">
+</head>
+<body>
+<header><div class="wrap mast"><a class="logo" href="/"><img src="logo.png" alt="Uttar Pradesh Story" width="464" height="192"><small>Review readers’ stories</small></a></div></header>
+
+<main class="wrap cform adm">
+  <form id="login">
+    <h1>Editor sign in</h1>
+    <label for="pw">Admin password</label>
+    <input type="password" id="pw" autocomplete="current-password">
+    <div class="actions"><button class="cbtn">Sign in</button></div>
+    <div id="lmsg" role="status"></div>
+  </form>
+
+  <div id="app" hidden>
+    <div class="actions" style="justify-content:space-between"><h1>Waiting for review <span id="pc"></span></h1><span><button type="button" class="cbtn ghost" id="refresh">Refresh</button> <button type="button" class="cbtn ghost" id="out">Sign out</button></span></div>
+    <p class="note" id="codes"></p>
+    <div id="pending"></div>
+    <h2>Published</h2>
+    <div id="published"></div>
+  </div>
+</main>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+let key='',districts=[];
+try{key=sessionStorage.getItem('ups-admin')||''}catch{}
+const api=async body=>{
+ const r=await fetch('/api/admin',{method:'POST',headers:{'content-type':'application/json','x-admin-key':key},body:JSON.stringify(body)});
+ const j=await r.json().catch(()=>({}));
+ if(!r.ok)throw Object.assign(new Error(j.error||'error'),{status:r.status});
+ return j;
+};
+// Pending photos are private, so they're fetched with the password and shown from memory.
+async function photos(s,box){
+ for(let n=0;n<s.photos;n++){
+  try{const r=await fetch(`/api/image?id=${s.id}-${n}`,{headers:{'x-admin-key':key}});if(!r.ok)continue;
+   const u=URL.createObjectURL(await r.blob());
+   box.insertAdjacentHTML('beforeend',`<figure><img src="${u}" alt=""><figcaption class="note">${esc(s.captions?.[n]||'')}</figcaption></figure>`);}catch{}
+ }
+}
+const opts=sel=>districts.map(d=>`<option value="${esc(d.en)}"${d.en===sel?' selected':''}>${esc(d.en)} · ${esc(d.hi)}</option>`).join('');
+function card(s){
+ const el=document.createElement('div');el.className='card';
+ el.innerHTML=`<div class="who"><b>${esc(s.name)}</b> · ${esc(s.contact)} · sent ${esc(new Date(s.created).toLocaleString('en-IN',{dateStyle:'medium',timeStyle:'short'}))}${s.code?` · code ${esc(s.code)}`:''}</div>
+  <label>Headline</label><input type="text" class="t" value="${esc(s.title)}">
+  <div class="row"><div><label>District</label><select class="d">${opts(s.district)}</select></div><div><label>Town or village</label><input type="text" class="p" value="${esc(s.place||'')}"></div></div>
+  <label>Story</label><textarea class="b">${esc(s.body)}</textarea>
+  ${s.photos?'<label>Photos</label>':''}<div class="thumbs"></div>
+  <div class="actions"><button type="button" class="cbtn ok">Approve and publish</button><button type="button" class="cbtn red no">Reject and delete</button></div><div class="m" role="status"></div>`;
+ photos(s,el.querySelector('.thumbs'));
+ const say=(t,c)=>el.querySelector('.m').innerHTML=`<div class="msg ${c||''}">${esc(t)}</div>`;
+ const busy=v=>el.querySelectorAll('button').forEach(b=>b.disabled=v);
+ el.querySelector('.ok').onclick=async()=>{busy(true);
+  try{await api({action:'approve',id:s.id,title:el.querySelector('.t').value,body:el.querySelector('.b').value,district:el.querySelector('.d').value,place:el.querySelector('.p').value});
+   el.innerHTML=`<div class="msg ok">Published. <a href="/contributed?id=${s.id}" target="_blank">See it on the site ↗</a></div>`;setTimeout(load,1500);}
+  catch(e){say('Could not publish: '+e.message,'err');busy(false)}};
+ el.querySelector('.no').onclick=async()=>{if(!confirm('Delete this story and its photos? This cannot be undone.'))return;busy(true);
+  try{await api({action:'reject',id:s.id});el.remove();count(-1)}catch(e){say('Could not delete: '+e.message,'err');busy(false)}};
+ return el;
+}
+let pend=0;const count=d=>{pend+=d;$('pc').textContent=`(${pend})`};
+async function load(){
+ let j;
+ try{j=await api({action:'list'})}catch(e){if(e.status===401||e.status===429){signOut(e.status===429?'Too many tries. Wait 15 minutes.':'Wrong password.');return}$('pending').innerHTML=`<div class="msg err">${esc(e.message==='no password set'?'Set ADMIN_PASSWORD in Vercel first.':e.message==='no storage'?'Connect Upstash Redis in Vercel Storage first.':'Could not load: '+e.message)}</div>`;$('login').hidden=true;$('app').hidden=false;return}
+ $('login').hidden=true;$('app').hidden=false;
+ pend=0;count(j.pending.length);
+ $('codes').textContent=j.needsCode?'Contributors need a code (CONTRIBUTOR_CODES in Vercel). Send each one the link https://www.uttarpradeshstory.com/contribute?code=THEIR-CODE':'No contributor codes are set, so anyone with the link /contribute can send a story. Every story still waits here for you.';
+ $('pending').innerHTML=j.pending.length?'':'<p class="note">Nothing waiting. New stories will appear here.</p>';
+ for(const s of j.pending)$('pending').appendChild(card(s));
+ $('published').innerHTML=j.published.length?j.published.map(s=>`<div class="pub"><span><a href="/contributed?id=${s.id}" target="_blank"><b>${esc(s.title)}</b></a><br><span class="note">${esc(s.district)} · ${esc(s.name)} · ${esc(s.contact)}</span></span><button type="button" class="cbtn ghost" data-down="${s.id}">Take down</button></div>`).join(''):'<p class="note">None yet.</p>';
+}
+$('published').addEventListener('click',async e=>{const id=e.target.dataset?.down;if(!id||!confirm('Take this story off the site and delete it?'))return;
+ e.target.disabled=true;try{await api({action:'unpublish',id});load()}catch(err){alert('Could not take it down: '+err.message);e.target.disabled=false}});
+function signOut(m){key='';try{sessionStorage.removeItem('ups-admin')}catch{};$('app').hidden=true;$('login').hidden=false;$('lmsg').innerHTML=m?`<div class="msg err">${esc(m)}</div>`:''}
+$('login').addEventListener('submit',e=>{e.preventDefault();key=$('pw').value;try{sessionStorage.setItem('ups-admin',key)}catch{};$('pw').value='';load()});
+$('out').onclick=()=>signOut();$('refresh').onclick=load;
+fetch('/api/contribute').then(r=>r.json()).then(j=>{districts=j.districts||[]}).catch(()=>{}).finally(()=>{if(key)load()});
+}
+</script>
+</body>
+</html>

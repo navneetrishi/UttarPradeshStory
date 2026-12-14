@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>अपनी खबर भेजें · Uttar Pradesh Story</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="contrib.css">
+</head>
+<body>
+<header>
+  <div class="wrap mast">
+    <a class="logo" href="/"><img src="logo.png" alt="Uttar Pradesh Story" width="464" height="192"></a>
+    <div class="tools"><span id="today" hidden></span><button type="button" class="lang" id="lang" lang="en">English</button></div>
+  </div>
+</header>
+
+<main class="wrap cform">
+  <h1 data-t="cH">Send your story</h1>
+  <p class="lede" data-t="cLede">Tell us what is happening in your district. Every story is read by our editor before it appears on the site.</p>
+
+  <form id="f" novalidate>
+    <div id="codebox" hidden>
+      <label for="code"><span data-t="cCode">Contributor code</span> <small data-t="cCodeHelp">from the editor</small></label>
+      <input type="text" id="code" autocomplete="off">
+    </div>
+
+    <label for="title" data-t="cTitle">Headline</label>
+    <input type="text" id="title" maxlength="200" required>
+
+    <div class="row">
+      <div><label for="district" data-t="cDistrict">District</label><select id="district" required></select></div>
+      <div><label for="place"><span data-t="cPlace">Town or village</span> <small data-t="opt">(optional)</small></label><input type="text" id="place" maxlength="80"></div>
+    </div>
+
+    <label for="body"><span data-t="cBody">Your story</span> <small data-t="cBodyHelp">Hindi or English, as you like</small></label>
+    <textarea id="body" maxlength="12000" required></textarea>
+
+    <label data-t="cPhotos">Photos</label>
+    <p class="note" data-t="cPhotosHelp">Up to 4 photos you took yourself. Add a short caption to each.</p>
+    <label class="pick"><input type="file" id="files" accept="image/*" multiple><span data-t="cAdd">+ Add photos</span></label>
+    <div class="thumbs" id="thumbs"></div>
+
+    <div class="row">
+      <div><label for="name"><span data-t="cName">Your name</span> <small data-t="cNameHelp">shown with the story</small></label><input type="text" id="name" maxlength="80" autocomplete="name" required></div>
+      <div><label for="contact"><span data-t="cContact">Phone or email</span> <small data-t="cContactHelp">only the editor sees this</small></label><input type="text" id="contact" maxlength="120" autocomplete="tel" required></div>
+    </div>
+    <div class="hp" aria-hidden="true"><label for="website">Website</label><input type="text" id="website" tabindex="-1" autocomplete="off"></div>
+
+    <label class="check"><input type="checkbox" id="consent" required><span data-t="cConsent">This story is true to the best of my knowledge, the photos are my own, and Uttar Pradesh Story may edit and publish them.</span></label>
+
+    <div class="actions"><button class="cbtn" id="send" data-t="cSend">Send story</button></div>
+    <div id="msg" role="status" aria-live="polite"></div>
+  </form>
+</main>
+
+<footer><div class="wrap"><p class="note" data-t="cFoot">Stories appear only after the editor approves them. Your phone number or email is never published.</p></div></footer>
+
+<script src="common.js"></script>
+<script src="contrib-text.js"></script>
+<script>
+{
+const P=new URLSearchParams(location.search);
+let shots=[],cfg=null;
+const msg=(k,cls)=>{$('msg').innerHTML=k?`<div class="msg ${cls||''}">${esc(t(k)||k)}</div>`:''};
+
+// Shrink a photo in the browser to a JPEG at most 1600 px wide and about 600 KB, so uploads stay small on a phone connection.
+async function shrink(file){
+ const url=URL.createObjectURL(file);
+ try{
+  const im=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=url});
+  let max=1600,q=.82,out='';
+  for(let n=0;n<6;n++){
+   const s=Math.min(1,max/Math.max(im.naturalWidth,im.naturalHeight));
+   const c=document.createElement('canvas');c.width=Math.round(im.naturalWidth*s);c.height=Math.round(im.naturalHeight*s);
+   c.getContext('2d').drawImage(im,0,0,c.width,c.height);
+   out=c.toDataURL('image/jpeg',q);
+   if(out.length*.75<620*1024)return out;
+   if(q>.6)q-=.1;else max=Math.round(max*.8);
+  }
+  return out;
+ }finally{URL.revokeObjectURL(url)}
+}
+function drawThumbs(){
+ $('thumbs').innerHTML=shots.map((s,i)=>`<figure><img src="${s.data}" alt=""><button type="button" class="x" data-i="${i}" aria-label="${esc(t('cRemove'))}">×</button><input type="text" data-c="${i}" maxlength="160" placeholder="${esc(t('cCaption'))}" value="${esc(s.cap)}"></figure>`).join('');
+ $('files').closest('.pick').hidden=shots.length>=4;
+}
+$('thumbs').addEventListener('click',e=>{const b=e.target.closest('.x');if(b){shots.splice(+b.dataset.i,1);drawThumbs()}});
+$('thumbs').addEventListener('input',e=>{const i=e.target.dataset.c;if(i!=null)shots[+i].cap=e.target.value});
+$('files').addEventListener('change',async e=>{
+ const files=[...e.target.files].filter(f=>f.type.startsWith('image/')).slice(0,4-shots.length);e.target.value='';
+ msg('cWorking');
+ for(const f of files){try{shots.push({data:await shrink(f),cap:''})}catch{msg('cPhotoBad','err')}}
+ if($('msg').textContent===t('cWorking'))msg('');
+ drawThumbs();
+});
+
+function districts(){
+ if(!cfg)return;
+ const v=$('district').value;
+ $('district').innerHTML=`<option value="">${esc(t('cChoose'))}</option>`+cfg.districts.map(d=>`<option value="${esc(d.en)}">${esc(lang==='hi'?d.hi:d.en)}</option>`).join('');
+ $('district').value=v;
+}
+async function setup(){
+ try{cfg=await (await fetch('/api/contribute')).json()}catch{}
+ if(!cfg){msg('cFail','err');return}
+ if(!cfg.open){msg('cClosed','err');$('send').disabled=true}
+ districts();
+ const code=P.get('code')||'';
+ if(cfg.needsCode){$('code').value=code;$('codebox').hidden=!!code;}
+}
+
+$('f').addEventListener('submit',async e=>{
+ e.preventDefault();
+ const v=id=>$(id).value.trim();
+ const need=[['title','eTitle',v('title').length>=8],['district','eDistrict',!!v('district')],['body','eBody',v('body').length>=80],['name','eName',!!v('name')],['contact','eContact',/[0-9]{10}|@/.test(v('contact').replace(/[\s-]/g,''))],['consent','eConsent',$('consent').checked]];
+ if(cfg&&cfg.needsCode)need.unshift(['code','eCode',!!v('code')]);
+ const bad=need.find(x=>!x[2]);
+ if(bad){if(bad[0]==='code')$('codebox').hidden=false;msg(bad[1],'err');$(bad[0]).focus();return}
+ $('send').disabled=true;msg('cSending');
+ try{
+  const r=await fetch('/api/contribute',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({
+   code:v('code'),title:v('title'),district:v('district'),place:v('place'),body:$('body').value,name:v('name'),contact:v('contact'),
+   website:$('website').value,consent:$('consent').checked,photos:shots.map(s=>s.data),captions:shots.map(s=>s.cap)})});
+  const j=await r.json().catch(()=>({}));
+  if(r.ok&&j.ok){
+   $('f').querySelectorAll('input:not(#code),textarea').forEach(x=>{if(x.type==='checkbox')x.checked=false;else if(x.id!=='name'&&x.id!=='contact')x.value=''});
+   shots=[];drawThumbs();msg('cThanks','ok');$('msg').scrollIntoView({behavior:'smooth',block:'center'});
+  }else{
+   const k={code:'eCode',title:'eTitle',body:'eBody',district:'eDistrict',name:'eName',contact:'eContact',consent:'eConsent',photo:'cPhotoBad',busy:'eBusy',closed:'cClosed'}[j.error]||'cFail';
+   if(j.error==='code')$('codebox').hidden=false;
+   msg(k,'err');
+  }
+ }catch{msg('cFail','err')}
+ $('send').disabled=false;
+});
+onLangChange(()=>{districts();drawThumbs();if($('msg').firstChild)msg('')});
+applyText();drawThumbs();setup();
+}
+</script>
+</body>
+</html>

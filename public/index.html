@@ -108,12 +108,13 @@ function render(){
 function show(d){
  data=d;up=d.up||[];
  const hero=document.querySelector('.hero');hero.querySelector('img.ph')?.remove();
- const L=up.slice(0,10).find(s=>s.imageW>=1200)||up.slice(0,8).find(s=>s.image)||up[0];
+ const real=s=>s.image&&!s.imageRep;
+ const L=up.slice(0,10).find(s=>real(s)&&s.imageW>=1200)||up.slice(0,8).find(real)||up[0];
  const a=$('lead');
  if(L){leadKey=L.link;a.href=href(L);
-  if(L.image)hero.insertAdjacentHTML('afterbegin',img(L.image,'','').replace('<img','<img class="ph"'));
+  if(real(L))hero.insertAdjacentHTML('afterbegin',img(L.image,'','').replace('<img','<img class="ph"'));
   a.innerHTML=`<div class="kick">${esc(dn(L))} · ${esc(ago(L.time))}</div><h1>${esc(L.title)}</h1>${L.summary?`<p>${esc(L.summary)}</p>`:''}`;}
- let pics=up.filter(s=>s.image&&s.link!==leadKey).slice(0,5);
+ let pics=up.filter(s=>real(s)&&s.link!==leadKey).slice(0,5);
  if(pics.length<5)pics=pics.slice(0,3);
  $('pics').hidden=pics.length<3;
  $('picgrid').classList.toggle('n3',pics.length===3);

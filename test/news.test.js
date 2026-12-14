@@ -132,3 +132,28 @@ test('blurry photos are dropped and CDN thumbnails are upgraded', async () => {
   assert.strictEqual(await bestImage(['https://img.example.com/small-only.jpg'], f), null);
   assert.strictEqual((await bestImage(['https://img.example.com/small-x.jpg', 'https://img.example.com/big.jpg'], f)).url, 'https://img.example.com/big.jpg');
 });
+
+test('topics: stories get a photo of their subject', async () => {
+  const { topicOf } = require('../lib/topics');
+  assert.strictEqual(topicOf('Lucknow police arrest two in chain-snatching case').id, 'police');
+  assert.strictEqual(topicOf('मेरठ में बोर्ड परीक्षा की तारीखें घोषित').id, 'exam');
+  assert.strictEqual(topicOf('आगरा में घना कोहरा, ट्रेनें लेट').id, 'rail');
+  assert.strictEqual(topicOf('Gorakhpur AIIMS opens new ward').id, 'health');
+  assert.strictEqual(topicOf('Something entirely different'), null);
+  const cfg = require('../lib/config');
+  const saved = { ...cfg };
+  cfg.upFeeds = ['https://rss.example/up']; cfg.nationalFeeds = []; cfg.positiveFeeds = [];
+  process.env.PEXELS_API_KEY = 'px';
+  const xml = `<rss><channel><item><title>Kanpur police arrest gang of thieves - P</title><link>https://news.google.com/rss/articles/k</link><pubDate>${new Date().toUTCString()}</pubDate></item><item><title>Kanpur police begin night patrols - P</title><link>https://news.google.com/rss/articles/k2</link><pubDate>${new Date().toUTCString()}</pubDate></item></channel></rss>`;
+  const queries = [];
+  const fake = async (url) => {
+    if (url.includes('api.pexels.com')) { queries.push(new URL(url).searchParams.get('query')); return { ok: true, json: async () => ({ photos: [1, 2].map((i) => ({ width: 4000, url: 'https://pexels.example/p' + i, photographer: 'Asha ' + i, src: { original: 'https://images.pexels.com/photos/' + i + '/a.jpeg' } })) }) }; }
+    return { ok: true, text: async () => (url.includes('rss.example') ? xml : '') };
+  };
+  const d = await buildNews(fake);
+  delete process.env.PEXELS_API_KEY; Object.assign(cfg, saved);
+  assert.deepStrictEqual(queries, ['indian police officers']);
+  assert.ok(d.up.every((x) => x.imageRep && x.topic === 'police'));
+  assert.notStrictEqual(d.up[0].image, d.up[1].image);
+  assert.match(d.up[0].imageCredit, /Asha \d \/ Pexels/);
+});

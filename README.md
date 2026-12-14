@@ -22,6 +22,8 @@ The English / हिंदी button switches the whole page, including district
 
 Everything is free, and every photo is checked for sharpness. `lib/images.js` asks publisher CDNs for their large version, reads each photo's real size from its first bytes, and drops anything under 800×400 px; the home page's main story needs a photo at least 1200 px wide. Photos come from the publishers' feeds, or from the article's `og:image` where the link goes straight to the publisher (that page's `og:description` also gives the short summary). A story with no photo of its own shows a free Unsplash photo of its city or topic (Varanasi, Agra, Lucknow, Prayagraj, farming), labelled "Representative photo" / "प्रतीकात्मक तस्वीर". The list is `LIB` near the top of the script in `public/index.html`.
 
+**Relevant photos (free Pexels key).** `lib/topics.js` works out each story's subject from its headline, in Hindi or English (police, court, exams, schools, hospitals, trains, roads, fog, farming, cricket, festivals and more). If a story has no sharp photo of its own and `PEXELS_API_KEY` is set in Vercel, it gets a free [Pexels](https://www.pexels.com/api/) photo of that subject, labelled representative and credited to the photographer. One search per subject per refresh keeps well inside Pexels' free 200 an hour.
+
 `lib/gnewsapi.js` can add the paid GNews API if a `GNEWS_API_KEY` is ever set in Vercel; without a key it does nothing.
 
 ## Refresh

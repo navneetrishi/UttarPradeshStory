@@ -13,14 +13,15 @@ Photos come from the publishers' own feeds (media:content, enclosures or images 
 
 Headlines link to the original publishers; the site shows only the headline, photo, source and time.
 
-## Photos for every story (GNews API)
+## Hindi edition
 
-Google News RSS doesn't include photos, so the site can also use the [GNews API](https://gnews.io), which returns a photo with each article. To turn it on, add these in Vercel under **Settings → Environment Variables**, then redeploy:
+The English / हिंदी button switches the whole page, including district names. The Hindi edition reads Hindi feeds (Amar Ujala's UP feed and Hindi Google News searches, in `config.hi`) from `/api/news?lang=hi`. The choice is remembered, and `?lang=hi` links straight to the Hindi page.
 
-- `GNEWS_API_KEY`: your GNews API key.
-- `GNEWS_MAX`: articles per query. Use `25` on the Essential plan; leave it out on the free plan (10).
+## Photos
 
-Each refresh makes about 6 GNews requests. The free plan delays articles by 12 hours and is for non-commercial use only; Essential (€49.99/month) is real-time and allows commercial use.
+Everything is free. Photos come from the publishers' feeds, or from the article's `og:image` where the link goes straight to the publisher. A story with no photo of its own shows a free Unsplash photo of its city or topic (Varanasi, Agra, Lucknow, Prayagraj, farming), labelled "Representative photo" / "प्रतीकात्मक तस्वीर". The list is `LIB` near the top of the script in `public/index.html`.
+
+`lib/gnewsapi.js` can add the paid GNews API if a `GNEWS_API_KEY` is ever set in Vercel; without a key it does nothing.
 
 ## Refresh
 

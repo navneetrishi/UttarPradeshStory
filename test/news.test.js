@@ -97,3 +97,20 @@ test('GNews API stories are merged in with their photos', async () => {
   assert.strictEqual(agra[0].image, 'https://img.example.com/agra.jpg');
   assert.ok(!d.up.some((x) => /Silver Rate/.test(x.title)));
 });
+
+test('Hindi edition: districts, good news and filters', async () => {
+  assert.ok(isPositive({ title: 'आगरा की बेटी ने जीता स्वर्ण पदक', summary: '' }));
+  assert.ok(!isPositive({ title: 'लखनऊ में हादसा, दो घायल', summary: '' }));
+  assert.ok(!isPositive({ title: 'मेरठ में चोर गिरफ्तार, पुलिस ने किया सम्मान', summary: '' }));
+  assert.ok(isUp({ title: 'उत्तर प्रदेश में ठंड बढ़ी' }));
+  const cfg = require('../lib/config');
+  assert.ok(cfg.skipTitles.some((rx) => rx.test('आज का सोने का भाव: लखनऊ में गोल्ड रेट')));
+  const xml = `<rss><channel><item><title>वाराणसी में गंगा आरती के लिए नई व्यवस्था - अखबार</title><link>https://paper.example/hi1</link><pubDate>${new Date().toUTCString()}</pubDate></item></channel></rss>`;
+  const fake = async (url) => ({ ok: true, text: async () => (url.includes('hl=hi') && !url.includes('NATION') && !url.includes('%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%A8') ? xml : '') });
+  const d = await buildNews(fake, 'hi');
+  assert.strictEqual(d.lang, 'hi');
+  assert.strictEqual(d.up.length, 1);
+  assert.strictEqual(d.up[0].district, 'Varanasi');
+  assert.strictEqual(d.up[0].districtHi, 'वाराणसी');
+  assert.strictEqual(d.up[0].divisionHi, 'वाराणसी');
+});

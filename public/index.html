@@ -42,6 +42,12 @@ header{background:var(--jam);color:#fff;border-top:1px solid #ffffff22}
 .logo b{font-family:"Rozha One",serif;font-weight:400;font-size:clamp(38px,6vw,56px);line-height:1;color:#fff}
 .logo b i{font-style:normal;color:var(--mari)}
 .logo small{font-size:15px;color:#d9c6df}
+.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.lang{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #ffffff66;background:none;color:#fff;font-weight:800;cursor:pointer}
+.lang:hover{border-color:var(--mari)}
+figure.th{position:relative;margin:0}
+figure.th figcaption,.rep{position:absolute;left:6px;bottom:6px;font-size:12px;line-height:1.2;padding:2px 6px;border-radius:3px;background:#000a;color:#fff}
+.big,.pc{position:relative}
 .search{display:flex;background:#ffffff18;border-radius:999px;padding:4px 4px 4px 16px;align-items:center;width:min(320px,100%)}
 .search input{background:none;border:0;color:#fff;font-size:16px;flex:1;height:40px;outline:none}
 .search input::placeholder{color:#cbb6d2}
@@ -117,7 +123,9 @@ aside{display:flex;flex-direction:column;gap:clamp(28px,3vw,40px)}
 .pic-grid h3{font-size:clamp(19px,1.8vw,23px);color:#fff}
 .pic-grid a:first-child h3{font-size:clamp(26px,3vw,38px)}
 .pic-grid .kick{margin-bottom:4px}
-@media(max-width:760px){.pic-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pic-grid a:first-child{grid-column:1/-1;grid-row:auto;min-height:300px}.pic-grid a{min-height:200px}}
+/* three photos: one large, two stacked */
+.pic-grid.n3{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+@media(max-width:760px){.pic-grid,.pic-grid.n3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pic-grid a:first-child{grid-column:1/-1;grid-row:auto;min-height:300px}.pic-grid a{min-height:200px}}
 @media(max-width:460px){.pic-grid{grid-template-columns:minmax(0,1fr)}.pic-grid a:nth-child(n+4){display:none}}
 
 /* positive band */
@@ -146,45 +154,45 @@ footer .note{color:#c9b5d0;margin-top:24px}
 <body>
 
 <div class="strip"><div class="wrap">
-  <span class="live">Live</span>
+  <span class="live" data-t="live">Live</span>
   <div class="tick" aria-label="Latest headlines"><span id="tick"></span></div>
   <span class="date" id="today"></span>
 </div></div>
 
 <header>
   <div class="wrap mast">
-    <a class="logo" href="#top" id="top"><img src="logo.png" alt="Uttar Pradesh Story" width="464" height="192"><small>Every story from all 75 districts</small></a>
-    <form class="search" id="sf" role="search"><input id="q" type="search" placeholder="Search a district or story" aria-label="Search stories"><button>Search</button></form>
+    <a class="logo" href="#top" id="top"><img src="logo.png" alt="Uttar Pradesh Story" width="464" height="192"><small data-t="tagline">Every story from all 75 districts</small></a>
+    <div class="tools"><form class="search" id="sf" role="search"><input id="q" type="search" placeholder="Search a district or story" aria-label="Search stories" data-tp="searchPh"><button data-t="search">Search</button></form><button type="button" class="lang" id="lang" lang="hi">हिंदी</button></div>
   </div>
   <div class="wrap"><nav class="scroll" aria-label="Sections">
-    <a class="on" href="#up">Uttar Pradesh</a><a href="#desh">Desh · National</a><a href="#achhi">Achhi Khabar</a>
+    <a class="on" href="#up" data-t="navUp">Uttar Pradesh</a><a href="#desh" data-t="navNat">Desh · National</a><a href="#achhi" data-t="navPos">Achhi Khabar</a>
   </nav></div>
 </header>
 
 <section class="hero" aria-label="Lead story">
   <img class="bg" src="https://images.unsplash.com/photo-1514907351870-bd69558b9f20?auto=format&fit=crop&w=2000&q=80" alt="Boats on the Ganga at sunrise, Varanasi" referrerpolicy="no-referrer">
-  <div class="lead"><div class="wrap"><a href="#up" id="lead"><div class="kick">Uttar Pradesh</div><h1>Loading today's top story…</h1></a></div></div>
+  <div class="lead"><div class="wrap"><a href="#up" id="lead"><div class="kick">Uttar Pradesh</div><h1 data-t="loadingLead">Loading today's top story…</h1></a></div></div>
 </section>
 
 <section class="pics" id="pics" aria-labelledby="pich" hidden>
   <div class="wrap">
-    <div class="sec-h"><h2 id="pich">Aaj ki badi tasveer</h2><span>Today's stories in pictures</span></div>
+    <div class="sec-h"><h2 id="pich" data-t="pics">Aaj ki badi tasveer</h2><span data-t="picsSub">Today's stories in pictures</span></div>
     <div class="pic-grid" id="picgrid"></div>
   </div>
 </section>
 
 <div class="wrap main">
   <section id="up" aria-labelledby="uph">
-    <div class="sec-h"><h2 id="uph">Har khabar Uttar Pradesh ki</h2></div>
+    <div class="sec-h"><h2 id="uph" data-t="upH">Har khabar Uttar Pradesh ki</h2></div>
     <p class="note" id="updated"></p>
     <div class="chips" id="chips" role="group" aria-label="Filter by district"></div>
     <ul class="feed" id="feed"></ul>
-    <button class="more" id="more">Show more UP stories</button>
+    <button class="more" id="more" data-t="more">Show more UP stories</button>
   </section>
 
   <aside>
     <section id="desh" aria-labelledby="dh">
-      <div class="sec-h"><h2 id="dh">Desh ki badi khabrein</h2><span>Top national</span></div>
+      <div class="sec-h"><h2 id="dh" data-t="natH">Desh ki badi khabrein</h2><span data-t="natSub">Top national</span></div>
       <ol class="nat" id="nat"></ol>
     </section>
   </aside>
@@ -192,7 +200,7 @@ footer .note{color:#c9b5d0;margin-top:24px}
 
 <section class="pos" id="achhi" aria-labelledby="ah">
   <div class="wrap">
-    <div class="sec-h"><h2 id="ah">Achhi Khabar · Good news from UP</h2><span>People, villages and towns doing well</span></div>
+    <div class="sec-h"><h2 id="ah" data-t="posH">Achhi Khabar · Good news from UP</h2><span data-t="posSub">People, villages and towns doing well</span></div>
     <a class="big" id="posbig" href="#achhi"></a>
     <div class="pos-grid" id="posgrid"></div>
   </div>
@@ -201,12 +209,12 @@ footer .note{color:#c9b5d0;margin-top:24px}
 <footer>
   <div class="wrap">
     <div class="cols">
-      <div><a class="logo" href="#top"><img src="logo.png" alt="Uttar Pradesh Story" width="464" height="192" style="height:64px"></a><p>Every story from all 75 districts, the national news that matters, and the good news from home.</p></div>
-      <div><b>Sections</b><a href="#up">Uttar Pradesh</a><a href="#desh">National</a><a href="#achhi">Achhi Khabar</a></div>
+      <div><a class="logo" href="#top"><img src="logo.png" alt="Uttar Pradesh Story" width="464" height="192" style="height:64px"></a><p data-t="about">Every story from all 75 districts, the national news that matters, and the good news from home.</p></div>
+      <div><b data-t="sections">Sections</b><a href="#up" data-t="navUp">Uttar Pradesh</a><a href="#desh" data-t="national">National</a><a href="#achhi" data-t="navPos">Achhi Khabar</a></div>
       
       
     </div>
-    <p class="note">Headlines link to the original publishers. Cover photos by Frank Holleman and Julian Yu on Unsplash.</p>
+    <p class="note" data-t="credit">Headlines link to the original publishers. Photos marked representative are from Unsplash (Frank Holleman, Julian Yu, Manas Aggarwal, Gautam Krishnan, Jagamohan Senapati).</p>
   </div>
 </footer>
 
@@ -214,25 +222,55 @@ footer .note{color:#c9b5d0;margin-top:24px}
 {
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
-const ago=t=>{if(!t)return'';const m=Math.max(1,Math.round((Date.now()-new Date(t))/60000));return m<60?m+' min ago':m<1440?Math.round(m/60)+' hr ago':Math.round(m/1440)+' d ago'};
+const T={
+ en:{live:'Live',tagline:'Every story from all 75 districts',searchPh:'Search a district or story',search:'Search',navUp:'Uttar Pradesh',navNat:'Desh · National',navPos:'Achhi Khabar',
+  loadingLead:"Loading today's top story…",pics:'Aaj ki badi tasveer',picsSub:"Today's stories in pictures",upH:'Har khabar Uttar Pradesh ki',more:'Show more UP stories',
+  natH:'Desh ki badi khabrein',natSub:'Top national',posH:'Achhi Khabar · Good news from UP',posSub:'People, villages and towns doing well',
+  about:'Every story from all 75 districts, the national news that matters, and the good news from home.',sections:'Sections',national:'National',
+  credit:'Headlines link to the original publishers. Photos marked representative are from Unsplash (Frank Holleman, Julian Yu, Manas Aggarwal, Gautam Krishnan, Jagamohan Senapati).',
+  all:'All',good:'Achhi khabar',rep:'Representative photo',updated:'Updated',noMatch:'No stories match. Try another division or clear the search.',loading:'Loading the latest stories…',
+  fail:'Could not load the news right now. Please refresh in a minute.',posEmpty:'Good news from UP will appear here.',min:' min ago',hr:' hr ago',day:' d ago',toggle:'हिंदी',locale:'en-IN'},
+ hi:{live:'लाइव',tagline:'सभी 75 जिलों की हर खबर',searchPh:'जिला या खबर खोजें',search:'खोजें',navUp:'उत्तर प्रदेश',navNat:'देश',navPos:'अच्छी खबर',
+  loadingLead:'आज की बड़ी खबर लोड हो रही है…',pics:'आज की बड़ी तस्वीर',picsSub:'तस्वीरों में आज की खबरें',upH:'उत्तर प्रदेश की हर खबर',more:'यूपी की और खबरें',
+  natH:'देश की बड़ी खबरें',natSub:'राष्ट्रीय',posH:'अच्छी खबर · यूपी से',posSub:'लोग, गांव और शहर जो आगे बढ़ रहे हैं',
+  about:'सभी 75 जिलों की हर खबर, देश की जरूरी खबरें और घर से अच्छी खबरें।',sections:'सेक्शन',national:'देश',
+  credit:'शीर्षक मूल प्रकाशकों से जुड़े हैं। प्रतीकात्मक तस्वीरें Unsplash से (Frank Holleman, Julian Yu, Manas Aggarwal, Gautam Krishnan, Jagamohan Senapati)।',
+  all:'सभी',good:'अच्छी खबर',rep:'प्रतीकात्मक तस्वीर',updated:'अपडेट',noMatch:'कोई खबर नहीं मिली। दूसरा मंडल चुनें या खोज हटाएं।',loading:'ताज़ा खबरें लोड हो रही हैं…',
+  fail:'अभी खबरें लोड नहीं हो सकीं। कृपया एक मिनट बाद रिफ्रेश करें।',posEmpty:'यूपी की अच्छी खबरें यहां दिखेंगी।',min:' मिनट पहले',hr:' घंटे पहले',day:' दिन पहले',toggle:'English',locale:'hi-IN'}
+};
+let lang='en';
+try{lang=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ups-lang')||'en'}catch{}
+if(lang!=='hi')lang='en';
+const t=k=>T[lang][k]??T.en[k];
+const ago=v=>{if(!v)return'';const m=Math.max(1,Math.round((Date.now()-new Date(v))/60000));return m<60?m+t('min'):m<1440?Math.round(m/60)+t('hr'):Math.round(m/1440)+t('day')};
+const dn=s=>lang==='hi'?(s.districtHi||s.district):s.district;
 const ext=u=>/^https?:\/\//.test(u)?esc(u):'#';
-// Real photos used where a good news story has none of its own (free under the Unsplash License).
-const stock=['https://images.unsplash.com/photo-1514907351870-bd69558b9f20?auto=format&fit=crop&w=1200&q=75','https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=75'];
-let si=0;
-const pic=t=>`<img src="${stock[si++%stock.length]}" alt="" data-stock="1" referrerpolicy="no-referrer" loading="lazy">`;
-const img=(u,alt,lazy=true)=>/^https:\/\//.test(u||'')?`<img src="${esc(u)}" alt="${esc(alt)}" referrerpolicy="no-referrer" ${lazy?'loading="lazy"':''} decoding="async">`:'';
-const photo=(s)=>img(s.image,s.title)||pic(s.title);
-// A photo that fails to load: story rows drop it, cards fall back to the drawing, the hero goes back to the panorama.
-document.addEventListener('error',e=>{const el=e.target;if(el.tagName!=='IMG')return;
- if(el.classList.contains('ph')){el.remove();return}
- const g=el.closest('.pic-grid a');if(g){g.remove();return}
- const a=el.closest('a.ph');if(a){a.classList.remove('ph');el.remove();return}
- if(el.classList.contains('bg')){el.remove();return}
- const c=el.closest('.pc,.big');if(c){if(el.dataset.stock)el.remove();else el.outerHTML=pic(el.alt);}},true);
-const d=new Date();
-$('today').textContent=d.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 
-let up=[],filter='All',query='',shown=12,leadKey='';
+// Free representative photos (Unsplash License) for stories that have none of their own, matched to place or topic.
+const U=id=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=1200&q=75`;
+const LIB={varanasi:U('1514907351870-bd69558b9f20'),agra:U('1524492412937-b28074a5d7da'),lucknow:U('1675787755400-0f4ebb8d6c6e'),prayagraj:U('1742316963519-c60232da5c5c'),farm:U('1633410195091-bd66114cef5f'),field:U('1648102796336-0a5f2c417770')};
+const GENERIC=[LIB.varanasi,LIB.lucknow,LIB.agra,LIB.prayagraj];
+const stockFor=s=>{
+ const txt=s.title+' '+(s.summary||'');
+ if(/farm|crop|wheat|paddy|sugarcane|harvest|kisan|किसान|फसल|गन्ना|खेत|धान|गेहूं/i.test(txt))return /paddy|rice|धान/i.test(txt)?LIB.field:LIB.farm;
+ const k={Varanasi:'varanasi',Agra:'agra',Lucknow:'lucknow',Prayagraj:'prayagraj'}[s.division];
+ if(k)return LIB[k];
+ let h=0;for(const c of s.title)h=(h*31+c.charCodeAt(0))>>>0;return GENERIC[h%GENERIC.length];
+};
+const img=(u,alt,lazy=true)=>/^https:\/\//.test(u||'')?`<img src="${esc(u)}" alt="${esc(alt)}" referrerpolicy="no-referrer" ${lazy?'loading="lazy"':''} decoding="async">`:'';
+const stockImg=s=>`<img src="${stockFor(s)}" alt="" data-stock="1" referrerpolicy="no-referrer" loading="lazy">`;
+// A story's own photo, or a representative one with a label.
+const photo=s=>s.image?img(s.image,s.title):`<figure class="th">${stockImg(s)}<figcaption>${esc(t('rep'))}</figcaption></figure>`;
+// A photo that fails to load: the hero falls back to the cover photo, own photos swap to a representative one.
+document.addEventListener('error',e=>{const el=e.target;if(el.tagName!=='IMG')return;
+ if(el.classList.contains('ph')||el.classList.contains('bg')){el.remove();return}
+ const g=el.closest('.pic-grid a');if(g){g.remove();return}
+ if(el.dataset.stock){(el.closest('figure')||el).remove();return}
+ const s={title:el.alt||'',division:el.dataset.div||''};
+ el.outerHTML=`<figure class="th">${stockImg(s)}<figcaption>${esc(t('rep'))}</figcaption></figure>`;},true);
+
+let up=[],data=null,filter='All',query='',shown=12,leadKey='';
+const cache={};
 const chips=$('chips');
 function setF(v){filter=v;shown=12;for(const b of chips.children)b.setAttribute('aria-pressed',b.dataset.d===v);render();}
 chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setF(b.dataset.d)});
@@ -240,45 +278,66 @@ $('more').addEventListener('click',()=>{shown+=12;render()});
 $('sf').addEventListener('submit',e=>{e.preventDefault();query=$('q').value.trim();render();$('up').scrollIntoView({behavior:'smooth'})});
 $('q').addEventListener('input',e=>{query=e.target.value.trim();render()});
 
+function applyText(){
+ document.documentElement.lang=lang;
+ for(const el of document.querySelectorAll('[data-t]'))el.textContent=t(el.dataset.t);
+ for(const el of document.querySelectorAll('[data-tp]'))el.placeholder=t(el.dataset.tp);
+ $('lang').textContent=t('toggle');$('lang').lang=lang==='hi'?'en':'hi';
+ $('today').textContent=new Date().toLocaleDateString(t('locale'),{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+}
+
 function render(){
  const q=query.toLowerCase();
- const list=up.filter(s=>!(s.link===leadKey&&filter==='All'&&!q)&&(filter==='All'||s.division===filter)&&(!q||(s.district+' '+s.title+' '+s.summary).toLowerCase().includes(q)));
- $('feed').innerHTML=list.length?list.slice(0,shown).map((s,i)=>`<li class="${i===0&&filter==='All'&&!q?'top':''}"><a class="${s.image?'ph':''}" href="${ext(s.link)}" target="_blank" rel="noopener"><div class="d">${esc(s.district)}<small>${esc(ago(s.time))}</small></div><div><h3>${s.positive?'<span class="tag g">Achhi khabar</span>':''}${esc(s.title)}</h3>${s.summary?`<p>${esc(s.summary)}</p>`:''}</div>${img(s.image,'')}</a></li>`).join(''):`<li class="empty">${up.length?'No stories match. Try another division or clear the search.':'Loading the latest stories…'}</li>`;
+ const list=up.filter(s=>!(s.link===leadKey&&filter==='All'&&!q)&&(filter==='All'||s.division===filter)&&(!q||(s.district+' '+(s.districtHi||'')+' '+s.title+' '+s.summary).toLowerCase().includes(q)));
+ $('feed').innerHTML=list.length?list.slice(0,shown).map((s,i)=>`<li class="${i===0&&filter==='All'&&!q?'top':''}"><a class="ph" href="${ext(s.link)}" target="_blank" rel="noopener"><div class="d">${esc(dn(s))}<small>${esc(ago(s.time))}</small></div><div><h3>${s.positive?`<span class="tag g">${esc(t('good'))}</span>`:''}${esc(s.title)}</h3>${s.summary?`<p>${esc(s.summary)}</p>`:''}</div>${photo(s)}</a></li>`).join(''):`<li class="empty">${esc(up.length?t('noMatch'):data?t('noMatch'):t('loading'))}</li>`;
  $('more').hidden=list.length<=shown;
 }
 
-function show(data){
- up=data.up||[];
+function show(d){
+ data=d;up=d.up||[];
+ const hero=document.querySelector('.hero');hero.querySelector('img.ph')?.remove();
  const L=up.slice(0,8).find(s=>s.image)||up[0];
- if(L){leadKey=L.link;const a=$('lead');a.href=L.link;a.target='_blank';a.rel='noopener';
-  const hero=document.querySelector('.hero');hero.querySelector('img.ph')?.remove();
+ const a=$('lead');
+ if(L){leadKey=L.link;a.href=L.link;a.target='_blank';a.rel='noopener';
   if(L.image)hero.insertAdjacentHTML('afterbegin',img(L.image,'','').replace('<img','<img class="ph"'));
-  a.innerHTML=`<div class="kick">${esc(L.district)} · ${esc(ago(L.time))}</div><h1>${esc(L.title)}</h1>${L.summary?`<p>${esc(L.summary)}</p>`:''}`;}
- const pics=up.filter(s=>s.image&&s.link!==leadKey).slice(0,5);
+  a.innerHTML=`<div class="kick">${esc(dn(L))} · ${esc(ago(L.time))}</div><h1>${esc(L.title)}</h1>${L.summary?`<p>${esc(L.summary)}</p>`:''}`;}
+ let pics=up.filter(s=>s.image&&s.link!==leadKey).slice(0,5);
+ if(pics.length<5)pics=pics.slice(0,3);
  $('pics').hidden=pics.length<3;
- $('picgrid').innerHTML=pics.map(s=>`<a href="${ext(s.link)}" target="_blank" rel="noopener">${img(s.image,s.title)}<div class="cap"><div class="kick">${esc(s.district)} · ${esc(ago(s.time))}</div><h3>${esc(s.title)}</h3></div></a>`).join('');
- const tk=up.slice(1,9).map(s=>`${s.district}: ${s.title}`).join('   ·   ');
+ $('picgrid').classList.toggle('n3',pics.length===3);
+ $('picgrid').innerHTML=pics.map(s=>`<a href="${ext(s.link)}" target="_blank" rel="noopener">${img(s.image,s.title)}<div class="cap"><div class="kick">${esc(dn(s))} · ${esc(ago(s.time))}</div><h3>${esc(s.title)}</h3></div></a>`).join('');
+ const tk=up.slice(1,9).map(s=>`${dn(s)}: ${s.title}`).join('   ·   ');
  $('tick').textContent=tk?tk+'   ·   '+tk:'';
- const divs={};for(const s of up)divs[s.division]=(divs[s.division]||0)+1;
- const counts=Object.entries(divs).sort((a,b)=>b[1]-a[1]);
- chips.innerHTML=['All',...counts.map(c=>c[0])].map(v=>`<button type="button" data-d="${esc(v)}" aria-pressed="${v===filter}">${esc(v)}</button>`).join('');
- $('nat').innerHTML=(data.national||[]).map(n=>`<li><a href="${ext(n.link)}" target="_blank" rel="noopener"><div><h3>${esc(n.title)}</h3><div class="meta">${esc(ago(n.time))}</div></div></a></li>`).join('');
- const [b,...rest]=data.positive||[];
- if(b){const big=$('posbig');big.href=b.link;big.target='_blank';big.rel='noopener';
-  big.innerHTML=`${photo(b)}<div class="pc"><div><span class="tag">${esc(b.district)}</span></div><h3>${esc(b.title)}</h3>${b.summary?`<p>${esc(b.summary)}</p>`:''}<div class="meta">${esc(ago(b.time))}</div></div>`;}
- else $('posbig').innerHTML='<p>Good news from UP will appear here.</p>';
- $('posgrid').innerHTML=rest.slice(0,rest.length>=8?8:4).map(p=>`<a class="pc" href="${ext(p.link)}" target="_blank" rel="noopener">${photo(p)}<div><span class="tag">${esc(p.district)}</span></div><h3>${esc(p.title)}</h3><div class="meta">${esc(ago(p.time))}</div></a>`).join('');
- $('updated').textContent=data.updated?'Updated '+new Date(data.updated).toLocaleTimeString('en-IN',{hour:'numeric',minute:'2-digit'}):'';
+ const divs={},names={};for(const s of up){divs[s.division]=(divs[s.division]||0)+1;names[s.division]=lang==='hi'?(s.divisionHi||s.division):s.division}
+ const order=Object.keys(divs).sort((x,y)=>divs[y]-divs[x]);
+ if(filter!=='All'&&!divs[filter])filter='All';
+ chips.innerHTML=[['All',t('all')],...order.map(v=>[v,names[v]])].map(([v,n])=>`<button type="button" data-d="${esc(v)}" aria-pressed="${v===filter}">${esc(n)}</button>`).join('');
+ $('nat').innerHTML=(d.national||[]).map(n=>`<li><a href="${ext(n.link)}" target="_blank" rel="noopener"><div><h3>${esc(n.title)}</h3><div class="meta">${esc(ago(n.time))}</div></div></a></li>`).join('');
+ const [b,...rest]=d.positive||[];
+ const big=$('posbig');
+ if(b){big.href=b.link;big.target='_blank';big.rel='noopener';
+  big.innerHTML=`${photo(b)}<div class="pc"><div><span class="tag">${esc(dn(b))}</span></div><h3>${esc(b.title)}</h3>${b.summary?`<p>${esc(b.summary)}</p>`:''}<div class="meta">${esc(ago(b.time))}</div></div>`;}
+ else big.innerHTML=`<p>${esc(t('posEmpty'))}</p>`;
+ $('posgrid').innerHTML=rest.slice(0,rest.length>=8?8:4).map(p=>`<a class="pc" href="${ext(p.link)}" target="_blank" rel="noopener">${photo(p)}<div><span class="tag">${esc(dn(p))}</span></div><h3>${esc(p.title)}</h3><div class="meta">${esc(ago(p.time))}</div></a>`).join('');
+ $('updated').textContent=d.updated?t('updated')+' '+new Date(d.updated).toLocaleTimeString(t('locale'),{hour:'numeric',minute:'2-digit'}):'';
  render();
 }
 
-async function load(){
- try{const r=await fetch('/api/news');if(!r.ok)throw 0;show(await r.json());}
- catch{if(!up.length){$('feed').innerHTML='<li class="empty">Could not load the news right now. Please refresh in a minute.</li>';}}
+async function load(force){
+ const l=lang;
+ if(cache[l]&&!force){show(cache[l]);return}
+ try{const r=await fetch('/api/news'+(l==='hi'?'?lang=hi':''));if(!r.ok)throw 0;const d=await r.json();cache[l]=d;if(l===lang)show(d);}
+ catch{if(l===lang&&!up.length)$('feed').innerHTML=`<li class="empty">${esc(t('fail'))}</li>`;}
 }
-render();load();
+$('lang').addEventListener('click',()=>{
+ lang=lang==='hi'?'en':'hi';
+ try{localStorage.setItem('ups-lang',lang)}catch{}
+ try{const u=new URL(location.href);if(lang==='hi')u.searchParams.set('lang','hi');else u.searchParams.delete('lang');history.replaceState(null,'',u)}catch{}
+ up=[];data=null;filter='All';applyText();render();load();
+});
+applyText();render();load();
 // The news refreshes every 6 hours; an open page picks it up without a reload.
-setInterval(load,6*60*60*1000);
+setInterval(()=>load(true),6*60*60*1000);
 }
 </script>
 </body>

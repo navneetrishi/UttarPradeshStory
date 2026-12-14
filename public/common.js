@@ -9,7 +9,7 @@ const T={
   credit:'Each story here is a short summary with a link to the original publisher for the full article. Photos marked representative are from Pexels and Unsplash (Frank Holleman, Julian Yu, Manas Aggarwal, Gautam Krishnan, Jagamohan Senapati).',
   all:'All',good:'Achhi khabar',rep:'Representative photo',updated:'Updated',noMatch:'No stories match. Try another area or clear the search.',loading:'Loading the latest stories…',
   fail:'Could not load the news right now. Please refresh in a minute.',posEmpty:'Good news from UP will appear here.',min:' min ago',hr:' hr ago',day:' days ago',toggle:'हिंदी',locale:'en-IN',
-  readFull:'Read the full story at',readFullNoSrc:'Read the full story',moreFrom:'More from {d}',latest:'Latest from Uttar Pradesh',notFound:'This story has moved out of the latest news.',back:'See all of today’s stories',goodH:'More good news',top:'Top stories'},
+  readFull:'Read the full story at',readFullNoSrc:'Read the full story',moreFrom:'More from {d}',latest:'Latest from Uttar Pradesh',notFound:'This story has moved out of the latest news.',back:'See all of today’s stories',goodH:'More good news',top:'Top stories',writing:'Writing the full story…',basedOn:'Based on reporting by',basedOnNoSrc:'Original report'},
  hi:{live:'लाइव',tagline:'सभी 75 जिलों की हर खबर',searchPh:'जिला या खबर खोजें',search:'खोजें',navUp:'उत्तर प्रदेश',navNat:'देश',navPos:'अच्छी खबर',
   loadingLead:'आज की बड़ी खबर लोड हो रही है…',pics:'आज की बड़ी तस्वीर',picsSub:'तस्वीरों में आज की खबरें',upH:'उत्तर प्रदेश की हर खबर',more:'यूपी की और खबरें',
   natH:'देश की बड़ी खबरें',natSub:'राष्ट्रीय',posH:'अच्छी खबर · यूपी से',posSub:'लोग, गांव और शहर जो आगे बढ़ रहे हैं',
@@ -17,7 +17,7 @@ const T={
   credit:'यहां हर खबर का संक्षिप्त सार है, पूरी खबर के लिए मूल प्रकाशक का लिंक दिया गया है। प्रतीकात्मक तस्वीरें Pexels और Unsplash से (Frank Holleman, Julian Yu, Manas Aggarwal, Gautam Krishnan, Jagamohan Senapati)।',
   all:'सभी',good:'अच्छी खबर',rep:'प्रतीकात्मक तस्वीर',updated:'अपडेट',noMatch:'कोई खबर नहीं मिली। दूसरा क्षेत्र चुनें या खोज हटाएं।',loading:'ताज़ा खबरें लोड हो रही हैं…',
   fail:'अभी खबरें लोड नहीं हो सकीं। कृपया एक मिनट बाद रिफ्रेश करें।',posEmpty:'यूपी की अच्छी खबरें यहां दिखेंगी।',min:' मिनट पहले',hr:' घंटे पहले',day:' दिन पहले',toggle:'English',locale:'hi-IN',
-  readFull:'पूरी खबर पढ़ें:',readFullNoSrc:'पूरी खबर पढ़ें',moreFrom:'{d} की और खबरें',latest:'उत्तर प्रदेश की ताज़ा खबरें',notFound:'यह खबर अब ताज़ा खबरों में नहीं है।',back:'आज की सभी खबरें देखें',goodH:'और अच्छी खबरें',top:'मुख्य खबरें'}
+  readFull:'पूरी खबर पढ़ें:',readFullNoSrc:'पूरी खबर पढ़ें',moreFrom:'{d} की और खबरें',latest:'उत्तर प्रदेश की ताज़ा खबरें',notFound:'यह खबर अब ताज़ा खबरों में नहीं है।',back:'आज की सभी खबरें देखें',goodH:'और अच्छी खबरें',top:'मुख्य खबरें',writing:'पूरी खबर तैयार की जा रही है…',basedOn:'मूल रिपोर्ट:',basedOnNoSrc:'मूल रिपोर्ट'}
 };
 let lang='hi';
 try{lang=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ups-lang')||'hi'}catch{}

@@ -157,3 +157,23 @@ test('topics: stories get a photo of their subject', async () => {
   assert.notStrictEqual(d.up[0].image, d.up[1].image);
   assert.match(d.up[0].imageCredit, /Asha \d \/ Pexels/);
 });
+
+test('writer: reads the article and keeps only a 200-400 word original report', async () => {
+  const { writeStory, extractArticle, words } = require('../lib/writer');
+  const body = Array.from({ length: 30 }, (_, i) => `Sentence ${i} about the new bridge in Kanpur that officials opened on Monday for traffic.`).join(' ');
+  const html = `<html><script type="application/ld+json">${JSON.stringify({ '@type': 'NewsArticle', articleBody: body })}</script><p>Subscribe to our newsletter</p></html>`;
+  assert.ok(words(extractArticle(html)) > 300);
+  const para = Array.from({ length: 60 }, () => 'word').join(' ');
+  let sent;
+  const fake = async (url, opts) => { sent = { url, body: JSON.parse(opts.body), key: opts.headers['x-goog-api-key'] }; return { ok: true, status: 200, json: async () => ({ candidates: [{ content: { parts: [{ text: JSON.stringify({ headline: 'Kanpur bridge opens', summary: 'A new bridge opened.', paragraphs: [para, para, para, para] }) }] } }] }) }; };
+  const out = await writeStory({ title: 'Kanpur bridge opens', html, lang: 'en' }, fake, 'k');
+  assert.strictEqual(out.words, 240);
+  assert.strictEqual(out.paragraphs.length, 4);
+  assert.match(sent.url, /generativelanguage\.googleapis\.com\/v1beta\/models\/[^:]+:generateContent/);
+  assert.strictEqual(sent.key, 'k');
+  assert.match(sent.body.contents[0].parts[0].text, /ONLY on the facts/);
+  assert.deepStrictEqual(await writeStory({ title: 't', html: '<p>short</p>', lang: 'en' }, fake, 'k'), { error: 'source too short' });
+  const tooShort = async () => ({ ok: true, status: 200, json: async () => ({ candidates: [{ content: { parts: [{ text: JSON.stringify({ headline: 'h', paragraphs: ['only a few words'] }) }] } }] }) });
+  assert.match((await writeStory({ title: 't', html, lang: 'en' }, tooShort, 'k')).error, /^length/);
+  assert.deepStrictEqual(await writeStory({ title: 't', html, lang: 'en' }, async () => ({ ok: false, status: 429 }), 'k'), { error: 'quota' });
+});

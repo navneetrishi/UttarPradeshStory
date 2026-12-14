@@ -63,6 +63,22 @@
 const id=new URLSearchParams(location.search).get('id')||'';
 let data=null;
 const card=s=>`<a class="pc" href="${href(s)}">${photo(s)}<div><span class="tag">${esc(dn(s))}</span></div><h3>${esc(s.title)}</h3><div class="meta">${esc(ago(s.time))}</div></a>`;
+// The full on-site write-up: written once by AI from the publisher's report, then saved.
+// While it's being written the page waits and asks again; if it can't be written the summary stays.
+async function full(s,tries){
+ const body=$('body');if(!body)return;
+ try{
+  const r=await fetch(`/api/story?id=${encodeURIComponent(id)}&lang=${lang}`);
+  const j=await r.json();
+  if(j.status==='writing'&&tries<4){setTimeout(()=>full(s,tries+1),6000);return}
+  if(j.status==='full'&&Array.isArray(j.paragraphs)){
+   $('sh').textContent=j.headline||s.title;document.title=(j.headline||s.title)+' · Uttar Pradesh Story';
+   if(j.summary){$('sf2').textContent=j.summary;$('sf2').hidden=false}
+   body.innerHTML=j.paragraphs.map(p=>`<p>${esc(p)}</p>`).join('');return;
+  }
+ }catch{}
+ body.innerHTML='';
+}
 function show(){
  const all=[...(data.up||[]),...(data.positive||[]),...(data.national||[])];
  const s=all.find(x=>x.id===id);
@@ -77,11 +93,13 @@ function show(){
   const fig=s.image&&!s.imageRep?`<figure class="hero-ph">${img(s.image,s.title,false).replace('<img',`<img data-div="${esc(s.division||'')}"`)}</figure>`:`<figure class="hero-ph th">${s.image?img(s.image,s.title,false).replace('<img','<img data-stock="1"'):stockImg(s).replace(' loading="lazy"','')}<figcaption>${esc(t('rep'))}${s.imageCredit?' · '+esc(s.imageCredit):''}</figcaption></figure>`;
   main.innerHTML=`<article>
    <div class="kick">${s.district?esc(dn(s))+' · ':''}${esc(ago(s.time))}</div>
-   <h1>${esc(s.title)}</h1>
-   ${s.summary?`<p class="standfirst">${esc(s.summary)}</p>`:''}
+   <h1 id="sh">${esc(s.title)}</h1>
+   <p class="standfirst" id="sf2"${s.summary?'':' hidden'}>${esc(s.summary||'')}</p>
    ${fig}
-   <p class="credit">${src?esc(t('readFull'))+' ':''}<a href="${ext(s.link)}" target="_blank" rel="noopener">${esc(src||t('readFullNoSrc'))} ↗</a></p>
+   <div class="body" id="body"><p class="note">${esc(t('writing'))}</p></div>
+   <p class="credit">${src?esc(t('basedOn'))+' ':''}<a href="${ext(s.link)}" target="_blank" rel="noopener">${esc(src||t('basedOnNoSrc'))} ↗</a></p>
   </article>`;
+  full(s,0);
  }
  // Related: same division first, then good news for a good-news story, then the latest.
  const pool=(data.up||[]).filter(x=>x.id!==id);

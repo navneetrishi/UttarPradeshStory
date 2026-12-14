@@ -26,6 +26,17 @@ Everything is free, and every photo is checked for sharpness. `lib/images.js` as
 
 `lib/gnewsapi.js` can add the paid GNews API if a `GNEWS_API_KEY` is ever set in Vercel; without a key it does nothing.
 
+## Full stories on the site (free Gemini tier)
+
+When a reader opens a story, `/api/story` writes an original 200 to 400 word report from the publisher's article with Google's free Gemini API, saves it for 30 days, and shows it on the story page. Later readers get the saved copy, so each story is written only once. The model is told to use only the facts in the article and to write in its own words; the publisher's text itself is never shown. A small "Based on reporting by" link stays at the bottom.
+
+Set up (all free):
+1. Get an API key at [Google AI Studio](https://aistudio.google.com/apikey) and add it in Vercel as `GEMINI_API_KEY`.
+2. In Vercel, open **Storage → Create → Upstash Redis** (free plan) and connect it to this project. Vercel adds the connection settings itself.
+3. Redeploy.
+
+Limits: the free tier allows a limited number of requests a day. `GEMINI_DAILY_LIMIT` (default 200) stops writing for the day before that; until the next day, new stories show their summary. Stories that come through Google News links can't be read, so they keep their summary. `GEMINI_MODEL` picks another model if the default stops being available. Google may use free-tier requests to improve its products; only public news text is sent.
+
 ## Refresh
 
 The news is fetched again every 6 hours (`s-maxage` in `api/news.js`), and an open page reloads it on the same schedule (`setInterval` at the end of `public/index.html`).

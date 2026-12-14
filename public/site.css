@@ -158,3 +158,5 @@ footer .note{color:#c9b5d0;margin-top:24px}
 .latest{padding-block:clamp(28px,4vw,52px);max-width:900px}
 a.more{display:inline-flex;align-items:center}
 @media(max-width:600px){.rel-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.rel .pc h3{font-size:17px}}
+.story .body p{font-size:clamp(17px,1.8vw,19px);line-height:1.75;margin:0 0 16px;max-width:68ch}
+.story .body{margin:22px 0 8px}

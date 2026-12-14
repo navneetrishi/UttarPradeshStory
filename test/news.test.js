@@ -66,3 +66,13 @@ test('city feeds tag stories, photos carry over between copies, og:image fills g
   assert.strictEqual(drain.image, 'https://img.example.com/drain.jpg');
   assert.strictEqual(d.up.find((x) => x.title.startsWith('Kanpur')).image, '');
 });
+
+test('price tickers and politics stay out', () => {
+  const cfg = require('../lib/config');
+  assert.ok(cfg.skipTitles.some((rx) => rx.test('Gold Rate Today in Jhansi 14th December')));
+  assert.ok(cfg.skipTitles.some((rx) => rx.test('Silver Rate Today in Uttar Pradesh')));
+  assert.ok(!cfg.skipTitles.some((rx) => rx.test('Mirzapur girl wins gold in boxing')));
+  assert.ok(!isPositive({ title: 'Yogi launches campaign for BJP 2027 poll manifesto', summary: '' }));
+  assert.ok(!isPositive({ title: 'Pak drones were like sparklers during Op Sindoor', summary: '' }));
+  assert.ok(isPositive({ title: 'Lulu Group opens food processing hub in Greater Noida', summary: '' }));
+});

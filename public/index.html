@@ -105,13 +105,18 @@ aside{display:flex;flex-direction:column;gap:clamp(28px,3vw,40px)}
 .nat h3{font-size:19px}
 .nat .meta{margin-top:4px}
 
-/* division bars */
-.bars{display:grid;gap:8px}
-.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 34px;gap:10px;align-items:center;font-size:15px;background:none;border:0;color:var(--ink);padding:4px 0;cursor:pointer;text-align:left;min-height:36px}
-.bar i{display:block;height:14px;background:var(--jam);border-radius:0 3px 3px 0}
-:root[data-theme=dark] .bar i{background:var(--mari)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .bar i{background:var(--mari)}}
-.bar b{text-align:right}
+/* picture band */
+.pics{background:var(--jam2);padding-block:clamp(28px,4vw,52px)}
+.pic-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,2vw,24px)}
+.pic-grid a{position:relative;display:block;border-radius:6px;overflow:hidden;background:#1a0822;color:#fff;min-height:220px}
+.pic-grid a:first-child{grid-row:span 2;min-height:440px}
+.pic-grid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic-grid .cap{position:absolute;inset:auto 0 0 0;padding:clamp(14px,2vw,22px);background:linear-gradient(180deg,#1a082200,#1a0822e6 45%)}
+.pic-grid h3{font-size:clamp(19px,1.8vw,23px);color:#fff}
+.pic-grid a:first-child h3{font-size:clamp(26px,3vw,38px)}
+.pic-grid .kick{margin-bottom:4px}
+@media(max-width:760px){.pic-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pic-grid a:first-child{grid-column:1/-1;grid-row:auto;min-height:300px}.pic-grid a{min-height:200px}}
+@media(max-width:460px){.pic-grid{grid-template-columns:minmax(0,1fr)}.pic-grid a:nth-child(n+4){display:none}}
 
 /* positive band */
 .pos{background:var(--tealbg);color:#fff;padding-block:clamp(32px,5vw,64px)}
@@ -151,7 +156,7 @@ footer .note{color:#c9b5d0;margin-top:24px}
     <form class="search" id="sf" role="search"><input id="q" type="search" placeholder="Search a district or story" aria-label="Search stories"><button>Search</button></form>
   </div>
   <div class="wrap"><nav class="scroll" aria-label="Sections">
-    <a class="on" href="#up">Uttar Pradesh</a><a href="#desh">Desh · National</a><a href="#achhi">Achhi Khabar</a><a href="#mandal">Divisions</a>
+    <a class="on" href="#up">Uttar Pradesh</a><a href="#desh">Desh · National</a><a href="#achhi">Achhi Khabar</a>
   </nav></div>
 </header>
 
@@ -202,9 +207,16 @@ footer .note{color:#c9b5d0;margin-top:24px}
   <div class="lead"><div class="wrap"><a href="#up" id="lead"><div class="kick">Uttar Pradesh</div><h1>Loading today's top story…</h1></a></div></div>
 </section>
 
+<section class="pics" id="pics" aria-labelledby="pich" hidden>
+  <div class="wrap">
+    <div class="sec-h"><h2 id="pich">Aaj ki badi tasveer</h2><span>Today's stories in pictures</span></div>
+    <div class="pic-grid" id="picgrid"></div>
+  </div>
+</section>
+
 <div class="wrap main">
   <section id="up" aria-labelledby="uph">
-    <div class="sec-h"><h2 id="uph">Har khabar Uttar Pradesh ki</h2><span id="count"></span></div>
+    <div class="sec-h"><h2 id="uph">Har khabar Uttar Pradesh ki</h2></div>
     <p class="note" id="updated"></p>
     <div class="chips" id="chips" role="group" aria-label="Filter by district"></div>
     <ul class="feed" id="feed"></ul>
@@ -215,10 +227,6 @@ footer .note{color:#c9b5d0;margin-top:24px}
     <section id="desh" aria-labelledby="dh">
       <div class="sec-h"><h2 id="dh">Desh ki badi khabrein</h2><span>Top national</span></div>
       <ol class="nat" id="nat"></ol>
-    </section>
-    <section id="mandal" aria-labelledby="mh">
-      <div class="sec-h"><h2 id="mh">Stories by division</h2><span>Tap to filter</span></div>
-      <div class="bars" id="bars"></div>
     </section>
   </aside>
 </div>
@@ -235,7 +243,7 @@ footer .note{color:#c9b5d0;margin-top:24px}
   <div class="wrap">
     <div class="cols">
       <div><a class="logo" href="#top"><img src="logo.png" alt="Uttar Pradesh Story" width="464" height="192" style="height:64px"></a><p>Every story from all 75 districts, the national news that matters, and the good news from home.</p></div>
-      <div><b>Sections</b><a href="#up">Uttar Pradesh</a><a href="#desh">National</a><a href="#achhi">Achhi Khabar</a><a href="#mandal">Divisions</a></div>
+      <div><b>Sections</b><a href="#up">Uttar Pradesh</a><a href="#desh">National</a><a href="#achhi">Achhi Khabar</a></div>
       
       
     </div>
@@ -262,6 +270,7 @@ const photo=(s)=>img(s.image,s.title)||pic(s.title);
 // A photo that fails to load: story rows drop it, cards fall back to the drawing, the hero goes back to the panorama.
 document.addEventListener('error',e=>{const el=e.target;if(el.tagName!=='IMG')return;
  if(el.classList.contains('ph')){el.closest('.hero').classList.remove('has-ph');el.remove();return}
+ const g=el.closest('.pic-grid a');if(g){g.remove();return}
  const a=el.closest('a.ph');if(a){a.classList.remove('ph');el.remove();return}
  const c=el.closest('.pc,.big');if(c){el.outerHTML=pic(el.alt);}},true);
 const d=new Date();
@@ -274,13 +283,11 @@ chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setF(
 $('more').addEventListener('click',()=>{shown+=12;render()});
 $('sf').addEventListener('submit',e=>{e.preventDefault();query=$('q').value.trim();render();$('up').scrollIntoView({behavior:'smooth'})});
 $('q').addEventListener('input',e=>{query=e.target.value.trim();render()});
-$('bars').addEventListener('click',e=>{const b=e.target.closest('.bar');if(b){setF(b.dataset.d);$('up').scrollIntoView({behavior:'smooth'})}});
 
 function render(){
  const q=query.toLowerCase();
- const list=up.filter(s=>!(s.link===leadKey&&filter==='All'&&!q)&&(filter==='All'||s.division===filter)&&(!q||(s.district+' '+s.title+' '+s.summary+' '+s.source).toLowerCase().includes(q)));
- $('count').textContent=`${list.length} stories${filter!=='All'?' in '+filter+' division':''}`;
- $('feed').innerHTML=list.length?list.slice(0,shown).map((s,i)=>`<li class="${i===0&&filter==='All'&&!q?'top':''}"><a class="${s.image?'ph':''}" href="${ext(s.link)}" target="_blank" rel="noopener"><div class="d">${esc(s.district)}<small>${esc(ago(s.time))}</small></div><div><h3>${s.positive?'<span class="tag g">Achhi khabar</span>':''}${esc(s.title)}</h3><p>${esc(s.summary||s.source)}</p></div>${img(s.image,'')}</a></li>`).join(''):`<li class="empty">${up.length?'No stories match. Try another division or clear the search.':'Loading the latest stories…'}</li>`;
+ const list=up.filter(s=>!(s.link===leadKey&&filter==='All'&&!q)&&(filter==='All'||s.division===filter)&&(!q||(s.district+' '+s.title+' '+s.summary).toLowerCase().includes(q)));
+ $('feed').innerHTML=list.length?list.slice(0,shown).map((s,i)=>`<li class="${i===0&&filter==='All'&&!q?'top':''}"><a class="${s.image?'ph':''}" href="${ext(s.link)}" target="_blank" rel="noopener"><div class="d">${esc(s.district)}<small>${esc(ago(s.time))}</small></div><div><h3>${s.positive?'<span class="tag g">Achhi khabar</span>':''}${esc(s.title)}</h3>${s.summary?`<p>${esc(s.summary)}</p>`:''}</div>${img(s.image,'')}</a></li>`).join(''):`<li class="empty">${up.length?'No stories match. Try another division or clear the search.':'Loading the latest stories…'}</li>`;
  $('more').hidden=list.length<=shown;
 }
 
@@ -290,20 +297,21 @@ function show(data){
  if(L){leadKey=L.link;const a=$('lead');a.href=L.link;a.target='_blank';a.rel='noopener';
   const hero=document.querySelector('.hero');hero.querySelector('img.ph')?.remove();hero.classList.toggle('has-ph',!!L.image);
   if(L.image)hero.insertAdjacentHTML('afterbegin',img(L.image,'','').replace('<img','<img class="ph"'));
-  a.innerHTML=`<div class="kick">${esc(L.district)} · ${esc(ago(L.time))}</div><h1>${esc(L.title)}</h1>${L.summary?`<p>${esc(L.summary)}</p>`:''}<div class="meta">${esc(L.source)}</div>`;}
+  a.innerHTML=`<div class="kick">${esc(L.district)} · ${esc(ago(L.time))}</div><h1>${esc(L.title)}</h1>${L.summary?`<p>${esc(L.summary)}</p>`:''}`;}
+ const pics=up.filter(s=>s.image&&s.link!==leadKey).slice(0,5);
+ $('pics').hidden=pics.length<3;
+ $('picgrid').innerHTML=pics.map(s=>`<a href="${ext(s.link)}" target="_blank" rel="noopener">${img(s.image,s.title)}<div class="cap"><div class="kick">${esc(s.district)} · ${esc(ago(s.time))}</div><h3>${esc(s.title)}</h3></div></a>`).join('');
  const tk=up.slice(1,9).map(s=>`${s.district}: ${s.title}`).join('   ·   ');
  $('tick').textContent=tk?tk+'   ·   '+tk:'';
  const divs={};for(const s of up)divs[s.division]=(divs[s.division]||0)+1;
  const counts=Object.entries(divs).sort((a,b)=>b[1]-a[1]);
  chips.innerHTML=['All',...counts.map(c=>c[0])].map(v=>`<button type="button" data-d="${esc(v)}" aria-pressed="${v===filter}">${esc(v)}</button>`).join('');
- const mx=counts[0]?.[1]||1;
- $('bars').innerHTML=counts.map(([v,n])=>`<button type="button" class="bar" data-d="${esc(v)}"><span>${esc(v)}</span><i style="width:${(n/mx*100).toFixed(1)}%"></i><b>${n}</b></button>`).join('')+'<p class="note" style="margin-top:6px">Stories in the latest update</p>';
- $('nat').innerHTML=(data.national||[]).map(n=>`<li><a href="${ext(n.link)}" target="_blank" rel="noopener"><div><h3>${esc(n.title)}</h3><div class="meta">${esc(n.source)} · ${esc(ago(n.time))}</div></div></a></li>`).join('');
+ $('nat').innerHTML=(data.national||[]).map(n=>`<li><a href="${ext(n.link)}" target="_blank" rel="noopener"><div><h3>${esc(n.title)}</h3><div class="meta">${esc(ago(n.time))}</div></div></a></li>`).join('');
  const [b,...rest]=data.positive||[];
  if(b){const big=$('posbig');big.href=b.link;big.target='_blank';big.rel='noopener';
-  big.innerHTML=`${photo(b)}<div class="pc"><div><span class="tag">${esc(b.district)}</span></div><h3>${esc(b.title)}</h3>${b.summary?`<p>${esc(b.summary)}</p>`:''}<div class="meta">${esc(b.source)} · ${esc(ago(b.time))}</div></div>`;}
+  big.innerHTML=`${photo(b)}<div class="pc"><div><span class="tag">${esc(b.district)}</span></div><h3>${esc(b.title)}</h3>${b.summary?`<p>${esc(b.summary)}</p>`:''}<div class="meta">${esc(ago(b.time))}</div></div>`;}
  else $('posbig').innerHTML='<p>Good news from UP will appear here.</p>';
- $('posgrid').innerHTML=rest.slice(0,rest.length>=8?8:4).map(p=>`<a class="pc" href="${ext(p.link)}" target="_blank" rel="noopener">${photo(p)}<div><span class="tag">${esc(p.district)}</span></div><h3>${esc(p.title)}</h3><div class="meta">${esc(p.source)} · ${esc(ago(p.time))}</div></a>`).join('');
+ $('posgrid').innerHTML=rest.slice(0,rest.length>=8?8:4).map(p=>`<a class="pc" href="${ext(p.link)}" target="_blank" rel="noopener">${photo(p)}<div><span class="tag">${esc(p.district)}</span></div><h3>${esc(p.title)}</h3><div class="meta">${esc(ago(p.time))}</div></a>`).join('');
  $('updated').textContent=data.updated?'Updated '+new Date(data.updated).toLocaleTimeString('en-IN',{hour:'numeric',minute:'2-digit'}):'';
  render();
 }

@@ -8,148 +8,7 @@
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#140c19);--ink:light-dark(#1d1222,#f3ecf5);--mute:light-dark(#5d4f63,#b7a8bd);
---jam:#3b1749;--jam2:light-dark(#f4eef6,#21142a);--mari:#ff9a1a;--teal:light-dark(#0b6f6c,#3cc3bb);--tealbg:light-dark(#0b6f6c,#0a3d3b);
---rule:light-dark(#e6dde9,#33233c);--card:light-dark(#ffffff,#1b1121)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,system-ui,sans-serif;overflow-x:clip}
-a{color:inherit;text-decoration:none}a:hover h3,a:hover h2{text-decoration:underline;text-decoration-color:var(--mari);text-decoration-thickness:3px}
-h1,h2,h3{font-family:"Rozha One",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
-.wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw)}
-button,input,select{font:inherit}
-:focus-visible{outline:3px solid var(--mari);outline-offset:2px}
-
-/* top strip */
-.strip{background:var(--jam);color:#f6e9fa;font-size:14px}
-.strip .wrap{display:flex;gap:16px;align-items:center;min-height:38px}
-.live{background:var(--mari);color:#2a1004;font-weight:800;padding:2px 10px;border-radius:3px;flex:none}
-.tick{overflow:hidden;white-space:nowrap;flex:1;mask-image:linear-gradient(90deg,#000 90%,transparent)}
-.tick span{display:inline-block;animation:run 60s linear infinite;padding-left:20px}
-@keyframes run{to{transform:translateX(-50%)}}
-@media(prefers-reduced-motion:reduce){.tick span{animation:none}}
-.date{flex:none;opacity:.8}
-@media(max-width:600px){.date{display:none}}
-
-/* masthead */
-header{background:var(--jam);color:#fff;border-top:1px solid #ffffff22}
-.mast{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding-block:18px 10px;flex-wrap:wrap}
-.logo{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap}
-.logo img{display:block;height:clamp(56px,8vw,84px);width:auto}
-.logo b{font-family:"Rozha One",serif;font-weight:400;font-size:clamp(38px,6vw,56px);line-height:1;color:#fff}
-.logo b i{font-style:normal;color:var(--mari)}
-.logo small{font-size:15px;color:#d9c6df}
-.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.lang{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #ffffff66;background:none;color:#fff;font-weight:800;cursor:pointer}
-.lang:hover{border-color:var(--mari)}
-figure.th{position:relative;margin:0}
-figure.th figcaption,.rep{position:absolute;left:6px;bottom:6px;font-size:12px;line-height:1.2;padding:2px 6px;border-radius:3px;background:#000a;color:#fff}
-.big,.pc{position:relative}
-.search{display:flex;background:#ffffff18;border-radius:999px;padding:4px 4px 4px 16px;align-items:center;width:min(320px,100%)}
-.search input{background:none;border:0;color:#fff;font-size:16px;flex:1;height:40px;outline:none}
-.search input::placeholder{color:#cbb6d2}
-.search button{background:var(--mari);border:0;border-radius:999px;height:40px;padding:0 16px;font-weight:800;color:#2a1004;cursor:pointer}
-nav{display:flex;gap:4px;overflow-x:auto;padding-bottom:0}
-nav a{flex:none;padding:12px 14px;font-weight:600;color:#e9dcee;border-bottom:4px solid transparent}
-nav a.on,nav a:hover{color:#fff;border-color:var(--mari)}
-
-/* hero */
-.hero{position:relative;background:#2b0f37;color:#fff;overflow:hidden}
-.hero{min-height:clamp(360px,46vw,560px)}
-.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.lead{position:absolute;inset:auto 0 0 0}
-.lead .wrap{padding-bottom:clamp(18px,3vw,36px)}
-.lead a{display:block;max-width:720px;background:#1a0822e6;padding:clamp(16px,2.4vw,28px);border-left:6px solid var(--mari)}
-.kick{font-weight:800;font-size:14px;color:var(--mari)}
-.lead h1{font-size:clamp(28px,4.2vw,50px);margin:6px 0 10px;color:#fff}
-.lead p{margin:0;color:#e5d6ea;max-width:60ch}
-.meta{font-size:14px;color:var(--mute)}
-.lead .meta{color:#c9b5d0;margin-top:10px}
-
-/* main grid */
-.main{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);padding-block:clamp(28px,4vw,52px)}
-@media(max-width:860px){.main{grid-template-columns:minmax(0,1fr)}}
-.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:3px solid var(--ink);padding-bottom:8px;margin-bottom:14px;flex-wrap:wrap}
-.sec-h h2{font-size:clamp(28px,3.4vw,38px)}
-.sec-h span{color:var(--mute);font-size:15px}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:8px}
-.chips button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer;font-weight:600}
-.chips button[aria-pressed=true]{background:var(--jam);border-color:var(--jam);color:#fff}
-:root[data-theme=dark] .chips button[aria-pressed=true]{background:var(--mari);border-color:var(--mari);color:#2a1004}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .chips button[aria-pressed=true]{background:var(--mari);border-color:var(--mari);color:#2a1004}}
-.feed{list-style:none;margin:0;padding:0}
-.feed li{border-bottom:1px solid var(--rule)}
-.feed a{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:16px 0}
-.feed .d{font-weight:800;color:var(--jam);font-size:14px;line-height:1.3}
-:root[data-theme=dark] .feed .d{color:var(--mari)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .feed .d{color:var(--mari)}}
-.feed .d small{display:block;font-weight:400;color:var(--mute)}
-.feed h3{font-size:clamp(20px,2.1vw,24px);margin-bottom:4px}
-.feed p{margin:0;color:var(--mute);font-size:16px}
-.feed .top h3{font-size:clamp(24px,2.8vw,32px)}
-.tag{display:inline-block;font-size:13px;font-weight:800;padding:1px 8px;border-radius:3px;background:var(--mari);color:#2a1004;margin-right:6px;vertical-align:2px}
-.tag.g{background:var(--teal);color:#fff}
-.feed a.ph{grid-template-columns:96px minmax(0,1fr) 176px}
-.feed img,.pc img,.big img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px;background:var(--jam2)}
-.feed .top img{aspect-ratio:4/3}
-@media(max-width:520px){.feed a{grid-template-columns:minmax(0,1fr);gap:4px}.feed .d small{display:inline;margin-left:6px}
- .feed a.ph{grid-template-columns:minmax(0,1fr) 108px;gap:4px 12px}.feed a.ph .d{grid-column:1/-1}}
-.hero .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,#2b0f3700 30%,#1a0822d9 100%)}
-.lead{z-index:2}
-.hero .ph{z-index:1}
-.empty{padding:28px 0;color:var(--mute)}
-.more{margin-top:16px;min-height:44px;padding:0 22px;border:2px solid var(--ink);background:none;color:var(--ink);font-weight:800;border-radius:999px;cursor:pointer}
-
-/* national rail */
-aside{display:flex;flex-direction:column;gap:clamp(28px,3vw,40px)}
-.nat{list-style:none;margin:0;padding:0;counter-reset:n}
-.nat li{border-bottom:1px solid var(--rule)}
-.nat a{display:grid;grid-template-columns:40px minmax(0,1fr);gap:10px;padding:12px 0}
-.nat a::before{counter-increment:n;content:counter(n);font-family:"Rozha One",serif;font-size:30px;line-height:1;color:var(--mari)}
-.nat h3{font-size:19px}
-.nat .meta{margin-top:4px}
-
-/* picture band */
-.pics{background:var(--jam2);padding-block:clamp(28px,4vw,52px)}
-.pic-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,2vw,24px)}
-.pic-grid a{position:relative;display:block;border-radius:6px;overflow:hidden;background:#1a0822;color:#fff;min-height:220px}
-.pic-grid a:first-child{grid-row:span 2;min-height:440px}
-.pic-grid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.pic-grid .cap{position:absolute;inset:auto 0 0 0;padding:clamp(14px,2vw,22px);background:linear-gradient(180deg,#1a082200,#1a0822e6 45%)}
-.pic-grid h3{font-size:clamp(19px,1.8vw,23px);color:#fff}
-.pic-grid a:first-child h3{font-size:clamp(26px,3vw,38px)}
-.pic-grid .kick{margin-bottom:4px}
-/* three photos: one large, two stacked */
-.pic-grid.n3{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
-@media(max-width:760px){.pic-grid,.pic-grid.n3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pic-grid a:first-child{grid-column:1/-1;grid-row:auto;min-height:300px}.pic-grid a{min-height:200px}}
-@media(max-width:460px){.pic-grid{grid-template-columns:minmax(0,1fr)}.pic-grid a:nth-child(n+4){display:none}}
-
-/* positive band */
-.pos{background:var(--tealbg);color:#fff;padding-block:clamp(32px,5vw,64px)}
-.pos .sec-h{border-color:#ffffffaa}
-.pos .sec-h span{color:#d3f1ee}
-.pos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(16px,2vw,28px)}
-.pc{display:flex;flex-direction:column;gap:10px}
-.pc h3{font-size:clamp(21px,2.2vw,25px);color:#fff}
-.pc p{margin:0;color:#d3f1ee;font-size:16px}
-.pc .meta{color:#a9e0da}
-.pos .big{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center;margin-bottom:clamp(26px,3vw,40px)}
-.pos .big h3{font-size:clamp(28px,3.6vw,44px)}
-@media(max-width:760px){.pos .big{grid-template-columns:minmax(0,1fr)}}
-
-/* footer */
-footer{background:var(--jam);color:#e5d6ea;padding-block:36px;font-size:15px}
-footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:24px}
-footer b{color:#fff;display:block;margin-bottom:6px}
-footer a{display:block;padding:3px 0}
-footer .logo b{font-size:36px}
-.note{font-size:14px;color:var(--mute);margin:0 0 10px}
-footer .note{color:#c9b5d0;margin-top:24px}
-</style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 
@@ -218,57 +77,9 @@ footer .note{color:#c9b5d0;margin-top:24px}
   </div>
 </footer>
 
+<script src="common.js"></script>
 <script>
 {
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const $=id=>document.getElementById(id);
-const T={
- en:{live:'Live',tagline:'Every story from all 75 districts',searchPh:'Search a district or story',search:'Search',navUp:'Uttar Pradesh',navNat:'Desh · National',navPos:'Achhi Khabar',
-  loadingLead:"Loading today's top story…",pics:'Aaj ki badi tasveer',picsSub:"Today's stories in pictures",upH:'Har khabar Uttar Pradesh ki',more:'Show more UP stories',
-  natH:'Desh ki badi khabrein',natSub:'Top national',posH:'Achhi Khabar · Good news from UP',posSub:'People, villages and towns doing well',
-  about:'Every story from all 75 districts, the national news that matters, and the good news from home.',sections:'Sections',national:'National',
-  credit:'Headlines link to the original publishers. Photos marked representative are from Unsplash (Frank Holleman, Julian Yu, Manas Aggarwal, Gautam Krishnan, Jagamohan Senapati).',
-  all:'All',good:'Achhi khabar',rep:'Representative photo',updated:'Updated',noMatch:'No stories match. Try another division or clear the search.',loading:'Loading the latest stories…',
-  fail:'Could not load the news right now. Please refresh in a minute.',posEmpty:'Good news from UP will appear here.',min:' min ago',hr:' hr ago',day:' d ago',toggle:'हिंदी',locale:'en-IN'},
- hi:{live:'लाइव',tagline:'सभी 75 जिलों की हर खबर',searchPh:'जिला या खबर खोजें',search:'खोजें',navUp:'उत्तर प्रदेश',navNat:'देश',navPos:'अच्छी खबर',
-  loadingLead:'आज की बड़ी खबर लोड हो रही है…',pics:'आज की बड़ी तस्वीर',picsSub:'तस्वीरों में आज की खबरें',upH:'उत्तर प्रदेश की हर खबर',more:'यूपी की और खबरें',
-  natH:'देश की बड़ी खबरें',natSub:'राष्ट्रीय',posH:'अच्छी खबर · यूपी से',posSub:'लोग, गांव और शहर जो आगे बढ़ रहे हैं',
-  about:'सभी 75 जिलों की हर खबर, देश की जरूरी खबरें और घर से अच्छी खबरें।',sections:'सेक्शन',national:'देश',
-  credit:'शीर्षक मूल प्रकाशकों से जुड़े हैं। प्रतीकात्मक तस्वीरें Unsplash से (Frank Holleman, Julian Yu, Manas Aggarwal, Gautam Krishnan, Jagamohan Senapati)।',
-  all:'सभी',good:'अच्छी खबर',rep:'प्रतीकात्मक तस्वीर',updated:'अपडेट',noMatch:'कोई खबर नहीं मिली। दूसरा मंडल चुनें या खोज हटाएं।',loading:'ताज़ा खबरें लोड हो रही हैं…',
-  fail:'अभी खबरें लोड नहीं हो सकीं। कृपया एक मिनट बाद रिफ्रेश करें।',posEmpty:'यूपी की अच्छी खबरें यहां दिखेंगी।',min:' मिनट पहले',hr:' घंटे पहले',day:' दिन पहले',toggle:'English',locale:'hi-IN'}
-};
-let lang='en';
-try{lang=new URLSearchParams(location.search).get('lang')||localStorage.getItem('ups-lang')||'en'}catch{}
-if(lang!=='hi')lang='en';
-const t=k=>T[lang][k]??T.en[k];
-const ago=v=>{if(!v)return'';const m=Math.max(1,Math.round((Date.now()-new Date(v))/60000));return m<60?m+t('min'):m<1440?Math.round(m/60)+t('hr'):Math.round(m/1440)+t('day')};
-const dn=s=>lang==='hi'?(s.districtHi||s.district):s.district;
-const ext=u=>/^https?:\/\//.test(u)?esc(u):'#';
-
-// Free representative photos (Unsplash License) for stories that have none of their own, matched to place or topic.
-const U=id=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=1200&q=75`;
-const LIB={varanasi:U('1514907351870-bd69558b9f20'),agra:U('1524492412937-b28074a5d7da'),lucknow:U('1675787755400-0f4ebb8d6c6e'),prayagraj:U('1742316963519-c60232da5c5c'),farm:U('1633410195091-bd66114cef5f'),field:U('1648102796336-0a5f2c417770')};
-const GENERIC=[LIB.varanasi,LIB.lucknow,LIB.agra,LIB.prayagraj];
-const stockFor=s=>{
- const txt=s.title+' '+(s.summary||'');
- if(/farm|crop|wheat|paddy|sugarcane|harvest|kisan|किसान|फसल|गन्ना|खेत|धान|गेहूं/i.test(txt))return /paddy|rice|धान/i.test(txt)?LIB.field:LIB.farm;
- const k={Varanasi:'varanasi',Agra:'agra',Lucknow:'lucknow',Prayagraj:'prayagraj'}[s.division];
- if(k)return LIB[k];
- let h=0;for(const c of s.title)h=(h*31+c.charCodeAt(0))>>>0;return GENERIC[h%GENERIC.length];
-};
-const img=(u,alt,lazy=true)=>/^https:\/\//.test(u||'')?`<img src="${esc(u)}" alt="${esc(alt)}" referrerpolicy="no-referrer" ${lazy?'loading="lazy"':''} decoding="async">`:'';
-const stockImg=s=>`<img src="${stockFor(s)}" alt="" data-stock="1" referrerpolicy="no-referrer" loading="lazy">`;
-// A story's own photo, or a representative one with a label.
-const photo=s=>s.image?img(s.image,s.title):`<figure class="th">${stockImg(s)}<figcaption>${esc(t('rep'))}</figcaption></figure>`;
-// A photo that fails to load: the hero falls back to the cover photo, own photos swap to a representative one.
-document.addEventListener('error',e=>{const el=e.target;if(el.tagName!=='IMG')return;
- if(el.classList.contains('ph')||el.classList.contains('bg')){el.remove();return}
- const g=el.closest('.pic-grid a');if(g){g.remove();return}
- if(el.dataset.stock){(el.closest('figure')||el).remove();return}
- const s={title:el.alt||'',division:el.dataset.div||''};
- el.outerHTML=`<figure class="th">${stockImg(s)}<figcaption>${esc(t('rep'))}</figcaption></figure>`;},true);
-
 let up=[],data=null,filter='All',query='',shown=12,leadKey='';
 const cache={};
 const chips=$('chips');
@@ -278,47 +89,40 @@ $('more').addEventListener('click',()=>{shown+=12;render()});
 $('sf').addEventListener('submit',e=>{e.preventDefault();query=$('q').value.trim();render();$('up').scrollIntoView({behavior:'smooth'})});
 $('q').addEventListener('input',e=>{query=e.target.value.trim();render()});
 
-function applyText(){
- document.documentElement.lang=lang;
- for(const el of document.querySelectorAll('[data-t]'))el.textContent=t(el.dataset.t);
- for(const el of document.querySelectorAll('[data-tp]'))el.placeholder=t(el.dataset.tp);
- $('lang').textContent=t('toggle');$('lang').lang=lang==='hi'?'en':'hi';
- $('today').textContent=new Date().toLocaleDateString(t('locale'),{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-}
 
 function render(){
  const q=query.toLowerCase();
  const list=up.filter(s=>!(s.link===leadKey&&filter==='All'&&!q)&&(filter==='All'||s.division===filter)&&(!q||(s.district+' '+(s.districtHi||'')+' '+s.title+' '+s.summary).toLowerCase().includes(q)));
- $('feed').innerHTML=list.length?list.slice(0,shown).map((s,i)=>`<li class="${i===0&&filter==='All'&&!q?'top':''}"><a class="ph" href="${ext(s.link)}" target="_blank" rel="noopener"><div class="d">${esc(dn(s))}<small>${esc(ago(s.time))}</small></div><div><h3>${s.positive?`<span class="tag g">${esc(t('good'))}</span>`:''}${esc(s.title)}</h3>${s.summary?`<p>${esc(s.summary)}</p>`:''}</div>${photo(s)}</a></li>`).join(''):`<li class="empty">${esc(up.length?t('noMatch'):data?t('noMatch'):t('loading'))}</li>`;
+ $('feed').innerHTML=list.length?list.slice(0,shown).map((s,i)=>`<li class="${i===0&&filter==='All'&&!q?'top':''}"><a class="ph" href="${href(s)}"><div class="d">${esc(dn(s))}<small>${esc(ago(s.time))}</small></div><div><h3>${s.positive?`<span class="tag g">${esc(t('good'))}</span>`:''}${esc(s.title)}</h3>${s.summary?`<p>${esc(s.summary)}</p>`:''}</div>${photo(s)}</a></li>`).join(''):`<li class="empty">${esc(up.length?t('noMatch'):data?t('noMatch'):t('loading'))}</li>`;
  $('more').hidden=list.length<=shown;
 }
 
 function show(d){
  data=d;up=d.up||[];
  const hero=document.querySelector('.hero');hero.querySelector('img.ph')?.remove();
- const L=up.slice(0,8).find(s=>s.image)||up[0];
+ const L=up.slice(0,10).find(s=>s.imageW>=1200)||up.slice(0,8).find(s=>s.image)||up[0];
  const a=$('lead');
- if(L){leadKey=L.link;a.href=L.link;a.target='_blank';a.rel='noopener';
+ if(L){leadKey=L.link;a.href=href(L);
   if(L.image)hero.insertAdjacentHTML('afterbegin',img(L.image,'','').replace('<img','<img class="ph"'));
   a.innerHTML=`<div class="kick">${esc(dn(L))} · ${esc(ago(L.time))}</div><h1>${esc(L.title)}</h1>${L.summary?`<p>${esc(L.summary)}</p>`:''}`;}
  let pics=up.filter(s=>s.image&&s.link!==leadKey).slice(0,5);
  if(pics.length<5)pics=pics.slice(0,3);
  $('pics').hidden=pics.length<3;
  $('picgrid').classList.toggle('n3',pics.length===3);
- $('picgrid').innerHTML=pics.map(s=>`<a href="${ext(s.link)}" target="_blank" rel="noopener">${img(s.image,s.title)}<div class="cap"><div class="kick">${esc(dn(s))} · ${esc(ago(s.time))}</div><h3>${esc(s.title)}</h3></div></a>`).join('');
+ $('picgrid').innerHTML=pics.map(s=>`<a href="${href(s)}">${img(s.image,s.title)}<div class="cap"><div class="kick">${esc(dn(s))} · ${esc(ago(s.time))}</div><h3>${esc(s.title)}</h3></div></a>`).join('');
  const tk=up.slice(1,9).map(s=>`${dn(s)}: ${s.title}`).join('   ·   ');
  $('tick').textContent=tk?tk+'   ·   '+tk:'';
  const divs={},names={};for(const s of up){divs[s.division]=(divs[s.division]||0)+1;names[s.division]=lang==='hi'?(s.divisionHi||s.division):s.division}
  const order=Object.keys(divs).sort((x,y)=>divs[y]-divs[x]);
  if(filter!=='All'&&!divs[filter])filter='All';
  chips.innerHTML=[['All',t('all')],...order.map(v=>[v,names[v]])].map(([v,n])=>`<button type="button" data-d="${esc(v)}" aria-pressed="${v===filter}">${esc(n)}</button>`).join('');
- $('nat').innerHTML=(d.national||[]).map(n=>`<li><a href="${ext(n.link)}" target="_blank" rel="noopener"><div><h3>${esc(n.title)}</h3><div class="meta">${esc(ago(n.time))}</div></div></a></li>`).join('');
+ $('nat').innerHTML=(d.national||[]).map(n=>`<li><a href="${href(n)}"><div><h3>${esc(n.title)}</h3><div class="meta">${esc(ago(n.time))}</div></div></a></li>`).join('');
  const [b,...rest]=d.positive||[];
  const big=$('posbig');
- if(b){big.href=b.link;big.target='_blank';big.rel='noopener';
+ if(b){big.href=href(b);
   big.innerHTML=`${photo(b)}<div class="pc"><div><span class="tag">${esc(dn(b))}</span></div><h3>${esc(b.title)}</h3>${b.summary?`<p>${esc(b.summary)}</p>`:''}<div class="meta">${esc(ago(b.time))}</div></div>`;}
  else big.innerHTML=`<p>${esc(t('posEmpty'))}</p>`;
- $('posgrid').innerHTML=rest.slice(0,rest.length>=8?8:4).map(p=>`<a class="pc" href="${ext(p.link)}" target="_blank" rel="noopener">${photo(p)}<div><span class="tag">${esc(dn(p))}</span></div><h3>${esc(p.title)}</h3><div class="meta">${esc(ago(p.time))}</div></a>`).join('');
+ $('posgrid').innerHTML=rest.slice(0,rest.length>=8?8:4).map(p=>`<a class="pc" href="${href(p)}">${photo(p)}<div><span class="tag">${esc(dn(p))}</span></div><h3>${esc(p.title)}</h3><div class="meta">${esc(ago(p.time))}</div></a>`).join('');
  $('updated').textContent=d.updated?t('updated')+' '+new Date(d.updated).toLocaleTimeString(t('locale'),{hour:'numeric',minute:'2-digit'}):'';
  render();
 }
@@ -329,12 +133,7 @@ async function load(force){
  try{const r=await fetch('/api/news'+(l==='hi'?'?lang=hi':''));if(!r.ok)throw 0;const d=await r.json();cache[l]=d;if(l===lang)show(d);}
  catch{if(l===lang&&!up.length)$('feed').innerHTML=`<li class="empty">${esc(t('fail'))}</li>`;}
 }
-$('lang').addEventListener('click',()=>{
- lang=lang==='hi'?'en':'hi';
- try{localStorage.setItem('ups-lang',lang)}catch{}
- try{const u=new URL(location.href);if(lang==='hi')u.searchParams.set('lang','hi');else u.searchParams.delete('lang');history.replaceState(null,'',u)}catch{}
- up=[];data=null;filter='All';applyText();render();load();
-});
+onLangChange(()=>{up=[];data=null;filter='All';render();load();});
 applyText();render();load();
 // The news refreshes every 6 hours; an open page picks it up without a reload.
 setInterval(()=>load(true),6*60*60*1000);

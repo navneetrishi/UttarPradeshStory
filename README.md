@@ -4,7 +4,8 @@ A news portal for Uttar Pradesh. It shows every story from the state's 75 distri
 
 ## How it works
 
-- `public/index.html` is the whole site: one page with no build step.
+- `public/index.html` is the home page and `public/story.html` is the page for each story (`/story?id=…`), with `public/common.js` and `public/site.css` shared by both. No build step.
+- Every headline opens on this site: the story page shows a large photo, the headline, a short summary and related UP stories, with a small "Read the full story" credit link to the publisher at the bottom. Full article text is never copied.
 - `api/news.js` is a Vercel serverless function. It reads Google News RSS searches for UP, the national headlines feed, and searches for good news, then returns them as JSON at `/api/news`. Vercel caches the result for 6 hours.
 - `lib/districts.js` lists all 75 districts by division and tags each story with its district.
 - `lib/config.js` holds the feed list and the words that decide what counts as good news. Edit it to add sources or tune the filter.
@@ -19,7 +20,7 @@ The English / हिंदी button switches the whole page, including district
 
 ## Photos
 
-Everything is free. Photos come from the publishers' feeds, or from the article's `og:image` where the link goes straight to the publisher. A story with no photo of its own shows a free Unsplash photo of its city or topic (Varanasi, Agra, Lucknow, Prayagraj, farming), labelled "Representative photo" / "प्रतीकात्मक तस्वीर". The list is `LIB` near the top of the script in `public/index.html`.
+Everything is free, and every photo is checked for sharpness. `lib/images.js` asks publisher CDNs for their large version, reads each photo's real size from its first bytes, and drops anything under 800×400 px; the home page's main story needs a photo at least 1200 px wide. Photos come from the publishers' feeds, or from the article's `og:image` where the link goes straight to the publisher (that page's `og:description` also gives the short summary). A story with no photo of its own shows a free Unsplash photo of its city or topic (Varanasi, Agra, Lucknow, Prayagraj, farming), labelled "Representative photo" / "प्रतीकात्मक तस्वीर". The list is `LIB` near the top of the script in `public/index.html`.
 
 `lib/gnewsapi.js` can add the paid GNews API if a `GNEWS_API_KEY` is ever set in Vercel; without a key it does nothing.
 

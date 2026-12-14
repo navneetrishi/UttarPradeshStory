@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uttar Pradesh Story</title>
+<meta name="description" content="Every story from all 75 districts of Uttar Pradesh, the top national headlines, and good news from UP.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<div class="strip"><div class="wrap">
+  <span class="live" data-t="live">Live</span>
+  <div class="tick" aria-label="Latest headlines"><span id="tick"></span></div>
+  <span class="date" id="today"></span>
+</div></div>
+
+<header>
+  <div class="wrap mast">
+    <a class="logo" href="/" id="top"><img src="logo.png" alt="Uttar Pradesh Story" width="464" height="192"><small data-t="tagline">Every story from all 75 districts</small></a>
+    <div class="tools"><form class="search" id="sf" role="search"><input id="q" type="search" placeholder="Search a district or story" aria-label="Search stories" data-tp="searchPh"><button data-t="search">Search</button></form><button type="button" class="lang" id="lang" lang="hi">हिंदी</button></div>
+  </div>
+  <div class="wrap"><nav class="scroll" aria-label="Sections">
+    <a href="/#up" data-t="navUp">Uttar Pradesh</a><a href="/#desh" data-t="navNat">Desh · National</a><a href="/#achhi" data-t="navPos">Achhi Khabar</a>
+  </nav></div>
+</header>
+
+<main class="story wrap" id="story">
+  <p class="note" data-t="loading">Loading the latest stories…</p>
+</main>
+
+<section class="band rel" id="relband" hidden>
+  <div class="wrap">
+    <div class="sec-h"><h2 id="relh"></h2></div>
+    <div class="rel-grid" id="rel"></div>
+  </div>
+</section>
+
+<section class="wrap latest" id="latestband" hidden>
+  <div class="sec-h"><h2 data-t="latest">Latest from Uttar Pradesh</h2></div>
+  <ul class="feed" id="latest"></ul>
+  <p><a class="more" href="/" id="back" data-t="back">See all of today’s stories</a></p>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><a class="logo" href="/"><img src="logo.png" alt="Uttar Pradesh Story" width="464" height="192" style="height:64px"></a><p data-t="about">Every story from all 75 districts, the national news that matters, and the good news from home.</p></div>
+      <div><b data-t="sections">Sections</b><a href="/#up" data-t="navUp">Uttar Pradesh</a><a href="/#desh" data-t="national">National</a><a href="/#achhi" data-t="navPos">Achhi Khabar</a></div>
+      
+      
+    </div>
+    <p class="note" data-t="credit">Headlines link to the original publishers. Photos marked representative are from Unsplash (Frank Holleman, Julian Yu, Manas Aggarwal, Gautam Krishnan, Jagamohan Senapati).</p>
+  </div>
+</footer>
+
+<script src="common.js"></script>
+<script>
+{
+const id=new URLSearchParams(location.search).get('id')||'';
+let data=null;
+const card=s=>`<a class="pc" href="${href(s)}">${photo(s)}<div><span class="tag">${esc(dn(s))}</span></div><h3>${esc(s.title)}</h3><div class="meta">${esc(ago(s.time))}</div></a>`;
+function show(){
+ const all=[...(data.up||[]),...(data.positive||[]),...(data.national||[])];
+ const s=all.find(x=>x.id===id);
+ const main=$('story');
+ if(!s){
+  document.title='Uttar Pradesh Story';
+  main.innerHTML=`<h1 class="nf">${esc(t('notFound'))}</h1>`;
+ }else{
+  document.title=s.title+' · Uttar Pradesh Story';
+  let host='';try{host=new URL(s.link).hostname.replace(/^www\./,'')}catch{}
+  const src=s.source||(/news\.google\.com/.test(host)?'':host);
+  const fig=s.image?`<figure class="hero-ph">${img(s.image,s.title,false).replace('<img',`<img data-div="${esc(s.division||'')}"`)}</figure>`:`<figure class="hero-ph th">${stockImg(s).replace(' loading="lazy"','')}<figcaption>${esc(t('rep'))}</figcaption></figure>`;
+  main.innerHTML=`<article>
+   <div class="kick">${s.district?esc(dn(s))+' · ':''}${esc(ago(s.time))}</div>
+   <h1>${esc(s.title)}</h1>
+   ${s.summary?`<p class="standfirst">${esc(s.summary)}</p>`:''}
+   ${fig}
+   <p class="credit">${src?esc(t('readFull'))+' ':''}<a href="${ext(s.link)}" target="_blank" rel="noopener">${esc(src||t('readFullNoSrc'))} ↗</a></p>
+  </article>`;
+ }
+ // Related: same division first, then good news for a good-news story, then the latest.
+ const pool=(data.up||[]).filter(x=>x.id!==id);
+ const same=s&&s.division?pool.filter(x=>x.division===s.division):[];
+ const rel=(same.length>=3?same:[...same,...(s&&s.positive?(data.positive||[]).filter(x=>x.id!==id):[]),...pool]).filter((x,i,a)=>a.findIndex(y=>y.id===x.id)===i).slice(0,6);
+ $('relh').textContent=s&&same.length?`${t('moreFrom')} ${lang==='hi'?(s.divisionHi||s.division):s.division}`:t('top');
+ $('rel').innerHTML=rel.map(card).join('');
+ $('relband').hidden=!rel.length;
+ const used=new Set(rel.map(x=>x.id));
+ const latest=pool.filter(x=>!used.has(x.id)).slice(0,10);
+ $('latest').innerHTML=latest.map(x=>`<li><a class="ph" href="${href(x)}"><div class="d">${esc(dn(x))}<small>${esc(ago(x.time))}</small></div><div><h3>${esc(x.title)}</h3></div>${photo(x)}</a></li>`).join('');
+ $('latestband').hidden=!latest.length;
+ $('back').href=lang==='hi'?'/?lang=hi':'/';
+ const tk=(data.up||[]).slice(0,8).map(x=>`${dn(x)}: ${x.title}`).join('   ·   ');
+ $('tick').textContent=tk?tk+'   ·   '+tk:'';
+}
+async function load(){
+ try{const r=await fetch('/api/news'+(lang==='hi'?'?lang=hi':''));if(!r.ok)throw 0;data=await r.json();show();}
+ catch{$('story').innerHTML=`<p class="note">${esc(t('fail'))}</p>`;}
+}
+// The story id is the same in both languages only for stories both editions carry; otherwise the related list still works.
+onLangChange(load);
+$('sf').addEventListener('submit',e=>{e.preventDefault();const q=$('q').value.trim();location.href='/'+(lang==='hi'?'?lang=hi':'')+(q?'#up':'');});
+applyText();load();
+}
+</script>
+</body>
+</html>

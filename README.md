@@ -63,7 +63,7 @@ Contributors can send their own UP stories with photos from **/contribute**. Not
 
 Set up (all free):
 1. Connect **Upstash Redis** from Vercel → Storage (the same free database the full stories use). Stories and photos are kept there. The free plan holds 256 MB, about 600 to 800 stories with photos; rejected stories are deleted straight away.
-2. In Vercel → Settings → Environment Variables, add `ADMIN_PASSWORD` (a long password only the editor knows).
+2. The admin page works straight away with the password given to the editor privately (only its SHA-256 hash is in `lib/contrib.js`). To change it, add `ADMIN_PASSWORD` in Vercel → Settings → Environment Variables; that replaces the built-in one.
 3. Optional but recommended: add `CONTRIBUTOR_CODES`, a comma-separated list such as `ramesh-4821,sita-7730`, one per contributor. Each contributor gets the link `https://www.uttarpradeshstory.com/contribute?code=their-code`. Without codes, anyone who finds `/contribute` can send a story (it still waits for approval). To stop one contributor, delete their code and redeploy.
 4. Redeploy.
 

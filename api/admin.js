@@ -10,7 +10,6 @@ const c = require('../lib/contrib');
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   if (req.method !== 'POST') return res.status(405).json({ error: 'method' });
-  if (!process.env.ADMIN_PASSWORD) return res.status(503).json({ error: 'no password set' });
   if (!store.enabled()) return res.status(503).json({ error: 'no storage' });
 
   const ip = c.ipOf(req);

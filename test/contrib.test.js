@@ -140,3 +140,11 @@ test('admin locks out after 10 wrong passwords', async () => {
   for (let i = 0; i < 10; i++) await call(admin, { method: 'POST', body: { action: 'list' }, headers: { 'x-admin-key': 'bad' } });
   assert.strictEqual((await call(admin, { method: 'POST', body: { action: 'list' }, headers: { 'x-admin-key': 'secret-pass' } })).status, 429);
 });
+
+test('without ADMIN_PASSWORD only the built-in password works', () => {
+  const saved = process.env.ADMIN_PASSWORD;
+  delete process.env.ADMIN_PASSWORD;
+  assert.ok(!c.adminOk('secret-pass'));
+  assert.ok(!c.adminOk(''));
+  process.env.ADMIN_PASSWORD = saved;
+});

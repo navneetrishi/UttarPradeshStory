@@ -11,7 +11,7 @@
 <meta property="og:description" content="उत्तर प्रदेश के सभी 75 जिलों की हर खबर, देश की बड़ी खबरें और यूपी की अच्छी खबरें।">
 <meta property="og:url" content="https://www.uttarpradeshstory.com/">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://images.unsplash.com/photo-1514907351870-bd69558b9f20?auto=format&fit=crop&w=1200&h=630&q=80">
+<meta property="og:image" content="https://www.uttarpradeshstory.com/hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,7 +38,7 @@
 </header>
 
 <section class="hero" aria-label="Lead story">
-  <img class="bg" src="https://images.unsplash.com/photo-1514907351870-bd69558b9f20?auto=format&fit=crop&w=2000&q=80" alt="Boats on the Ganga at sunrise, Varanasi" referrerpolicy="no-referrer">
+  <img class="bg" src="/hero.jpg" alt="The ghats of Varanasi on the Ganga" fetchpriority="high">
   <div class="lead"><div class="wrap"><a href="#up" id="lead"><div class="kick">Uttar Pradesh</div><h1 data-t="loadingLead">Loading today's top story…</h1></a></div></div>
 </section>
 
@@ -120,7 +120,6 @@ function show(d){
  const L=[...fresh].sort((x,y)=>(y.importance+(y.image?0.5:0))-(x.importance+(x.image?0.5:0)))[0];
  const a=$('lead');
  if(L){leadKey=L.id;a.href=href(L);
-  if(L.image)hero.insertAdjacentHTML('afterbegin',img(L.image,'','').replace('<img','<img class="ph"'));
   a.innerHTML=`<div class="kick">${esc(dn(L))} · ${esc(ago(L.time))}</div><h1>${esc(L.title)}</h1>${L.summary?`<p>${esc(L.summary)}</p>`:''}`;}
  let pics=up.filter(s=>s.image&&s.id!==leadKey).slice(0,5);
  if(pics.length<5)pics=pics.slice(0,3);

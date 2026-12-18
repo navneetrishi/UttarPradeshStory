@@ -160,3 +160,8 @@ a.more{display:inline-flex;align-items:center}
 @media(max-width:600px){.rel-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.rel .pc h3{font-size:17px}}
 .story .body p{font-size:clamp(17px,1.8vw,19px);line-height:1.75;margin:0 0 16px;max-width:68ch}
 .story .body{margin:22px 0 8px}
+
+/* article pages: both languages are in the page; the reader's language shows */
+html[lang=hi] .lv[data-l=en],html[lang=en] .lv[data-l=hi]{display:none}
+.byline{font-size:15px;color:var(--mute);margin:0 0 18px}
+.hero-ph figcaption{font-size:13px;color:var(--mute);margin-top:6px}

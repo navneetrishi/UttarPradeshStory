@@ -74,22 +74,13 @@
   </div>
 </section>
 
-<section class="readers" id="aapki" aria-labelledby="rh" hidden>
-  <div class="wrap">
-    <div class="sec-h"><h2 id="rh" data-t="rH">Readers’ stories</h2><span data-t="rSub">Sent in by people across UP</span></div>
-    <div class="rel-grid" id="aapkigrid"></div>
-  </div>
-</section>
-
 <footer>
   <div class="wrap">
     <div class="cols">
       <div><a class="logo" href="#top"><img src="logo.png" alt="Uttar Pradesh Story" width="464" height="192" style="height:64px"></a><p data-t="about">Every story from all 75 districts, the national news that matters, and the good news from home.</p></div>
-      <div><b data-t="sections">Sections</b><a href="#up" data-t="navUp">Uttar Pradesh</a><a href="#desh" data-t="national">National</a><a href="#achhi" data-t="navPos">Achhi Khabar</a></div>
-      
-      
+      <div><b data-t="sections">Sections</b><a href="#up" data-t="navUp">Uttar Pradesh</a><a href="#desh" data-t="national">National</a><a href="#achhi" data-t="navPos">Achhi Khabar</a><a href="/contribute" data-t="write">Write for us</a></div>
     </div>
-    <p class="note" data-t="credit">Headlines link to the original publishers. Photos marked representative are from Unsplash (Frank Holleman, Julian Yu, Manas Aggarwal, Gautam Krishnan, Jagamohan Senapati).</p>
+    <p class="note" data-t="credit"></p>
   </div>
 </footer>
 
@@ -98,7 +89,6 @@
 <script>
 {
 let up=[],data=null,filter='All',query='',shown=12,leadKey='';
-const cache={};
 const chips=$('chips');
 function setF(v){filter=v;shown=12;for(const b of chips.children)b.setAttribute('aria-pressed',b.dataset.d===v);render();}
 chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setF(b.dataset.d)});
@@ -109,32 +99,41 @@ $('q').addEventListener('input',e=>{query=e.target.value.trim();render()});
 
 function render(){
  const q=query.toLowerCase();
- const list=up.filter(s=>!(s.link===leadKey&&filter==='All'&&!q)&&(filter==='All'||s.division===filter)&&(!q||(s.district+' '+(s.districtHi||'')+' '+s.title+' '+s.summary).toLowerCase().includes(q)));
+ const list=up.filter(s=>!(s.id===leadKey&&filter==='All'&&!q)&&(filter==='All'||s.division===filter)&&(!q||(s.district+' '+(s.districtHi||'')+' '+s.title+' '+s.summary).toLowerCase().includes(q)));
  $('feed').innerHTML=list.length?list.slice(0,shown).map((s,i)=>`<li class="${i===0&&filter==='All'&&!q?'top':''}"><a class="ph" href="${href(s)}"><div class="d">${esc(dn(s))}<small>${esc(ago(s.time))}</small></div><div><h3>${s.positive?`<span class="tag g">${esc(t('good'))}</span>`:''}${esc(s.title)}</h3>${s.summary?`<p>${esc(s.summary)}</p>`:''}</div>${photo(s)}</a></li>`).join(''):`<li class="empty">${esc(up.length?t('noMatch'):data?t('noMatch'):t('loading'))}</li>`;
  $('more').hidden=list.length<=shown;
 }
 
+// Our own articles (public/articles.json) plus editors' articles approved at /admin, in the reader's language.
+let raw=[],editors=[];
+const edView=s=>({id:'e'+s.id,title:s.title,summary:String(s.body||'').slice(0,180)+(String(s.body||'').length>180?'…':''),district:s.district,districtHi:s.districtHi,division:s.division,divisionHi:'',
+ section:'up',time:s.time,image:s.photos?rImg(s,0):'',imageRep:false,imageCredit:'',byline:s.name,href:rHref(s),importance:3});
+function build(){
+ const all=[...raw.map(view),...editors.map(edView)].sort((x,y)=>new Date(y.time)-new Date(x.time));
+ return{up:all.filter(s=>s.section==='up'),national:all.filter(s=>s.section==='national'),positive:all.filter(s=>s.positive),updated:all[0]?.time};
+}
 function show(d){
  data=d;up=d.up||[];
  const hero=document.querySelector('.hero');hero.querySelector('img.ph')?.remove();
- const real=s=>s.image&&!s.imageRep;
- const L=up.slice(0,10).find(s=>real(s)&&s.imageW>=1200)||up.slice(0,8).find(real)||up[0];
+ // Lead: the most important of the newest UP articles, with a photo of its own when one is close behind.
+ const fresh=up.slice(0,12);
+ const L=[...fresh].sort((x,y)=>(y.importance+(y.image?0.5:0))-(x.importance+(x.image?0.5:0)))[0];
  const a=$('lead');
- if(L){leadKey=L.link;a.href=href(L);
-  if(real(L))hero.insertAdjacentHTML('afterbegin',img(L.image,'','').replace('<img','<img class="ph"'));
+ if(L){leadKey=L.id;a.href=href(L);
+  if(L.image)hero.insertAdjacentHTML('afterbegin',img(L.image,'','').replace('<img','<img class="ph"'));
   a.innerHTML=`<div class="kick">${esc(dn(L))} · ${esc(ago(L.time))}</div><h1>${esc(L.title)}</h1>${L.summary?`<p>${esc(L.summary)}</p>`:''}`;}
- let pics=up.filter(s=>real(s)&&s.link!==leadKey).slice(0,5);
+ let pics=up.filter(s=>s.image&&s.id!==leadKey).slice(0,5);
  if(pics.length<5)pics=pics.slice(0,3);
  $('pics').hidden=pics.length<3;
  $('picgrid').classList.toggle('n3',pics.length===3);
  $('picgrid').innerHTML=pics.map(s=>`<a href="${href(s)}">${img(s.image,s.title)}<div class="cap"><div class="kick">${esc(dn(s))} · ${esc(ago(s.time))}</div><h3>${esc(s.title)}</h3></div></a>`).join('');
  const tk=up.slice(1,9).map(s=>`${dn(s)}: ${s.title}`).join('   ·   ');
  $('tick').textContent=tk?tk+'   ·   '+tk:'';
- const divs={},names={};for(const s of up){divs[s.division]=(divs[s.division]||0)+1;names[s.division]=lang==='hi'?(s.divisionHi||s.division):s.division}
+ const divs={},names={};for(const s of up){if(!s.division)continue;divs[s.division]=(divs[s.division]||0)+1;names[s.division]=lang==='hi'?(s.divisionHi||s.division):s.division}
  const order=Object.keys(divs).sort((x,y)=>divs[y]-divs[x]);
  if(filter!=='All'&&!divs[filter])filter='All';
  chips.innerHTML=[['All',t('all')],...order.map(v=>[v,names[v]])].map(([v,n])=>`<button type="button" data-d="${esc(v)}" aria-pressed="${v===filter}">${esc(n)}</button>`).join('');
- $('nat').innerHTML=(d.national||[]).map(n=>`<li><a href="${href(n)}"><div><h3>${esc(n.title)}</h3><div class="meta">${esc(ago(n.time))}</div></div></a></li>`).join('');
+ $('nat').innerHTML=(d.national||[]).slice(0,12).map(n=>`<li><a href="${href(n)}"><div><h3>${esc(n.title)}</h3><div class="meta">${esc(ago(n.time))}</div></div></a></li>`).join('');
  const [b,...rest]=d.positive||[];
  const big=$('posbig');
  if(b){big.href=href(b);
@@ -145,19 +144,18 @@ function show(d){
  render();
 }
 
-async function load(force){
- const l=lang;
- if(cache[l]&&!force){show(cache[l]);return}
- try{const r=await fetch('/api/news'+(l==='hi'?'?lang=hi':''));if(!r.ok)throw 0;const d=await r.json();cache[l]=d;if(l===lang)show(d);}
- catch{if(l===lang&&!up.length)$('feed').innerHTML=`<li class="empty">${esc(t('fail'))}</li>`;}
+async function load(){
+ const [j,e]=await Promise.all([loadArticles(),fetch('/api/stories').then(r=>r.ok?r.json():{}).catch(()=>({}))]);
+ raw=j.articles||[];editors=e.stories||[];
+ if(!raw.length&&!editors.length){$('feed').innerHTML=`<li class="empty">${esc(t('fail'))}</li>`;return}
+ show(build());
 }
-onLangChange(()=>{up=[];data=null;filter='All';render();load();});
+onLangChange(()=>{if(raw.length||editors.length)show(build())});
 try{const q0=new URLSearchParams(location.search).get('q');if(q0){query=q0;$('q').value=q0}}catch{}
 applyText();render();load();
-// The news refreshes every 6 hours; an open page picks it up without a reload.
-setInterval(()=>load(true),6*60*60*1000);
+// New articles are published every few hours; an open page picks them up without a reload.
+setInterval(load,30*60*1000);
 }
 </script>
-<script src="contrib-home.js"></script>
 </body>
 </html>

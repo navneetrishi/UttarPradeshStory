@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "private": true,
   "description": "Every UP story, top national news and good news from Uttar Pradesh",
-  "scripts": { "test": "node --test test/news.test.js test/contrib.test.js" },
+  "scripts": { "test": "node --test test/news.test.js test/contrib.test.js test/publish.test.js" },
   "engines": { "node": ">=18" }
 }

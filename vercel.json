@@ -1,4 +1,6 @@
 {
   "cleanUrls": true,
-  "functions": { "api/news.js": { "maxDuration": 60 } }
+  "functions": { "api/news.js": { "maxDuration": 60 } },
+  "redirects": [{ "source": "/story", "destination": "/", "permanent": false }],
+  "headers": [{ "source": "/articles.json", "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, s-maxage=60, stale-while-revalidate=600" }] }]
 }

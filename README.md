@@ -4,15 +4,13 @@ A news portal for Uttar Pradesh. It shows every story from the state's 75 distri
 
 ## How it works
 
-- `public/index.html` is the home page and `public/story.html` is the page for each story (`/story?id=…`), with `public/common.js` and `public/site.css` shared by both. No build step.
-- Every headline opens on this site: the story page shows a large photo, the headline, a short summary and related UP stories, with a small "Read the full story" credit link to the publisher at the bottom. Full article text is never copied.
-- `api/news.js` is a Vercel serverless function. It reads Google News RSS searches for UP, the national headlines feed, and searches for good news, then returns them as JSON at `/api/news`. Vercel caches the result for 6 hours.
-- `lib/districts.js` lists all 75 districts by division and tags each story with its district.
-- `lib/config.js` holds the feed list and the words that decide what counts as good news. Edit it to add sources or tune the filter.
+Uttar Pradesh Story writes its own news. Every headline opens our own article (200-300 words, in Hindi and English) at `/news/<id>`; nothing sends readers to another news portal.
 
-Photos come from the publishers' own feeds (media:content, enclosures or images in the description). When a story arrives without one, the function reads the article's `og:image`. A story with no photo falls back to a drawn illustration in the good news section and to the Ganga panorama in the hero, and a photo that fails to load is swapped out the same way.
-
-Headlines link to the original publishers; the site shows only the headline, photo, source and time.
+- **News desk (every 6 hours, free).** A scheduled Claude task on Navneet's Claude plan follows [WRITING.md](WRITING.md): it researches the latest UP news, the day's top national news and good news from UP, and writes 20-25 original articles per run into `inbox/`. No API key or paid service is used.
+- **Publishing.** The "Publish articles" GitHub workflow (`.github/workflows/publish.yml`) runs `scripts/publish.js`, which checks each draft (length, district, no links, no repeats), writes a static page per article in `public/news/`, the home page list `public/articles.json` and `public/sitemap.xml`, and keeps the full record with sources in `data/articles.json`. Vercel deploys the push to main in about a minute. `node scripts/publish.js --check` validates drafts without publishing.
+- **Editors' articles.** Reporters and editors write at `/contribute`; the admin approves at `/admin` and the article goes straight into the main feed with the writer's byline (see "Editors' articles" below).
+- `public/index.html` is the home page, `public/article.js` adds photos, related articles and the language switch to article pages, and `public/common.js` and `public/site.css` are shared.
+- `api/news.js` still reads public RSS feeds for UP headlines, but only as a list of leads for the news desk; it is not shown on the site.
 
 ## Hindi edition
 
@@ -26,19 +24,11 @@ Everything is free, and every photo is checked for sharpness. `lib/images.js` as
 
 `lib/gnewsapi.js` can add the paid GNews API if a `GNEWS_API_KEY` is ever set in Vercel; without a key it does nothing.
 
-## Full stories on the site (free Gemini tier)
-
-When a reader opens a story, `/api/story` writes an original 200 to 400 word report from the publisher's article with Google's free Gemini API, saves it for 30 days, and shows it on the story page. Later readers get the saved copy, so each story is written only once. The model is told to use only the facts in the article and to write in its own words; the publisher's text itself is never shown. A small "Based on reporting by" link stays at the bottom.
-
-Set up (all free):
-1. Get an API key at [Google AI Studio](https://aistudio.google.com/apikey) and add it in Vercel as `GEMINI_API_KEY`.
-2. In Vercel, open **Storage → Create → Upstash Redis** (free plan) and connect it to this project. Vercel adds the connection settings itself.
-3. Redeploy.
-
-Limits: the free tier allows a limited number of requests a day. `GEMINI_DAILY_LIMIT` (default 200) stops writing for the day before that; until the next day, new stories show their summary. Stories that come through Google News links can't be read, so they keep their summary. `GEMINI_MODEL` picks another model if the default stops being available. Google may use free-tier requests to improve its products; only public news text is sent.
-
 ## Refresh
 
+The news desk publishes every 6 hours (5:23, 11:23, 17:23, 23:23 IST). An open home page checks for new articles every 30 minutes.
+
+Old notes on the feed cache: 
 The news is fetched again every 6 hours (`s-maxage` in `api/news.js`), and an open page reloads it on the same schedule (`setInterval` at the end of `public/index.html`).
 
 ## Deploy on Vercel
@@ -53,13 +43,13 @@ The news is fetched again every 6 hours (`s-maxage` in `api/news.js`), and an op
 npm test
 ```
 
-## Readers' stories (contributors)
+## Editors' articles
 
 Contributors can send their own UP stories with photos from **/contribute**. Nothing they send appears until the editor approves it at **/admin**. Contributors can only send stories: they can't see other submissions, edit the site, or reach the admin page without the admin password.
 
 - `/contribute`: headline, district, town or village, the story (Hindi or English), up to 4 photos with captions, name and phone or email. Photos are shrunk in the browser to about 1600 px. The name is shown with the story; the phone or email is only ever shown to the editor.
 - `/admin`: sign in with the admin password, read each story with its photos and contact details, fix the headline, text, district or place, then **Approve and publish** or **Reject and delete**. Published stories can be taken down from the same page.
-- Approved stories appear in the "आपकी कहानी · Readers' stories" band on the home page (both editions, in the language they were written in) and on their own page, `/contributed?id=…`.
+- Approved articles appear in the main "उत्तर प्रदेश" feed on the home page (both editions, in the language they were written in) with the writer's name, and on their own page, `/contributed?id=…`.
 
 Set up (all free):
 1. Connect **Upstash Redis** from Vercel → Storage (the same free database the full stories use). Stories and photos are kept there. The free plan holds 256 MB, about 600 to 800 stories with photos; rejected stories are deleted straight away.

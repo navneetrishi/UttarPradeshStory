@@ -48,7 +48,7 @@ nav a.on,nav a:hover{color:#fff;border-color:var(--mari)}
 /* hero */
 .hero{position:relative;background:#2b0f37;color:#fff;overflow:hidden}
 .hero{min-height:clamp(360px,46vw,560px)}
-.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 55%}
 .lead{position:absolute;inset:auto 0 0 0}
 .lead .wrap{padding-bottom:clamp(18px,3vw,36px)}
 .lead a{display:block;max-width:720px;background:#1a0822e6;padding:clamp(16px,2.4vw,28px);border-left:6px solid var(--mari)}
@@ -165,3 +165,4 @@ a.more{display:inline-flex;align-items:center}
 html[lang=hi] .lv[data-l=en],html[lang=en] .lv[data-l=hi]{display:none}
 .byline{font-size:15px;color:var(--mute);margin:0 0 18px}
 .hero-ph figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+@media(max-width:700px){.hero .bg{object-position:82% 50%}}

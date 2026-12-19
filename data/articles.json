@@ -3,6 +3,826 @@
   "section": "national",
   "positive": false,
   "hi": {
+   "headline": "वायुसेना देरी रोकने के लिए कुछ छूट के साथ लेगी तेजस मार्क-1ए, एचएएल के 25 विमान तैयार",
+   "summary": "वायुसेना इसी वित्त वर्ष में लड़ाकू विमान लेना चाहती है; बाकी तकनीकी और प्रमाणन शर्तें सेवा में आने के बाद पूरी होंगी।",
+   "body": [
+    "भारतीय वायुसेना ने स्वदेशी हल्के लड़ाकू विमान तेजस मार्क-1ए को कुछ छूट के साथ अपने बेड़े में शामिल करने का फैसला किया है, ताकि कार्यक्रम में और देरी न हो। रिपोर्टों के मुताबिक हिंदुस्तान एयरोनॉटिक्स लिमिटेड (एचएएल) ने करीब 25 विमान डिलीवरी के लिए तैयार कर लिए हैं।",
+    "वायुसेना ने अपने फैसले की जानकारी एचएएल और सैन्य उड़ान योग्यता एवं प्रमाणन केंद्र (सेमिलैक) को दे दी है। इसका मतलब है कि विमान सेवा में आ सकेंगे, जबकि कुछ बाकी तकनीकी और प्रमाणन शर्तें बाद में पूरी की जाएंगी। किन बातों में छूट दी गई है, इसकी पूरी जानकारी सामने नहीं आई है।",
+    "वायुसेना प्रमुख एयर चीफ मार्शल आशुतोष दीक्षित ने पद संभालने के कुछ ही समय बाद कहा था कि वायुसेना इसी वित्त वर्ष में ये विमान लेना चाहती है। एचएएल को अगले सात से आठ साल में वायुसेना को 180 तेजस मार्क-1ए विमान देने हैं। विमानों की डिलीवरी में देरी लंबे समय से चिंता का विषय रही है, क्योंकि वायुसेना के लड़ाकू स्क्वाड्रन की संख्या जरूरत से कम है।",
+    "इसी बीच एचएएल के हल्के उपयोगी हेलिकॉप्टर (एलयूएच) ने लद्दाख में ऊंचाई वाले परीक्षणों का दूसरा दौर पूरा किया। यह हेलिकॉप्टर 19 हजार फुट से ज्यादा ऊंचाई पर उड़ा और 19,600 फुट तक के हेलिपैड पर सामान के साथ उतरा। इसे सेना और वायुसेना के पुराने चीता और चेतक हेलिकॉप्टरों की जगह लेने के लिए बनाया जा रहा है।"
+   ]
+  },
+  "en": {
+   "headline": "IAF to accept Tejas Mk1A with concessions to avoid more delay; HAL has 25 jets ready",
+   "summary": "The air force wants the fighters this financial year; pending technical and certification items will be closed after induction.",
+   "body": [
+    "The Indian Air Force has decided to induct the indigenous Light Combat Aircraft Tejas Mk1A with certain concessions to prevent further delays in the programme. According to reports, Hindustan Aeronautics Limited has about 25 airframes ready for delivery.",
+    "The IAF has informed HAL and the Centre for Military Airworthiness and Certification (CEMILAC) of its decision. This means the aircraft can enter service while some pending technical and certification requirements are addressed later. Full details of the concessions have not been made public.",
+    "Air Chief Marshal Ashutosh Dixit said soon after taking charge that the air force wants to receive the fighters within the current financial year. HAL is to deliver 180 Tejas Mk1A jets to the IAF over the next seven to eight years. Delays in deliveries have long been a concern, as the air force has fewer fighter squadrons than it needs.",
+    "Meanwhile, HAL's Light Utility Helicopter completed a second round of high-altitude trials in Ladakh. It flew above 19,000 feet and landed with a payload on helipads as high as 19,600 feet. The helicopter is being developed for the Army and the IAF to replace the ageing Cheetah and Chetak fleets."
+   ]
+  },
+  "category": "Defence",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Daily Jagran: 25 Tejas Mk1A jets ready, IAF agrees to induct with concessions",
+    "url": "https://www.thedailyjagran.com/india/news/25-tejas-mark-1a-jets-ready-iaf-agrees-to-induct-them-with-concessions-as-hal-awaits-key-clearances-10340479"
+   },
+   {
+    "name": "Zee Business: IAF agrees to induct Tejas Mk1A with concessions",
+    "url": "https://www.zeebiz.com/companies/news-maharatna-defence-psu-stock-hal-in-focus-iaf-agrees-to-induct-tejas-mk1a-jets-with-concessions-407359"
+   },
+   {
+    "name": "The News Mill: IAF clears LCA Mark 1A for induction with concessions",
+    "url": "https://thenewsmill.com/2026/12/iaf-clears-lca-mark-1a-tejas-for-induction-with-concessions/"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.349Z",
+  "id": "iaf-to-accept-tejas-mk1a-with-concessions-to-avoid-57a9d8"
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
+   "headline": "बच्चों के लिए सोशल मीडिया पर सख्ती का मसौदा: 18 साल से कम के लिए एल्गोरिदम फीड बंद",
+   "summary": "राष्ट्रीय बाल अधिकार संरक्षण आयोग ने पाबंदी नहीं, बल्कि सुरक्षा उपायों का प्रस्ताव रखा है; 13 से 15 साल के बच्चों के लिए एआई चैटबॉट बंद करने की बात है।",
+   "body": [
+    "राष्ट्रीय बाल अधिकार संरक्षण आयोग (एनसीपीसीआर) ने बच्चों को सोशल मीडिया के नुकसान से बचाने के लिए दिशा-निर्देशों का मसौदा जारी किया है और इस पर लोगों से राय मांगी है। मसौदे में बच्चों पर सोशल मीडिया की पूरी पाबंदी नहीं लगाई गई है, लेकिन प्लेटफॉर्म पर कई सख्त शर्तें रखने का प्रस्ताव है।",
+    "प्रस्ताव के मुताबिक 18 साल से कम उम्र के सभी यूजर्स के लिए एल्गोरिदम से चलने वाली फीड, सिफारिश वाले फीचर और ऑटोप्ले बंद करने होंगे। 13 से 15 साल के बच्चों के लिए एआई चैटबॉट और 'एआई साथी' जैसी सेवाएं बंद रहेंगी और उनके लिए अंतहीन स्क्रॉलिंग भी रोकी जाएगी। 16 और 17 साल के किशोर माता-पिता की मंजूरी से यह सुविधा ले सकेंगे।",
+    "मसौदे में कहा गया है कि प्लेटफॉर्म को उम्र की जांच सिर्फ यूजर के बताने पर नहीं, बल्कि दूसरे तरीकों से करनी होगी। 13 साल से कम उम्र के बच्चों के खाते माता-पिता की पुष्टि वाली सहमति से ही बनेंगे और उनकी निगरानी में रहेंगे। अनजान वयस्कों को बच्चों से संपर्क करने से रोकना होगा, बच्चों को निशाना बनाकर दिए जाने वाले विज्ञापन सीमित होंगे और ज्यादा गेमिंग या खर्च के लिए उकसाने वाले फीचर बंद होंगे।",
+    "अंतिम दिशा-निर्देश जारी होने के बाद कंपनियों को उम्र जांच और अभिभावक नियंत्रण के लिए तीन महीने और एल्गोरिदम की जांच व बाल सुरक्षा आकलन के लिए छह महीने मिलेंगे। आयोग का कहना है कि मकसद बच्चों को ऑनलाइन दुनिया से दूर करना नहीं, बल्कि उन्हें होने वाले नुकसान को रोकना है।"
+   ]
+  },
+  "en": {
+   "headline": "Draft rules propose turning off algorithmic feeds for children on social media",
+   "summary": "The child rights commission proposes safeguards rather than a ban, including blocking AI chatbots for 13-15 year olds.",
+   "body": [
+    "The National Commission for Protection of Child Rights (NCPCR) has released draft guidelines to protect children from the harms of social media and has invited public comments. The draft stops short of banning children from social media but proposes a series of strict conditions on platforms.",
+    "Under the proposal, algorithm-driven feeds, recommendation engines and autoplay would have to be switched off for all users under 18. AI chatbots and companion services would be closed to children aged 13 to 15, and infinite scrolling would be blocked for them. Teenagers aged 16 and 17 could use it with parental approval.",
+    "The draft says platforms must verify age through methods beyond a user's own declaration. Accounts for children under 13 would need verified parental consent and remain under parental control. Platforms would have to stop unknown adults from contacting children, limit targeted advertising and switch off features that encourage excessive gaming or spending. Child accounts would get safety settings by default.",
+    "Once the final guidelines are issued, companies would get three months to put age verification and parental controls in place, and six months for initial algorithm testing and child-safety assessments. The commission says the safeguards are meant to target harm, not children's presence online."
+   ]
+  },
+  "category": "Technology",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "PTC News: India proposes curbs on social media algorithms and AI chatbots for children",
+    "url": "https://www.ptcnews.tv/nation/india-child-rights-body-proposes-curbs-social-media-algorithms-ai-chatbots-minors-4432968"
+   },
+   {
+    "name": "WTVB (Reuters): India watchdog proposes social media curbs, not ban, for children",
+    "url": "https://wtvbam.com/2026/12/19/india-watchdog-proposes-social-media-curbs-not-ban-for-children/"
+   },
+   {
+    "name": "Political.org: Child rights commission proposes algorithm and AI chatbot curbs",
+    "url": "https://political.org/2026/12/19/indias-child-rights-commission-proposes-algorithm-and-ai-chatbot-curbs-for-minors-stopping-short-of-a-social-media-ban/"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.348Z",
+  "id": "draft-rules-propose-turning-off-algorithmic-feeds-for-children-a4bea3"
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
+   "headline": "रिकॉर्ड अल नीनो से रबी फसल पर खतरा, एसबीआई रिसर्च ने 1.2 लाख करोड़ नुकसान का अनुमान लगाया",
+   "summary": "गेहूं की बुवाई 11 प्रतिशत से ज्यादा घटी है और जलाशयों में पानी पिछले साल से करीब एक तिहाई कम है।",
+   "body": [
+    "इस बार की सर्दी में मजबूत अल नीनो के कारण रबी फसलों पर बड़ा खतरा बताया जा रहा है। एसबीआई रिसर्च की 19 दिसंबर की रिपोर्ट के मुताबिक इससे खेती को करीब 1.2 लाख करोड़ रुपये का नुकसान हो सकता है और 2026-27 में अनाज उत्पादन 3.8 करोड़ टन तक घट सकता है। अकेले रबी फसलों में करीब 2.9 करोड़ टन की कमी का अनुमान है।",
+    "विश्व मौसम संगठन ने 1950 से रिकॉर्ड रखे जाने के बाद का सबसे मजबूत अल नीनो रहने का अनुमान जताया है। दिसंबर से फरवरी के बीच प्रशांत महासागर का तापमान सामान्य से औसतन 3.6 डिग्री ज्यादा रह सकता है। इसका असर उत्तर भारत में कम ठंड और कम बारिश के रूप में दिख सकता है, जो गेहूं के लिए नुकसानदेह है।",
+    "रिपोर्ट के अनुसार 11 दिसंबर तक रबी की बुवाई पिछले साल से 8.7 प्रतिशत कम होकर 536 लाख हेक्टेयर रही। गेहूं की बुवाई 11.25 प्रतिशत और दालों की 10.9 प्रतिशत घटी है, जबकि तिलहन का रकबा बढ़ा है। जलाशयों में पानी पिछले साल से करीब 33 प्रतिशत और दस साल के औसत से 22 प्रतिशत कम है।",
+    "खाने-पीने की चीजों की महंगाई पहले से बढ़ रही है। नवंबर में खाद्य महंगाई 9.04 प्रतिशत पहुंच गई। उत्तर प्रदेश देश का सबसे बड़ा गेहूं उत्पादक राज्य है, इसलिए यहां के किसानों के लिए यह चिंता की बात है। विशेषज्ञ किसानों को सिंचाई का ध्यान रखने और मौसम की सलाह मानने को कह रहे हैं।"
+   ]
+  },
+  "en": {
+   "headline": "Record El Nino threatens rabi crops; SBI Research puts possible loss at Rs 1.2 lakh crore",
+   "summary": "Wheat sowing is down more than 11 per cent and reservoirs hold about a third less water than last year.",
+   "body": [
+    "A strong El Nino this winter poses a serious threat to India's rabi crops. According to an SBI Research report dated December 19, agriculture could suffer losses of about Rs 1.2 lakh crore, and foodgrain production in 2026-27 could fall by 38 million tonnes. Rabi crops alone could see a shortfall of around 29 million tonnes.",
+    "The World Meteorological Organization expects the strongest El Nino since records began in 1950, with Pacific Ocean temperatures averaging 3.6 degrees Celsius above normal between December and February. In north India this can mean a milder winter and less rain, which is bad for wheat.",
+    "The report says rabi sowing up to December 11 was 8.7 per cent lower than last year, at 536 lakh hectares. Wheat sowing is down 11.25 per cent and pulses 10.9 per cent, while the area under oilseeds has risen. Reservoir storage is about 33 per cent below last year and 22 per cent below the ten-year average.",
+    "Food prices are already climbing, with food inflation reaching 9.04 per cent in November. Uttar Pradesh is the country's largest wheat producer, so the outlook is a worry for farmers in the state. Experts are advising farmers to plan irrigation carefully and follow weather advisories."
+   ]
+  },
+  "category": "Farming",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "Business Today: Strongest El Nino in 76 years could cost India Rs 1.2 lakh crore",
+    "url": "https://www.businesstoday.in/latest/economy/story/strongest-el-nino-in-76-years-could-cost-india-rs1-2-lakh-crore-is-another-food-inflation-shock-coming-574503-2026-12-19"
+   },
+   {
+    "name": "ChiniMandi: Agricultural commodities face El Nino risks",
+    "url": "https://www.chinimandi.com/agricultural-commodities-face-el-nino-risks-as-lower-rabi-sowing-and-depleted-reservoirs-threaten-yields-and-supplies/"
+   },
+   {
+    "name": "Vision IAS: Rabi crops face bigger El Nino threat",
+    "url": "https://visionias.in/current-affairs/upsc-daily-news-summary/article/2026-12-19/the-hindu/economy/rabi-crops-face-bigger-el-nino-threat-as-agriculture-stress-deepens"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.348Z",
+  "id": "record-el-nino-threatens-rabi-crops-sbi-research-puts-f766ca"
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
+   "headline": "सेमीकॉन 2.0 का 'डिजाइन' स्तंभ शुरू, 2032 तक चिप डिजाइन में दुनिया का 40% कार्यबल भारत में लाने का लक्ष्य",
+   "summary": "केंद्रीय मंत्री अश्विनी वैष्णव ने आवेदन पोर्टल भी शुरू किया; सरकार अब वेंचर कैपिटल के साथ मिलकर कंपनियों में पैसा लगाएगी।",
+   "body": [
+    "केंद्रीय इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्री अश्विनी वैष्णव ने शनिवार को नई दिल्ली में सेमीकॉन 2.0 मिशन के पहले स्तंभ 'डिजाइन' और उसका आवेदन पोर्टल शुरू किया। सरकार का लक्ष्य है कि 2032 तक दुनिया के चिप डिजाइन कार्यबल का 40 प्रतिशत हिस्सा भारत में हो और 2037 तक कम से कम एक भारतीय चिप डिजाइन कंपनी दुनिया की शीर्ष पांच में शामिल हो।",
+    "सेमीकॉन 2.0 पर कुल 1,27,500 करोड़ रुपये खर्च होंगे। इसके छह स्तंभ हैं: चिप डिजाइन, मशीनें और सामग्री, चिप बनाना, पैकेजिंग और टेस्टिंग, शोध और प्रतिभा विकास। डिजाइन स्तंभ में सरकार शुरुआती दौर से लेकर बाजार में उत्पाद आने तक वेंचर कैपिटल फंड के साथ मिलकर निवेश करेगी। पहले खर्च के बाद पैसा लौटाया जाता था, अब काम के पड़ाव पूरे होने पर पहले ही पैसा मिलेगा।",
+    "अब सिर्फ स्टार्टअप और छोटे उद्योग ही नहीं, बल्कि स्थापित भारतीय कंपनियां और भारतीय नागरिकों या ओसीआई के स्वामित्व वाली कंपनियां भी आवेदन कर सकेंगी। सरकार के मुताबिक 2022 में शुरू हुए सेमीकॉन 1.0 में छह राज्यों में 1.64 लाख करोड़ रुपये से ज्यादा की 12 परियोजनाएं आईं, जिनमें से पांच में उत्पादन शुरू हो गया है। चार साल में एक लाख से ज्यादा इंजीनियरों को प्रशिक्षण दिया गया।",
+    "वैष्णव ने कहा कि सेमीकॉन 1.0 चलना सीखने जैसा था और अब बड़े लक्ष्य रखने का समय है। उन्होंने माना कि लक्ष्य बहुत कठिन है, लेकिन भारत इसे हासिल कर सकता है। नोएडा और ग्रेटर नोएडा में कई चिप डिजाइन केंद्र होने से उत्तर प्रदेश को भी इसका फायदा मिलने की उम्मीद है।"
+   ]
+  },
+  "en": {
+   "headline": "Semicon 2.0 design pillar launched; India targets 40% of world's chip design workforce by 2032",
+   "summary": "Ashwini Vaishnaw also opened the application portal; the government will now co-invest with venture capital funds.",
+   "body": [
+    "Union Electronics and IT Minister Ashwini Vaishnaw on Saturday launched the design pillar of the Semicon 2.0 mission, along with its application portal, in New Delhi. The government aims for India to account for 40 per cent of the global chip design workforce by 2032, and for at least one Indian chip design company to be among the world's top five by 2037.",
+    "Semicon 2.0 has an outlay of Rs 1,27,500 crore across six pillars: chip design, machines and materials, fabrication, packaging and testing, research, and talent development. Under the design pillar, the government will co-invest alongside venture capital funds from the seed stage to commercialisation. Instead of reimbursing costs afterwards, it will now release funds in advance as milestones are met.",
+    "Eligibility has been widened beyond start-ups and small firms to include established Indian companies and companies owned by Indian citizens or OCI cardholders. According to the government, Semicon 1.0, launched in 2022, brought 12 projects worth more than Rs 1.64 lakh crore in six states, five of which have started commercial production. More than one lakh engineers were trained in four years.",
+    "Vaishnaw said Semicon 1.0 was like learning to walk and it was now time for bolder targets. He admitted the goal was very difficult but said India could achieve it. Uttar Pradesh, with several chip design centres in Noida and Greater Noida, is expected to benefit."
+   ]
+  },
+  "category": "Technology",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "WebIndia123 (ANI): Vaishnaw launches Design Pillar under Semicon 2.0",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261219/4534854.html"
+   },
+   {
+    "name": "Next IAS: Headlines of the day, 19-12-2026",
+    "url": "https://www.nextias.com/ca/headlines-of-the-day/19-12-2026/91375"
+   },
+   {
+    "name": "PIB: India's first 3nm chip design centres in Noida and Bengaluru",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2128468&reg=48&lang=2"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.348Z",
+  "id": "semicon-2-0-design-pillar-launched-india-targets-40-d36d3c"
+ },
+ {
+  "section": "up",
+  "positive": true,
+  "hi": {
+   "headline": "गोरखपुर मंडल की 2,215 मेधावी छात्राओं को मिली स्कूटी, योगी ने सौंपी चाबियां",
+   "summary": "रानी लक्ष्मीबाई स्कूटी योजना के तहत मिली स्कूटी से छात्राओं का कॉलेज आना-जाना आसान होगा।",
+   "body": [
+    "मुख्यमंत्री योगी आदित्यनाथ ने शनिवार को गोरखपुर के महंत दिग्विजयनाथ पार्क में गोरखपुर मंडल की 2,215 मेधावी छात्राओं को स्कूटी की चाबियां सौंपीं। ये स्कूटी रानी लक्ष्मीबाई स्कूटी योजना के तहत दी गईं। चाबी मिलते ही छात्राओं के चेहरे खिल उठे।",
+    "मुख्यमंत्री ने कहा कि स्कूटी का मकसद बेटियों को आत्मनिर्भर बनाना और उनका कॉलेज तक आना-जाना आसान करना है। उन्होंने छात्राओं से मेहनत से पढ़ने और बड़े लक्ष्य रखने को कहा। योगी ने कहा कि बेटियां सरकारी नौकरी के साथ-साथ अपना कारोबार भी शुरू कर सकती हैं।",
+    "बलिदान दिवस पर योगी ने बिस्मिल, अशफाक उल्ला खां, रोशन सिंह और राजेंद्रनाथ लाहिड़ी को याद करते हुए कहा कि इन क्रांतिकारियों ने कम उम्र में देश के लिए सब कुछ दे दिया, इसलिए उम्र देश सेवा में बाधा नहीं होती। उन्होंने बताया कि 2017 से पहले प्रदेश में करीब 120 स्टार्टअप थे, जबकि अब इनकी संख्या 25 हजार हो गई है और इनमें से करीब आधे महिलाएं चला रही हैं।",
+    "मुख्यमंत्री ने यह भी कहा कि जिन पात्र छात्र-छात्राओं को अभी तक टैबलेट नहीं मिला है, उन्हें जल्द मिलेगा। स्वामी विवेकानंद युवा सशक्तीकरण योजना में गोरखपुर में अब तक 55 हजार टैबलेट बांटे जा चुके हैं। कार्यक्रम में मंत्री कमलेश पासवान, सूर्य प्रताप शाही और कई जनप्रतिनिधि मौजूद रहे।"
+   ]
+  },
+  "en": {
+   "headline": "2,215 meritorious girls of Gorakhpur division get scooters from Yogi",
+   "summary": "The scooters, given under the Rani Laxmibai Scooty scheme, are meant to make it easier for students to reach college.",
+   "body": [
+    "Chief Minister Yogi Adityanath on Saturday handed over scooter keys to 2,215 meritorious girl students of Gorakhpur division at Mahant Digvijaynath Park in Gorakhpur. The scooters were given under the Rani Laxmibai Scooty scheme, and the students' faces lit up as they received the keys.",
+    "The chief minister said the aim is to make young women self-reliant and help them get to college more easily. He urged the students to study hard and set big goals, and said they could start their own businesses as well as aim for government jobs.",
+    "Marking Martyrs' Day, Yogi recalled Ram Prasad Bismil, Ashfaqulla Khan, Roshan Singh and Rajendranath Lahiri, saying the revolutionaries gave everything for the country at a young age, which shows that age is no barrier to serving the nation. He said the state had about 120 start-ups before 2017 and now has around 25,000, nearly half of them run by women.",
+    "The chief minister also said eligible students who have not yet received tablets will get them soon. Under the Swami Vivekananda Yuva Sashaktikaran scheme, 55,000 tablets have been distributed in Gorakhpur so far. Ministers Kamlesh Paswan and Surya Pratap Shahi and other public representatives attended the event."
+   ]
+  },
+  "district": "Gorakhpur",
+  "division": "Gorakhpur",
+  "category": "Education",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Amrit Vichar: Gorakhpur scooty distribution",
+    "url": "https://www.amritvichar.com/uttar-pradesh/gorakhpur/gorakhpur-the-faces-of-the-daughters-lit-up-as-soon/article-602706"
+   },
+   {
+    "name": "ThePrint (PTI): Adityanath in Gorakhpur",
+    "url": "https://theprint.in/india/one-crore-women-registered-for-cm-kamal-scheme-so-far-adityanath/3131126/"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.347Z",
+  "id": "2-215-meritorious-girls-of-gorakhpur-division-get-scooters-cf8a8d"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "यूपी में 25 दिसंबर तक ठंड और कोहरे से राहत नहीं, लखनऊ में पारा 8 डिग्री",
+   "summary": "मौसम विभाग के मुताबिक 21 से 25 दिसंबर के बीच कई जिलों में घना से बहुत घना कोहरा और 'कोल्ड डे' रह सकता है।",
+   "body": [
+    "उत्तर प्रदेश में कड़ाके की ठंड से जल्द राहत मिलने के आसार नहीं हैं। भारत मौसम विज्ञान विभाग के लखनऊ केंद्र के शनिवार के बुलेटिन के मुताबिक अगले सात दिन पूरब और पश्चिम दोनों हिस्सों में मौसम सूखा रहेगा और बारिश की संभावना नहीं है। 21 से 25 दिसंबर के बीच कई जिलों में घना से बहुत घना कोहरा छा सकता है और कुछ जगह 'कोल्ड डे' जैसे हालात बन सकते हैं।",
+    "लखनऊ में न्यूनतम तापमान गिरकर 8 डिग्री सेल्सियस पर आ गया है। शहर का वायु गुणवत्ता सूचकांक (एक्यूआई) 157 दर्ज हुआ, जो खराब श्रेणी में है। शनिवार के लिए सहारनपुर, बरेली, गोरखपुर, मऊ, देवरिया, बिजनौर, रामपुर, मुरादाबाद, पीलीभीत, सीतापुर, बहराइच, लखीमपुर खीरी, गोंडा, बलरामपुर और आजमगढ़ समेत 23 जिलों में घने कोहरे का येलो अलर्ट जारी किया गया था।",
+    "मौसम विभाग का कहना है कि सुबह और रात में दृश्यता बहुत कम होने से सड़क और रेल यातायात पर असर पड़ सकता है। कुछ जगह दृश्यता कुछ मीटर तक सिमट सकती है। 25 दिसंबर से पहले ठंड और कोहरे से राहत की उम्मीद नहीं है।",
+    "डॉक्टरों ने बुजुर्गों, बच्चों और सांस की बीमारी वाले लोगों को खास सावधानी बरतने की सलाह दी है। सुबह जल्दी बाहर निकलने से बचें और जरूरत हो तो मास्क पहनें। वाहन चालकों से धीमी रफ्तार में चलने और फॉग लाइट का इस्तेमाल करने को कहा गया है। कई जिलों में ठंड के कारण स्कूलों का समय भी बदला गया है।"
+   ]
+  },
+  "en": {
+   "headline": "No relief from cold and fog in UP until December 25; Lucknow drops to 8 degrees",
+   "summary": "The weather office says dense to very dense fog and 'cold day' conditions are likely in many districts from December 21 to 25.",
+   "body": [
+    "There is little hope of early relief from the cold in Uttar Pradesh. According to Saturday's bulletin from the India Meteorological Department's Lucknow centre, both eastern and western UP will stay dry for the next seven days with no rain expected. Dense to very dense fog is likely in many districts between December 21 and 25, and some places may see 'cold day' conditions.",
+    "Lucknow's minimum temperature has fallen to 8 degrees Celsius, and the city's air quality index was recorded at 157, in the poor category. For Saturday, a yellow alert for dense fog had been issued for 23 districts, including Saharanpur, Bareilly, Gorakhpur, Mau, Deoria, Bijnor, Rampur, Moradabad, Pilibhit, Sitapur, Bahraich, Lakhimpur Kheri, Gonda, Balrampur and Azamgarh.",
+    "The weather office says very low visibility in the mornings and at night could disrupt road and rail traffic, with visibility dropping to a few metres in some places. Relief from the cold and fog is not expected before December 25.",
+    "Doctors have advised the elderly, children and people with breathing problems to take extra care, avoid going out early in the morning and wear a mask if needed. Drivers have been asked to go slowly and use fog lights. School timings have been changed in several districts because of the cold."
+   ]
+  },
+  "district": "Uttar Pradesh",
+  "division": "State",
+  "category": "Weather",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Patrika: Lucknow cold wave, 8 degrees, fog alert till December 25",
+    "url": "https://www.patrika.com/lucknow-news/lucknow-weather-cold-wave-8-degree-dense-fog-alert-december-25-21252225"
+   },
+   {
+    "name": "Amrit Vichar: Dense fog alert in 23 districts",
+    "url": "https://www.amritvichar.com/uttar-pradesh/up-weather-dense-fog-alert-23-districts/article-602654"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.347Z",
+  "id": "no-relief-from-cold-and-fog-in-up-until-4dfc3d"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "माघ मेला 2027: 27,200 एलईडी लाइटें 25 दिसंबर तक लगाने के निर्देश, पीपा पुल 31 तक",
+   "summary": "नगर विकास के प्रमुख सचिव ने मेला क्षेत्र का दौरा कर कहा कि कोई हिस्सा अंधेरे में न रहे; अब तक 7,350 लाइटें ही लगी हैं।",
+   "body": [
+    "प्रयागराज में संगम तट पर होने वाले माघ मेला 2027 की तैयारियों में तेजी लाने के निर्देश दिए गए हैं। नगर विकास विभाग के प्रमुख सचिव पी. गुरुप्रसाद ने गुरुवार देर रात मेला क्षेत्र का निरीक्षण किया और कई कामों की समय सीमा तय की।",
+    "बिजली विभाग को पूरे मेला क्षेत्र में 27,200 एलईडी स्ट्रीट लाइटें लगानी हैं, लेकिन अभी तक करीब 7,350 ही लग पाई हैं। प्रमुख सचिव ने बाकी लाइटें 25 दिसंबर तक लगाने को कहा और साफ किया कि मेले का कोई भी हिस्सा अंधेरे में नहीं रहना चाहिए।",
+    "मेले में नौ पीपा पुल बनाए जा रहे हैं, जिन्हें 31 दिसंबर तक पूरा करना है। त्रिवेणी और काली पुल के पास नदी की तेज धार से जमीन कट रही है, जिससे काम धीमा पड़ा है। कटान रोकने के लिए जियो बैग लगाए जा रहे हैं। जल निगम को 66 किलोमीटर ड्रेनेज लाइन, 17 नलकूप और 154.5 किलोमीटर पेयजल लाइन का काम करना है। अब तक 360 शिविरों को पानी का कनेक्शन दिया जा चुका है और 510 स्टैंड पोस्ट लगाए गए हैं।",
+    "मंडलायुक्त डॉ. लोकेश एम. की मौजूदगी में हुई समीक्षा बैठक में लोक निर्माण, बिजली, जल निगम, स्वास्थ्य, परिवहन और पुलिस विभाग के कामों की समीक्षा हुई। इस बार मेला करीब 900 हेक्टेयर में बसाया जा रहा है और लाखों श्रद्धालुओं के आने की उम्मीद है, इसलिए समय पर तैयारी पूरी करना प्रशासन के लिए बड़ी चुनौती है।"
+   ]
+  },
+  "en": {
+   "headline": "Magh Mela 2027: deadline of December 25 for 27,200 LED lights, pontoon bridges by December 31",
+   "summary": "The urban development principal secretary toured the Mela area and said no part should stay dark; only 7,350 lights are up so far.",
+   "body": [
+    "Officials have been told to speed up preparations for the Magh Mela 2027 on the banks of the Sangam in Prayagraj. Urban Development Principal Secretary P. Guruprasad inspected the Mela area late on Thursday night and set deadlines for several works.",
+    "The electricity department has to install 27,200 LED street lights across the Mela area, but only about 7,350 are in place so far. The principal secretary ordered the rest to be installed by December 25 and said no part of the fair should be left in the dark.",
+    "Nine pontoon bridges are being built, with a deadline of December 31. Work near the Triveni and Kali bridges has slowed because the strong river current is eroding the land, and geobags are being laid to stop the erosion. The Jal Nigam has to lay 66 km of drainage line, 17 tube wells and 154.5 km of drinking water lines. So far 360 camps have been given water connections and 510 stand posts have been installed.",
+    "At a review meeting attended by Divisional Commissioner Dr Lokesh M., the work of the public works, electricity, Jal Nigam, health, transport and police departments was reviewed. The Mela is being spread over about 900 hectares this time and lakhs of pilgrims are expected, so finishing the work on time is a major challenge for the administration."
+   ]
+  },
+  "district": "Prayagraj",
+  "division": "Prayagraj",
+  "category": "Religion",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Amrit Vichar: Magh Mela 2027, 27,200 lights to illuminate Sangam",
+    "url": "https://www.amritvichar.com/uttar-pradesh/prayagraj/span-classt-red-magh-mela-2027-span-27200-sangam-will-illuminate/article-602720"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.347Z",
+  "id": "magh-mela-2027-deadline-of-december-25-for-27-659695"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "एटा में घर के बाहर खेल रहे चार साल के बच्चे का अपहरण, 50 लाख की फिरौती मांगी",
+   "summary": "बाइक सवार तीन अज्ञात लोग बच्चे को ले गए; पुलिस की कई टीमें सीसीटीवी और सर्विलांस से तलाश में जुटी हैं।",
+   "body": [
+    "एटा जिले में चार साल के एक बच्चे के अपहरण से हड़कंप मच गया है। पुलिस के मुताबिक शुक्रवार दोपहर करीब साढ़े तीन बजे बच्चा स्कूल से लौटने के बाद एक परिचित के घर के पास खेल रहा था। तभी मोटरसाइकिल पर आए तीन अज्ञात लोग उसे उठा ले गए।",
+    "कुछ देर बाद परिवार के पास फोन आए, जिनमें बच्चे को छोड़ने के बदले 50 लाख रुपये की फिरौती मांगी गई। अपर पुलिस अधीक्षक श्वेताभ पांडेय ने फिरौती के फोन आने की पुष्टि की है। परिवार की सूचना पर पुलिस तुरंत हरकत में आई और तलाश शुरू कर दी गई।",
+    "वरिष्ठ पुलिस अधीक्षक डॉ. इला मारन ने बताया कि बच्चे की सकुशल बरामदगी के लिए कई टीमें लगाई गई हैं। पुलिस आसपास के इलाकों के सीसीटीवी कैमरों की फुटेज खंगाल रही है और फिरौती के लिए आए फोन नंबरों की तकनीकी जांच की जा रही है। संभावित ठिकानों पर दबिश भी दी जा रही है।",
+    "पुलिस का कहना है कि उसकी पहली प्राथमिकता बच्चे को सुरक्षित वापस लाना है। खबर लिखे जाने तक बच्चे का पता नहीं चल पाया था। घटना के बाद से इलाके के लोग परेशान हैं और परिवार का बुरा हाल है। पुलिस ने लोगों से अपील की है कि अगर किसी को कोई जानकारी मिले तो तुरंत पुलिस को बताएं।"
+   ]
+  },
+  "en": {
+   "headline": "Four-year-old boy abducted in Etah, kidnappers demand Rs 50 lakh ransom",
+   "summary": "Three unidentified men on a motorcycle took the boy; several police teams are searching with CCTV and phone surveillance.",
+   "body": [
+    "A four-year-old boy has been kidnapped in Etah district. According to police, the child was playing near an acquaintance's house at around 3.30 pm on Friday, shortly after returning home from school, when three unidentified men on a motorcycle took him away.",
+    "Soon after, the family received phone calls demanding Rs 50 lakh for the boy's release. Additional Superintendent of Police Shwetabh Pandey confirmed that ransom calls had been made. Police began searching as soon as the family reported the abduction.",
+    "Senior Superintendent of Police Dr Ila Maran said several teams have been formed to bring the child back safely. Police are going through CCTV footage from nearby areas and carrying out technical surveillance on the numbers used for the ransom calls. Raids are also being carried out at possible hideouts.",
+    "Police say their first priority is the child's safe return. There was no word of the boy's recovery at the time of writing. People in the area are worried and the family is distraught. Police have appealed to anyone with information to contact them immediately. Officers said the motorcycle used in the abduction and the route the men took are being traced through cameras along the nearby roads, and that the family has been asked to stay in touch with the police about any further calls."
+   ]
+  },
+  "district": "Etah",
+  "division": "Aligarh",
+  "category": "Crime",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amrit Vichar: Etah four-year-old kidnapped, Rs 50 lakh ransom",
+    "url": "https://www.amritvichar.com/uttar-pradesh/aligarh/etah-four-year-old-boy-garvit-kidnapping-50-lakh-ransom/article-602708"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.346Z",
+  "id": "four-year-old-boy-abducted-in-etah-kidnappers-demand-e568b2"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "अमरोहा में पूर्व एमएलसी को बिश्नोई और गोल्डी बराड़ गैंग के नाम से जान की धमकी",
+   "summary": "विदेशी नंबरों से आए वॉट्सऐप कॉल के बाद एफआईआर दर्ज; पुलिस अधीक्षक ने जल्द गिरफ्तारी की बात कही।",
+   "body": [
+    "अमरोहा में पूर्व एमएलसी परवेज महबूब अली को जान से मारने की धमकी मिलने के बाद अमरोहा कोतवाली में एफआईआर दर्ज की गई है। परवेज, सपा विधायक और विधानसभा की लोक लेखा समिति के अध्यक्ष महबूब अली के बेटे हैं।",
+    "परवेज के मुताबिक 12 दिसंबर को कनाडा के एक नंबर से वॉट्सऐप कॉल आई। फोन करने वाले ने खुद को गोल्डी बराड़ गैंग से जुड़ा बताया और जान से मारने की धमकी दी। पहले उन्होंने इसे मजाक या राजनीतिक दुश्मनी समझा, लेकिन 13 दिसंबर को पुलिस को शिकायत दी। फिर 17 दिसंबर को पाकिस्तान के नंबर से कॉल आई, जिसमें खुद को लॉरेंस बिश्नोई गैंग का सदस्य बताने वाले व्यक्ति ने गोली मारने की धमकी दी और मुंबई के पूर्व विधायक बाबा सिद्दीकी जैसा हाल करने की बात कही।",
+    "परवेज ने अपने कानूनी सलाहकार के जरिए शिकायत दी और पुलिस अधीक्षक लखन सिंह यादव से मिलकर सुरक्षा बढ़ाने और धमकी देने वालों की गिरफ्तारी की मांग की। एसपी ने बताया कि मुकदमा दर्ज कर लिया गया है, दोनों नंबरों की जांच साइबर सेल कर रही है और आरोपियों को जल्द पकड़ा जाएगा।",
+    "अमरोहा जिले में हाल के दिनों में धमकी का यह तीसरा मामला बताया जा रहा है। इससे पहले क्रिकेटर मोहम्मद शमी को ईमेल पर पांच करोड़ रुपये की मांग वाली धमकी मिलने की बात सामने आई थी। एक स्थानीय डॉक्टर परिवार से भी विदेशी नंबर से दो करोड़ रुपये मांगे गए थे। दोनों परिवारों को पुलिस सुरक्षा दी गई है।"
+   ]
+  },
+  "en": {
+   "headline": "Former MLC in Amroha gets death threats in names of Bishnoi, Goldy Brar gangs",
+   "summary": "An FIR has been filed after WhatsApp calls from foreign numbers; the SP says the accused will be caught soon.",
+   "body": [
+    "An FIR has been registered at Amroha Kotwali after former MLC Parvez Mahboob Ali received death threats. He is the son of Samajwadi Party MLA Mahboob Ali, who chairs the Public Accounts Committee of the state Assembly.",
+    "According to Parvez, he got a WhatsApp call from a Canadian number on December 12. The caller claimed links to the Goldy Brar gang and threatened to kill him. He first thought it was a prank or political rivalry, but complained to police on December 13. On December 17 a call came from a Pakistani number, in which a man claiming to belong to the Lawrence Bishnoi gang threatened to shoot him and warned that he would meet the same fate as former Mumbai MLA Baba Siddique.",
+    "Parvez filed the complaint through his legal adviser and met Superintendent of Police Lakhan Singh Yadav to ask for more security and the arrest of those behind the calls. The SP said a case has been registered, the cyber cell is examining both numbers and the accused will be arrested soon.",
+    "This is said to be the third such case in Amroha district recently. Cricketer Mohammed Shami reportedly received an email demanding Rs 5 crore, and a local doctor's family was asked for Rs 2 crore in a call from a foreign number. Both families have been given police protection."
+   ]
+  },
+  "district": "Amroha",
+  "division": "Moradabad",
+  "category": "Crime",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ThePrint (PTI): Former UP MLC alleges death threats from Bishnoi, Brar gangs",
+    "url": "https://theprint.in/india/former-up-mlc-alleges-death-threats-from-lawrence-bishnoi-goldy-brar-gangs-fir-lodged-in-amroha/3131279/"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.346Z",
+  "id": "former-mlc-in-amroha-gets-death-threats-in-names-e31b1f"
+ },
+ {
+  "section": "up",
+  "positive": true,
+  "hi": {
+   "headline": "अयोध्या में कल से राष्ट्रीय विद्यालयी खो-खो, 30 राज्यों के 1,100 खिलाड़ी-कोच जुटेंगे",
+   "summary": "लगातार तीसरी बार अयोध्या को इस राष्ट्रीय प्रतियोगिता की मेजबानी मिली है; अंडर-14 लड़के-लड़कियों के 90 दल खेलेंगे।",
+   "body": [
+    "अयोध्या में 20 से 24 दिसंबर तक 70वीं राष्ट्रीय विद्यालयी खो-खो प्रतियोगिता होगी। इसमें 30 राज्यों के करीब 1,100 खिलाड़ी और कोच हिस्सा लेंगे। यह लगातार तीसरा मौका है जब अयोध्या को इस राष्ट्रीय प्रतियोगिता की मेजबानी मिली है। प्रतियोगिता स्कूल गेम्स फेडरेशन ऑफ इंडिया के तहत हो रही है।",
+    "आयोजकों के मुताबिक अंडर-14 वर्ग में लड़कों के 45 और लड़कियों के 45, यानी कुल करीब 90 टीमें उतरेंगी। मुकाबले राजकीय इंटर कॉलेज और मकबरा स्थित डॉ. भीमराव आंबेडकर राज्य स्कूल खेल संस्थान के स्टेडियम में होंगे। उद्घाटन 20 दिसंबर को होगा। मैच सुबह आठ बजे से शुरू होंगे और जरूरत पड़ने पर देर रात तक फ्लडलाइट में खेले जाएंगे।",
+    "मंडलायुक्त राजेश कुमार ने प्रतियोगिता की ट्रॉफी और शुभंकर का अनावरण किया। शनिवार तक 35-36 टीमें अयोध्या पहुंच चुकी थीं और बाकी के देर रात तक पहुंचने की उम्मीद थी।",
+    "ठंड को देखते हुए खिलाड़ियों के लिए गीजर, गर्म पानी और कंबल वाले होटलों का इंतजाम किया गया है। बाहर से आए खिलाड़ियों को रहने, खाने और नाश्ते के साथ बैग और पानी की बोतलें भी दी जा रही हैं। आयोजकों का कहना है कि इससे देश भर के बच्चों को अयोध्या की मेहमाननवाजी देखने का मौका मिलेगा और जिले में खेल का माहौल बनेगा।"
+   ]
+  },
+  "en": {
+   "headline": "Ayodhya to host national school kho-kho from tomorrow with 1,100 players and coaches",
+   "summary": "Ayodhya is hosting the national event for the third year running; about 90 under-14 boys' and girls' teams will play.",
+   "body": [
+    "Ayodhya will host the 70th National School Kho-Kho Championship from December 20 to 24, with about 1,100 players and coaches from 30 states taking part. It is the third year in a row that the city has been chosen to host the national event, which is held under the School Games Federation of India.",
+    "According to the organisers, about 90 teams will compete in the under-14 category, 45 for boys and 45 for girls. Matches will be played at the Government Inter College and at the stadium of the Dr Bhimrao Ambedkar State School Sports Institute in Maqbara. The opening ceremony is on December 20. Matches will start at 8 am and may go on late into the night under floodlights.",
+    "Divisional Commissioner Rajesh Kumar unveiled the trophy and the mascot of the championship. By Saturday, 35 to 36 teams had reached Ayodhya, and the rest were expected by late night.",
+    "Because of the cold, players are being put up in hotels with geysers, hot water and blankets. Visiting players are also being given lodging, meals, breakfast, bags and water bottles. The organisers say the event will give children from across the country a taste of Ayodhya's hospitality and help build a sporting culture in the district."
+   ]
+  },
+  "district": "Ayodhya",
+  "division": "Ayodhya",
+  "category": "Sports",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Lalluram: 70th National Kho-Kho Championship begins in Ayodhya",
+    "url": "https://lalluram.com/national-kho-kho-championship-ayodhya-2026/"
+   },
+   {
+    "name": "Amar Ujala: Ayodhya hosts national kho-kho for third time",
+    "url": "https://www.amarujala.com/video/uttar-pradesh/ayodhya/video-video-ayathhaya-ka-lgatara-tasara-bra-mal-rashhataraya-kha-kha-paratayagata-ka-majabna-2026-12-19"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.346Z",
+  "id": "ayodhya-to-host-national-school-kho-kho-from-tomorrow-93680e"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "कैग रिपोर्ट के हवाले से कांग्रेस का आरोप: यूपी में 'टेंडर लीक' घोटाला",
+   "summary": "जयराम रमेश ने कहा कि हजारों परियोजनाओं में ठेकेदारों और अफसरों ने एक ही आईपी पते और मोबाइल नंबर इस्तेमाल किए।",
+   "body": [
+    "कांग्रेस ने उत्तर प्रदेश सरकार पर सरकारी ठेकों में बड़े घोटाले का आरोप लगाया है। पार्टी के संचार प्रभारी महासचिव जयराम रमेश ने शनिवार को सोशल मीडिया पर लिखा कि पेपर लीक के बाद अब प्रदेश में 'टेंडर लीक' का मामला सामने आया है। उन्होंने यह आरोप विधानसभा में रखी गई नियंत्रक एवं महालेखा परीक्षक (कैग) की रिपोर्ट के आधार पर लगाया।",
+    "जयराम रमेश के मुताबिक रिपोर्ट 2018 से 2023 के बीच 10.31 लाख सरकारी परियोजनाओं के टेंडरों से जुड़ी है, जिनकी कुल कीमत 9.34 लाख करोड़ रुपये है। उनका कहना है कि 3.25 लाख परियोजनाओं में दो या ज्यादा ठेकेदारों ने एक ही आईपी पते से बोली लगाई। 29,833 परियोजनाओं में ठेकेदारों ने एक ही मोबाइल नंबर इस्तेमाल किया। तीन मामलों में बोली जमा होने से पहले ही उसका डिजिटल ताला खोल दिया गया।",
+    "रमेश ने यह भी कहा कि 46,780 परियोजनाओं में ठेकेदार और बोली खोलने वाले अफसर ने एक ही दिन एक ही आईपी पते का इस्तेमाल किया। उन्होंने इसे सरकार की मिलीभगत का सबसे बड़ा सबूत बताया।",
+    "कांग्रेस ने मांग की है कि मामले की स्वतंत्र जांच हो, इसमें शामिल अफसरों, नेताओं और ठेकेदारों के नाम सार्वजनिक किए जाएं, दोषी ठेकेदारों को काली सूची में डाला जाए और कामों की गुणवत्ता की अलग से जांच हो। पार्टी ने लोक लेखा समिति में रिपोर्ट पर विस्तार से चर्चा की भी मांग की। सरकार की ओर से इन आरोपों पर अभी कोई जवाब नहीं आया है।"
+   ]
+  },
+  "en": {
+   "headline": "Citing CAG report, Congress alleges 'tender leak' scam in UP government contracts",
+   "summary": "Jairam Ramesh said contractors and officials used the same IP addresses and phone numbers in thousands of projects.",
+   "body": [
+    "The Congress has accused the Uttar Pradesh government of a large-scale scam in public contracts. Party general secretary in charge of communications Jairam Ramesh said on Saturday, in a post on X, that after paper leaks the state was now seeing 'tender leaks'. He based the charge on a report of the Comptroller and Auditor General (CAG) tabled in the state Assembly.",
+    "According to Ramesh, the report covers tenders issued between 2018 and 2023 for 10.31 lakh government projects worth Rs 9.34 lakh crore. He said that in 3.25 lakh projects, two or more contractors bid from the same IP address, and in 29,833 projects contractors used the same mobile number. In three cases, he said, a bid's digital lock was opened before the bid had even been formally submitted.",
+    "Ramesh also said that in 46,780 projects the contractor and the official who opened the bid used the same IP address on the same day. He called this the strongest proof of the government's collusion.",
+    "The Congress has demanded an independent inquiry, public disclosure of the names of the officials, politicians and contractors involved, blacklisting of guilty contractors and a separate check on the quality of the work. It also wants the Public Accounts Committee to discuss the report in detail. There was no response from the state government to the allegations."
+   ]
+  },
+  "district": "Uttar Pradesh",
+  "division": "State",
+  "category": "Politics",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ThePrint (PTI): After paper leaks, now tender leaks: Congress slams UP govt",
+    "url": "https://theprint.in/india/after-paper-leaks-now-tender-leaks-congress-slams-up-govt/3131259/"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.345Z",
+  "id": "citing-cag-report-congress-alleges-tender-leak-scam-in-2d2a79"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "प्रयागराज में करीब 500 लेखपालों ने काम बंद किया, एंटी करप्शन ट्रैप पर उठाए सवाल",
+   "summary": "लेखपाल संघ ने एक साथी के खिलाफ कार्रवाई को संदिग्ध बताते हुए मजिस्ट्रेटी जांच और मुकदमे वापस लेने की मांग की है।",
+   "body": [
+    "प्रयागराज में करीब 500 लेखपालों ने शनिवार से काम का बहिष्कार शुरू कर दिया है। उत्तर प्रदेश लेखपाल संघ का कहना है कि जब तक उनकी मांगें नहीं मानी जातीं, वे तहसील दिवस और दूसरे सरकारी कामों में हिस्सा नहीं लेंगे। संघ ने जिला मुख्यालय पर अनिश्चितकालीन धरना और भूख हड़ताल का भी ऐलान किया है।",
+    "मामला 17 दिसंबर का है। एंटी करप्शन टीम ने सदर तहसील में तैनात लेखपाल महेश मिश्रा को पकड़ने के लिए सर्किट हाउस पर जाल बिछाया था। टीम का आरोप था कि वह सात हजार रुपये की रिश्वत ले रहे थे। इस दौरान वहां धक्का-मुक्की हुई और आरोप है कि भीड़ ने उन्हें टीम के हाथ से छुड़ा लिया। मिश्रा के खिलाफ सिविल लाइंस थाने में मुकदमा दर्ज हुआ और देर रात कुछ और लेखपालों पर भी अलग से एफआईआर लिखी गई।",
+    "लेखपाल संघ का आरोप है कि यह ट्रैप संदिग्ध था। संघ के मुताबिक जब मिश्रा के हाथ केमिकल वाले पानी से धुलवाए गए तो पानी का रंग नहीं बदला। संघ का यह भी कहना है कि मौके पर पहुंचे और वीडियो बना रहे लेखपालों को रोका गया और उन्हें मुकदमे की धमकी दी गई। जिलाध्यक्ष अवनीश पांडेय के मुताबिक शुक्रवार को आपात बैठक में सर्वसम्मति से बहिष्कार का फैसला हुआ।",
+    "संघ ने जिलाधिकारी और मुख्य राजस्व अधिकारी को ज्ञापन देकर ऊंचे स्तर की मजिस्ट्रेटी जांच और बाकी लेखपालों पर दर्ज मुकदमे तुरंत वापस लेने की मांग की है। बहिष्कार से जमीन की पैमाइश, रिपोर्ट और दूसरे राजस्व काम प्रभावित हो सकते हैं। एंटी करप्शन विभाग या प्रशासन की ओर से अभी कोई बयान नहीं आया है।"
+   ]
+  },
+  "en": {
+   "headline": "About 500 lekhpals stop work in Prayagraj, question anti-corruption trap",
+   "summary": "The lekhpals' union calls action against a colleague suspicious and wants a magisterial inquiry and FIRs withdrawn.",
+   "body": [
+    "About 500 lekhpals (village revenue officials) in Prayagraj began a boycott of work on Saturday. The Uttar Pradesh Lekhpal Sangh says they will stay away from tehsil diwas grievance days and all other government work until their demands are met. The union has also announced an indefinite sit-in and hunger strike at the district headquarters.",
+    "The dispute goes back to December 17, when the anti-corruption unit laid a trap at the Circuit House to catch lekhpal Mahesh Mishra, posted in Sadar tehsil. The team alleged he was taking a bribe of Rs 7,000. There was a scuffle, and a crowd allegedly freed him from the team's hands. A case was registered against Mishra at Civil Lines police station, and separate FIRs were filed late at night against some other lekhpals.",
+    "The union alleges the trap was suspicious. It says that when Mishra's hands were washed in the chemical solution used in such traps, the water did not change colour. It also says lekhpals who reached the spot and filmed the operation were stopped and threatened with cases. District president Avnish Pandey said the boycott was decided unanimously at an emergency meeting on Friday.",
+    "In a memorandum to the district magistrate and the chief revenue officer, the union has demanded a high-level magisterial inquiry and immediate withdrawal of the FIRs against the other lekhpals. The boycott could hold up land measurement, reports and other revenue services. There was no statement yet from the anti-corruption unit or the district administration."
+   ]
+  },
+  "district": "Prayagraj",
+  "division": "Prayagraj",
+  "category": "Civic",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amrit Vichar: Prayagraj 500 lekhpals boycott work",
+    "url": "https://www.amritvichar.com/uttar-pradesh/prayagraj/prayagraj-500-lekhpal-work-boycott-anti-corruption-action/article-602712"
+   },
+   {
+    "name": "Patrika: Crowd helps lekhpal escape anti-corruption team",
+    "url": "https://www.patrika.com/prayagraj/prayagraj-anti-corruption-team-trap-lekhpal-escaped-by-crowd-helps-21236537"
+   },
+   {
+    "name": "Royal Bulletin: Crowd freed lekhpal at Circuit House",
+    "url": "https://royalbulletin.in/uttar-pradesh/prayagraj/in-prayagraj-the-crowd-freed-the-accountant-from-the-hands/article-270310"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.345Z",
+  "id": "about-500-lekhpals-stop-work-in-prayagraj-question-anti-dcc0db"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "बलिदान दिवस: गोरखपुर जेल में योगी ने बिस्मिल को किया नमन, शाहजहांपुर में भी श्रद्धांजलि",
+   "summary": "19 दिसंबर 1927 को काकोरी कांड के क्रांतिकारी राम प्रसाद बिस्मिल, अशफाक उल्ला खां और रोशन सिंह को फांसी दी गई थी।",
+   "body": [
+    "काकोरी ट्रेन एक्शन के शहीदों के बलिदान दिवस पर शनिवार को प्रदेश भर में उन्हें याद किया गया। मुख्यमंत्री योगी आदित्यनाथ ने गोरखपुर जिला जेल पहुंचकर पंडित राम प्रसाद बिस्मिल की प्रतिमा पर फूल चढ़ाए। इसी जेल में 19 दिसंबर 1927 को बिस्मिल को फांसी दी गई थी।",
+    "योगी ने कहा कि बिस्मिल, ठाकुर रोशन सिंह और अशफाक उल्ला खां जैसे क्रांतिकारियों का जीवन 'राष्ट्र प्रथम' की भावना को मजबूत करता है और उनका बलिदान आने वाली पीढ़ियों को देशभक्ति की प्रेरणा देता रहेगा। उन्होंने बताया कि 9 अगस्त 1925 को लखनऊ के पास काकोरी में क्रांतिकारियों ने ट्रेन से जा रहा सरकारी खजाना कब्जे में लिया था। खजाने में करीब 4,600 रुपये थे, लेकिन अंग्रेजों ने गिरफ्तारियों और दमन पर 10 लाख रुपये से ज्यादा खर्च किए।",
+    "मुख्यमंत्री ने बताया कि राजेंद्रनाथ लाहिड़ी को 17 दिसंबर 1927 को गोंडा जेल में, बिस्मिल को गोरखपुर जेल में, रोशन सिंह को इलाहाबाद जेल में और अशफाक उल्ला खां को फैजाबाद जेल में फांसी दी गई थी।",
+    "शहीदों की नगरी शाहजहांपुर में जिलाधिकारी धर्मेंद्र प्रताप सिंह ने तीनों क्रांतिकारियों के स्मारकों पर माला चढ़ाई। उन्होंने कहा कि सिर्फ माला चढ़ाना काफी नहीं है, असली सम्मान उनके आदर्शों पर चलना है। उन्होंने युवाओं से अनुशासन, ईमानदारी और आपसी भाईचारे का रास्ता अपनाने की अपील की। तीनों क्रांतिकारियों का संबंध शाहजहांपुर से था।"
+   ]
+  },
+  "en": {
+   "headline": "Martyrs' Day: Yogi pays tribute to Bismil at Gorakhpur jail; Shahjahanpur remembers its heroes",
+   "summary": "Kakori revolutionaries Ram Prasad Bismil, Ashfaqulla Khan and Roshan Singh were hanged on December 19, 1927.",
+   "body": [
+    "Uttar Pradesh remembered the martyrs of the Kakori train action on their death anniversary on Saturday. Chief Minister Yogi Adityanath visited Gorakhpur district jail and offered flowers at the statue of Pandit Ram Prasad Bismil, who was hanged in that jail on December 19, 1927.",
+    "Yogi said the lives of revolutionaries such as Bismil, Thakur Roshan Singh and Ashfaqulla Khan strengthen the spirit of 'nation first', and that their sacrifice will keep inspiring future generations. He recalled that on August 9, 1925, the revolutionaries seized a government treasury being carried by train at Kakori near Lucknow. The treasury held about Rs 4,600, but the British spent more than Rs 10 lakh on the arrests and crackdown that followed.",
+    "The chief minister noted that Rajendranath Lahiri was hanged in Gonda jail on December 17, 1927, Bismil in Gorakhpur jail, Roshan Singh in Allahabad jail and Ashfaqulla Khan in Faizabad jail.",
+    "In Shahjahanpur, known as the city of martyrs, District Magistrate Dharmendra Pratap Singh garlanded the memorials of the three revolutionaries. He said garlands alone are not enough and that the real tribute is to live by their ideals. He urged young people to follow the path of discipline, honesty and social harmony. All three revolutionaries had roots in Shahjahanpur."
+   ]
+  },
+  "district": "Gorakhpur",
+  "division": "Gorakhpur",
+  "category": "Culture",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Amrit Vichar: Yogi tribute to Kakori martyrs at Gorakhpur jail",
+    "url": "https://www.amritvichar.com/uttar-pradesh/gorakhpur/yogi-adityanath-tribute-kakori-train-action-martyrs-gorakhpur/article-602709"
+   },
+   {
+    "name": "Amrit Vichar: Shahjahanpur tribute on Martyrs' Day",
+    "url": "https://www.amritvichar.com/uttar-pradesh/shahjahanpur/message-of-patriotism-echoed-in-the-city-of-martyrs-tribute/article-602704"
+   },
+   {
+    "name": "Amrit Vichar: 19 December in history",
+    "url": "https://www.amritvichar.com/special-note/rangoli/history/19-december-history-today-historical-events-bismil-ashfaqulla/article-602650"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.344Z",
+  "id": "martyrs-day-yogi-pays-tribute-to-bismil-at-gorakhpur-43655f"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "बसपा ने जारी की चौथी सूची, 16 और उम्मीदवार; अब तक 86 सीटों पर नाम तय",
+   "summary": "मायावती की पार्टी चार दिन में चार सूचियां जारी कर चुकी है और बिना गठबंधन सभी 403 सीटों पर लड़ने की बात दोहराई है।",
+   "body": [
+    "बहुजन समाज पार्टी ने शनिवार को 2027 के विधानसभा चुनाव के लिए 16 उम्मीदवारों की चौथी सूची जारी की। ये सीटें 15 जिलों में हैं। इसके साथ बसपा अब तक 403 में से 86 सीटों पर उम्मीदवार घोषित कर चुकी है। पार्टी ने लगातार चार दिन में चार सूचियां निकाली हैं: बुधवार को 25, गुरुवार को 25, शुक्रवार को 20 और शनिवार को 16 नाम।",
+    "नई सूची में आधी सीटें अनुसूचित जाति के लिए आरक्षित हैं। मोहान से डॉ. वी.पी. आनंद, भरथना से अमर चंद्र दोहरे, औरैया से अभिषेक राव, उरई से गुलाब सिंह अहिरवार और बांसगांव से डॉ. विजय कुमार को टिकट मिला है। सैदपुर, अलियापुर और मोहम्मदाबाद गोहना सीटों पर भी उम्मीदवार तय किए गए हैं।",
+    "सामान्य सीटों में भदोही से अमित सिंह प्रिंस, सुल्तानपुर से इम्तियाज अहमद भुट्टो, आजमगढ़ से जगदीश गुप्ता, महसी से इंजीनियर श्याम सुंदर मिश्रा और जलालपुर से दयाराम राजभर को उतारा गया है। तिर्वा, भोगांव और गरौठा सीटों के लिए भी नाम घोषित हुए हैं।",
+    "बसपा प्रमुख मायावती ने कहा है कि पार्टी किसी से गठबंधन किए बिना अकेले चुनाव लड़ेगी। पार्टी के मुताबिक अगली सूची जल्द आएगी। दूसरी ओर भाजपा सर्वे के आधार पर उम्मीदवार चुनने की तैयारी में है, जबकि कांग्रेस टिकट के दावेदारों से आवेदन ले रही है। विधानसभा चुनाव अगले साल की शुरुआत में होने हैं।"
+   ]
+  },
+  "en": {
+   "headline": "BSP releases fourth list of 16 candidates, has now named 86 for UP polls",
+   "summary": "Mayawati's party has issued four lists in four days and says it will contest all 403 seats without an alliance.",
+   "body": [
+    "The Bahujan Samaj Party on Saturday released its fourth list of 16 candidates for the 2027 Uttar Pradesh Assembly election, covering seats in 15 districts. The BSP has now named candidates for 86 of the 403 seats. It has issued four lists on four straight days: 25 names on Wednesday, 25 on Thursday, 20 on Friday and 16 on Saturday.",
+    "Half the seats in the new list are reserved for Scheduled Castes. Dr V.P. Anand has been fielded from Mohan, Amar Chandra Dohare from Bharthana, Abhishek Rao from Auraiya, Gulab Singh Ahirwar from Orai and Dr Vijay Kumar from Bansgaon. Candidates have also been named for Saidpur, Aliapur and Mohammadabad Gohna.",
+    "Among the general seats, Amit Singh Prince will contest from Bhadohi, Imtiyaz Ahmad Bhutto from Sultanpur, Jagdish Gupta from Azamgarh, engineer Shyam Sundar Mishra from Mahsi and Dayaram Rajbhar from Jalalpur. Names were also announced for Tirwa, Bhogaon and Garautha.",
+    "BSP chief Mayawati has said the party will fight the election on its own, without any alliance. The party says its next list will come soon. Meanwhile, the BJP is preparing to choose candidates on the basis of surveys, and the Congress is taking applications from ticket seekers. The Assembly election is due early next year."
+   ]
+  },
+  "district": "Uttar Pradesh",
+  "division": "State",
+  "category": "Politics",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amrit Vichar: BSP fourth list of 16 candidates",
+    "url": "https://www.amritvichar.com/election/up-election--bsp-candidate-bsp-fourth-list-16-candidates-up-2027/article-602677"
+   },
+   {
+    "name": "ThePrint (PTI): BSP releases fourth list of 16 candidates",
+    "url": "https://theprint.in/india/up-polls-bsp-releases-fourth-list-of-16-candidates-across-15-districts/3131021/"
+   },
+   {
+    "name": "ETV Bharat: Congress asks ticket seekers to deposit Rs 11,000",
+    "url": "https://www.etvbharat.com/hi/state/deposit-11000-into-congress-party-account-and-become-a-contender-for-a-candidacy-in-the-up-assembly-ups26121805319"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.344Z",
+  "id": "bsp-releases-fourth-list-of-16-candidates-has-now-9a16b2"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "मंडी शुल्क आधा, फिर भी यूपी की मंडियों की कमाई 2,305 करोड़ पहुंची",
+   "summary": "14 साल बाद मंडियों का नया वर्गीकरण हुआ, 31 मंडियों का दर्जा बढ़ा और लखनऊ कमाई में पहले नंबर पर पहुंचा।",
+   "body": [
+    "उत्तर प्रदेश की मंडियों ने शुल्क घटने के बावजूद रिकॉर्ड कमाई की है। राज्य कृषि उत्पादन मंडी परिषद के आंकड़ों के मुताबिक 2016-17 में दो प्रतिशत मंडी शुल्क पर कुल आय 1,209 करोड़ रुपये थी, जो 2025-26 में एक प्रतिशत शुल्क पर बढ़कर 2,305.80 करोड़ रुपये हो गई।",
+    "करीब 14 साल बाद प्रदेश की 251 मंडी समितियों का नया वर्गीकरण किया गया है। इसमें 31 मंडियों का दर्जा बढ़ाया गया है। वर्गीकरण पिछले तीन वित्त वर्षों की औसत आय के आधार पर हुआ है और हर श्रेणी की आय सीमा दोगुनी कर दी गई है। अब 20 मंडियां 'क विशेष', 48 'क', 66 'ख' और 117 'ग' श्रेणी में हैं। दर्जा पाने वाली 31 मंडियों की कुल आय 131.66 करोड़ से बढ़कर 368.67 करोड़ रुपये हो गई।",
+    "झांसी की मोंठ मंडी अकेली ऐसी है जो सीधे 'ग' से 'क' श्रेणी में पहुंची, इसकी आय 2.11 करोड़ से बढ़कर 12.38 करोड़ रुपये हो गई। कमाई में लखनऊ 51.49 करोड़ रुपये के साथ पहले नंबर पर है, उसके बाद कानपुर, बरेली और बाराबंकी हैं। नोएडा मंडी की आय 6.82 करोड़ से बढ़कर 37.90 करोड़ रुपये हो गई है।",
+    "मंडी परिषद के निदेशक जितेंद्र प्रताप सिंह ने कहा कि मंडियों में कारोबार आसान बनाना और किसानों की सुविधाएं बढ़ाना प्राथमिकता है। श्रेणी के हिसाब से रखरखाव पर खर्च की सीमा भी बढ़ाई गई है। इस पैसे से पीने का पानी, रोशनी, शौचालय, किसान विश्राम गृह और नालियों का काम होगा।"
+   ]
+  },
+  "en": {
+   "headline": "Mandi fee halved, yet UP mandis' income climbs to Rs 2,305 crore",
+   "summary": "Mandis were reclassified for the first time in about 14 years; 31 moved up and Lucknow became the top earner.",
+   "body": [
+    "Uttar Pradesh's agricultural markets have earned record revenue despite a cut in fees. According to the State Agricultural Produce Mandi Parishad, total income was Rs 1,209 crore in 2016-17, when the mandi fee was 2 per cent. In 2025-26, with the fee at 1 per cent, it rose to Rs 2,305.80 crore.",
+    "The state's 251 mandi committees have been reclassified for the first time in about 14 years, and 31 of them have been upgraded. The grading is based on average income over the past three financial years, and the income limit for each category has been doubled. There are now 20 mandis in the top 'Ka Vishesh' category, 48 in 'Ka', 66 in 'Kha' and 117 in 'Ga'. The combined income of the 31 upgraded mandis rose from Rs 131.66 crore to Rs 368.67 crore.",
+    "The Mont mandi in Jhansi is the only mandi to jump straight from 'Ga' to 'Ka', with income rising from Rs 2.11 crore to Rs 12.38 crore. Lucknow is now the top earner at Rs 51.49 crore, followed by Kanpur, Bareilly and Barabanki. Noida's mandi income has grown from Rs 6.82 crore to Rs 37.90 crore.",
+    "Mandi Parishad director Jitendra Pratap Singh said the priority is to make trade easier and improve facilities for farmers. Spending limits for maintenance have been raised by category. The money will go to drinking water, lighting, toilets, rest houses for farmers and drainage."
+   ]
+  },
+  "district": "Uttar Pradesh",
+  "division": "State",
+  "category": "Business",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amrit Vichar: UP mandi reclassification, 31 upgraded",
+    "url": "https://www.amritvichar.com/uttar-pradesh/lucknow/up-mandi-reclassification-31-upgraded-lucknow-tops/article-602700"
+   },
+   {
+    "name": "Lalluram: Mandi fee halved, income doubled",
+    "url": "https://lalluram.com/up-mandi-income-lucknow-kanpur-31-mandis-reclassification/"
+   },
+   {
+    "name": "Krishi Bhoomi: UP mandi revenue Rs 2,305 crore",
+    "url": "https://krishibhoomi.com/up-mandi-revenue-rise-15-percent-fy26/"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.343Z",
+  "id": "mandi-fee-halved-yet-up-mandis-income-climbs-to-e24380"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "गोरखपुर में योगी बोले- 'एक जिला एक माफिया' से 'एक जिला एक मेडिकल कॉलेज' तक पहुंचा यूपी",
+   "summary": "बीआरडी मेडिकल कॉलेज में डॉक्टरों के राष्ट्रीय सम्मेलन में मुख्यमंत्री ने इंसेफेलाइटिस के खिलाफ लड़ाई को याद किया।",
+   "body": [
+    "मुख्यमंत्री योगी आदित्यनाथ ने शनिवार को गोरखपुर के बीआरडी मेडिकल कॉलेज में डॉक्टरों के राष्ट्रीय सम्मेलन में कहा कि कभी उत्तर प्रदेश की पहचान 'एक जिला, एक माफिया' से होती थी, लेकिन आज प्रदेश 'एक जिला, एक मेडिकल कॉलेज' की ओर बढ़ चुका है। उन्होंने गोरखपुर एम्स के अच्छे काम का भी जिक्र किया।",
+    "योगी ने पूर्वांचल में इंसेफेलाइटिस (दिमागी बुखार) के दौर को याद किया। उन्होंने कहा कि करीब नौ साल पहले तक बीआरडी मेडिकल कॉलेज में हर साल 300 से 500 बच्चों की मौत हो जाती थी। यह बीमारी 1977-78 में इलाके में पहली बार दिखी थी और 2017-18 तक लोगों को डराती रही। मुख्यमंत्री के मुताबिक कई जिलों में इसे 'अज्ञात बीमारी' कहा जाता था और सरकारें चुप रहती थीं।",
+    "उन्होंने बताया कि 1998 में सांसद के तौर पर पहली बार अस्पताल पहुंचे तो एक बिस्तर पर चार-चार मरीज थे। सांसद रहते उन्होंने इस बीमारी के खिलाफ अभियान चलाया और मामला सड़क से संसद तक उठाया। 2017 में मुख्यमंत्री बनने के बाद 12 विभागों की एक टीम बनाई गई, जिसकी हर हफ्ते समीक्षा होती थी।",
+    "योगी ने दावा किया कि अब इस बीमारी पर काबू पा लिया गया है और बच्चे सुरक्षित हैं। उन्होंने डॉक्टरों से कहा कि हर मरीज उनके लिए सीखने का मौका भी है। उन्होंने कोविड के दौर का उदाहरण देते हुए कहा कि भारत ने मुश्किल समय में भी इलाज का रास्ता खोजा। सम्मेलन में देशभर से आए डॉक्टर शामिल हुए।"
+   ]
+  },
+  "en": {
+   "headline": "In Gorakhpur, Yogi says UP has moved from 'one district, one mafia' to 'one district, one medical college'",
+   "summary": "Speaking at a national doctors' convention at BRD Medical College, the chief minister recalled the fight against encephalitis.",
+   "body": [
+    "Chief Minister Yogi Adityanath said on Saturday that Uttar Pradesh was once known for 'one district, one mafia' but is now moving towards 'one district, one medical college'. He was speaking at a national convention of doctors at BRD Medical College in Gorakhpur, and also praised the work of AIIMS Gorakhpur.",
+    "Yogi recalled the years when encephalitis ravaged eastern Uttar Pradesh. He said that until about nine years ago, 300 to 500 children died at BRD Medical College every year. The disease first appeared in the region in 1977-78 and kept claiming lives until 2017-18. According to the chief minister, some districts called it an 'unknown disease' and governments stayed silent.",
+    "He said that when he first visited the hospital as an MP in 1998, four patients were sharing a single bed. As an MP he ran a campaign against the disease and took the issue 'from the street to Parliament'. After he became chief minister in 2017, a team of 12 departments was formed and its work was reviewed every week.",
+    "Yogi claimed the disease has now been brought under control and children are safe. He told the doctors that every patient is also a chance to learn, and cited India's response during Covid-19 as an example of finding solutions in hard times. Doctors from across the country attended the convention."
+   ]
+  },
+  "district": "Gorakhpur",
+  "division": "Gorakhpur",
+  "category": "Health",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Patrika: Yogi on encephalitis at BRD Medical College",
+    "url": "https://www.patrika.com/gorakhpur-news/yogi-encephalitis-gorakhpur-brd-medical-college-21252156"
+   },
+   {
+    "name": "Patrika: One district one medical college",
+    "url": "https://www.patrika.com/gorakhpur-news/cm-yogi-present-in-medicos-programm-21251755"
+   },
+   {
+    "name": "Amrit Vichar: Yogi at NMO convention",
+    "url": "https://www.amritvichar.com/uttar-pradesh/gorakhpur/yogi-adityanath-gorakhpur-encephalitis-eradication-nmo-convention/article-602705"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.343Z",
+  "id": "in-gorakhpur-yogi-says-up-has-moved-from-one-b768a9"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "सीएम कमल योजना में अब तक एक करोड़ महिलाओं ने कराया पंजीकरण: योगी",
+   "summary": "गोरखपुर में मुख्यमंत्री ने कहा कि आवेदन के लिए सिर्फ आधार और वोटर कार्ड चाहिए, कोई फीस नहीं लगेगी।",
+   "body": [
+    "मुख्यमंत्री योगी आदित्यनाथ ने शनिवार को गोरखपुर में बताया कि सीएम कमल योजना में अब तक एक करोड़ महिलाएं पंजीकरण करा चुकी हैं। उन्होंने कहा कि यह योजना के कुल लक्ष्य का करीब एक तिहाई है। सरकार ने तीन करोड़ महिलाओं को इस योजना से जोड़ने का लक्ष्य रखा है।",
+    "योजना की घोषणा 11 दिसंबर को हुई थी। इसकी वेबसाइट 14 दिसंबर को शुरू हुई और 15 दिसंबर से पंजीकरण खुला। मुख्यमंत्री के मुताबिक 18 से 60 साल की वे महिलाएं आवेदन कर सकती हैं जो अपना काम या कारोबार शुरू करना चाहती हैं। आवेदन के लिए सिर्फ आधार कार्ड और वोटर कार्ड चाहिए, आय प्रमाणपत्र की जरूरत नहीं है। जिन महिलाओं का नाम मतदाता सूची में नहीं है, वे फॉर्म-6 भरकर उसकी पावती संख्या दे सकती हैं।",
+    "योगी ने कहा कि पंचायत भवन, जनसेवा केंद्र और नगर निकायों में पंजीकरण हो रहा है और महिलाओं से कोई फीस नहीं ली जाएगी। सरकार इन केंद्रों को हर आवेदन पर 25 रुपये अलग से देगी। योजना में पहले 10 हजार रुपये आवेदन की जांच के बाद मिलेंगे और अगले चरण में 10 हजार रुपये और दिए जाएंगे। इसके साथ प्रशिक्षण और बिना ब्याज व बिना गारंटी का कर्ज भी मिलेगा, पहले चरण में पांच लाख और दूसरे चरण में दस लाख रुपये तक।",
+    "कई जिलों में पोर्टल धीमा चलने और जनसेवा केंद्रों पर लंबी कतारों की शिकायतें आई हैं। विपक्ष ने योजना की तैयारी पर सवाल उठाए हैं, जबकि सरकार का कहना है कि पंजीकरण तेजी से बढ़ रहा है।"
+   ]
+  },
+  "en": {
+   "headline": "One crore women have registered for CM KAMAL scheme so far, says Yogi",
+   "summary": "In Gorakhpur, the chief minister said applicants need only Aadhaar and a voter card, and no fee will be charged.",
+   "body": [
+    "Chief Minister Yogi Adityanath said in Gorakhpur on Saturday that one crore women have so far registered under the CM KAMAL scheme. He said this was nearly a third of the scheme's target, as the government aims to cover three crore women.",
+    "The scheme was announced on December 11, its website went live on December 14, and registration opened on December 15. According to the chief minister, women aged 18 to 60 who want to start their own work or business can apply. They need only an Aadhaar card and a voter ID card; no income certificate is required. Women whose names are not on the electoral roll can apply for inclusion using Form 6 and give its acknowledgement number.",
+    "Yogi said registration is being done at panchayat offices, Common Service Centres and urban local bodies, and that applicants will not have to pay any fee. The government will pay these centres Rs 25 extra for each application. Beneficiaries will first get Rs 10,000 after their application is verified, and another Rs 10,000 in the next phase. They will also get training and interest-free, collateral-free loans of up to Rs 5 lakh in the first phase and up to Rs 10 lakh in the second.",
+    "Several districts have reported a slow portal and long queues at service centres. The opposition has questioned the scheme's preparation, while the government says registrations are rising fast."
+   ]
+  },
+  "district": "Uttar Pradesh",
+  "division": "State",
+  "category": "Politics",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ThePrint (PTI): One crore women registered for CM KAMAL scheme",
+    "url": "https://theprint.in/india/one-crore-women-registered-for-cm-kamal-scheme-so-far-adityanath/3131126/"
+   },
+   {
+    "name": "Deccan Herald: One crore women registered for CM KAMAL",
+    "url": "https://www.deccanherald.com/india/uttar-pradesh/one-crore-women-registered-for-cm-kamal-scheme-so-far-yogi-adityanath-4260414"
+   },
+   {
+    "name": "Amrit Vichar: Scooty distribution in Gorakhpur",
+    "url": "https://www.amritvichar.com/uttar-pradesh/gorakhpur/gorakhpur-the-faces-of-the-daughters-lit-up-as-soon/article-602706"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.342Z",
+  "id": "one-crore-women-have-registered-for-cm-kamal-scheme-521521"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "बहराइच में नेपाल सीमा पर 1.35 करोड़ का सोना-चांदी पकड़ा, चार गिरफ्तार",
+   "summary": "रुपईडीहा में पुलिस, एटीएस और एसएसबी की संयुक्त टीम ने 832 ग्राम सोना और 10 किलो से ज्यादा चांदी बरामद की।",
+   "body": [
+    "बहराइच जिले में भारत-नेपाल सीमा पर पुलिस ने करीब 1.35 करोड़ रुपये का सोना और चांदी पकड़ा है। पुलिस के मुताबिक शुक्रवार शाम करीब साढ़े छह बजे रुपईडीहा थाना क्षेत्र में आईसीपी रोड पर चेकिंग के दौरान चार लोगों को रोका गया। उनके पास से 832 ग्राम सोना, टैग लगी 10.100 किलो चांदी और आठ मोबाइल कवर मिले।",
+    "यह कार्रवाई रुपईडीहा पुलिस, एटीएस और सशस्त्र सीमा बल (एसएसबी) की संयुक्त टीम ने की। पुलिस ने बताया कि अंतरराष्ट्रीय बाजार में बरामद माल की कीमत करीब 1.35 करोड़ रुपये आंकी गई है। पकड़े गए चार लोगों में तीन नेपाल के नेपालगंज के रहने वाले बताए गए हैं, जबकि एक व्यक्ति बलरामपुर जिले के उतरौला का निवासी है।",
+    "पुलिस अधीक्षक के निर्देश पर अपर पुलिस अधीक्षक (ग्रामीण) और नानपारा के क्षेत्राधिकारी की निगरानी में यह जांच अभियान चल रहा था। टीम का नेतृत्व रुपईडीहा थाने के प्रभारी निरीक्षक निर्भय नारायण सिंह ने किया। पुलिस के मुताबिक सीमा पर तस्करी रोकने के लिए लगातार अभियान चलाया जा रहा है।",
+    "पुलिस ने आयकर विभाग और सीमा शुल्क (कस्टम) विभाग को सूचना दे दी है, जो अब इस मामले में कानूनी कार्रवाई कर रहे हैं। जांच एजेंसियां यह पता लगाने में जुटी हैं कि सोना-चांदी कहां से लाया गया था और किसे पहुंचाया जाना था। नेपाल से सटे इस इलाके में पहले भी नकदी और कीमती धातुओं की तस्करी के मामले पकड़े जा चुके हैं।"
+   ]
+  },
+  "en": {
+   "headline": "Gold and silver worth Rs 1.35 crore seized on Nepal border in Bahraich; four held",
+   "summary": "A joint team of police, ATS and SSB at Rupaidiha recovered 832 grams of gold and over 10 kg of silver.",
+   "body": [
+    "Police in Bahraich have seized gold and silver worth about Rs 1.35 crore on the India-Nepal border. According to police, four people were stopped during a check on ICP Road in the Rupaidiha police station area at around 6.30 pm on Friday. They were carrying 832 grams of gold, 10.1 kg of tagged silver and eight mobile phone covers.",
+    "The seizure was made by a joint team of Rupaidiha police, the Anti-Terrorism Squad and the Sashastra Seema Bal (SSB). Police said the recovered metal was valued at around Rs 1.35 crore at international market rates. Three of the four arrested men are said to be residents of Nepalgunj in Nepal, while the fourth lives in Utraula in Balrampur district.",
+    "The checking drive was being carried out on the superintendent of police's orders, under the supervision of the additional SP (rural) and the Nanpara circle officer. The team was led by Rupaidiha station in-charge Inspector Nirbhay Narayan Singh. Police said a campaign against smuggling along the open border is continuing.",
+    "Police have informed the Income Tax and Customs departments, which are now taking legal action. Investigators are trying to find out where the gold and silver came from and to whom it was to be delivered. The stretch bordering Nepal has seen several earlier seizures of smuggled cash and precious metals."
+   ]
+  },
+  "district": "Bahraich",
+  "division": "Devipatan",
+  "category": "Crime",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amar Ujala: Bahraich gold and silver worth 1.35 crore seized",
+    "url": "https://www.amarujala.com/uttar-pradesh/bahraich/bahraich-gold-and-silver-worth-1-35-crore-seized-at-india-nepal-border-four-arrested-2026-12-19"
+   },
+   {
+    "name": "Amrit Vichar: Bahraich gold smuggling",
+    "url": "https://www.amritvichar.com/uttar-pradesh/bahraich/bahraich-gold-silver-smuggling-4-arrested/article-602710"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.342Z",
+  "id": "gold-and-silver-worth-rs-1-35-crore-seized-5a276f"
+ },
+ {
+  "section": "up",
+  "positive": true,
+  "hi": {
+   "headline": "वाराणसी के रमना में बनेगा देश का पहला 'रौद्र' प्लाज्मा पायरोलिसिस संयंत्र",
+   "summary": "करीब 10 हजार बिस्तरों के अस्पतालों का बायो-मेडिकल कचरा बिना धुएं और जहरीली गैस के नष्ट किया जा सकेगा।",
+   "body": [
+    "वाराणसी में अस्पतालों के कचरे के सुरक्षित निपटारे के लिए देश का पहला उन्नत प्लाज्मा पायरोलिसिस संयंत्र 'रौद्र' लगाया जाएगा। यह संयंत्र रमना इलाके में बनेगा। इसके लिए शनिवार को सिगरा स्थित त्रिनेत्र भवन में तीन संस्थाओं के बीच समझौता (एमओयू) हुआ।",
+    "समझौता वाराणसी नगर निगम, परमाणु ऊर्जा विभाग के तहत गांधीनगर स्थित प्लाज्मा अनुसंधान संस्थान (आईपीआर) और महामना पंडित मदन मोहन मालवीय कैंसर सेंटर व होमी भाभा कैंसर अस्पताल के बीच हुआ। नगर आयुक्त और आईपीआर के निदेशक डॉ. तपस गांगुली ने समझौते के कागज एक-दूसरे को सौंपे। कैंसर अस्पताल के निदेशक डॉ. बी.के. मिश्रा भी मौजूद रहे।",
+    "अधिकारियों के मुताबिक यह संयंत्र करीब 10 हजार बिस्तरों के बराबर बायो-मेडिकल कचरे की चारों श्रेणियों का निपटारा कर सकेगा। इसमें वाराणसी और आसपास के अस्पतालों व स्वास्थ्य केंद्रों का रोज का कचरा लाया जाएगा। यह तकनीक पूरी तरह देश में बनी है और आईपीआर ने इसे विकसित किया है।",
+    "प्लाज्मा पायरोलिसिस में कचरे को बिना ऑक्सीजन के बहुत ऊंचे तापमान पर तोड़ा जाता है। बताया गया कि इससे जहरीली गैसें और डायऑक्सिन बहुत कम निकलते हैं और कचरे की मात्रा 99 प्रतिशत तक घट सकती है। अभी अस्पतालों का कचरा ज्यादातर भट्ठियों में जलाया जाता है, जिससे प्रदूषण का खतरा रहता है। संयंत्र की लागत और काम पूरा होने की तारीख अभी नहीं बताई गई है।"
+   ]
+  },
+  "en": {
+   "headline": "Varanasi's Ramna to get India's first 'Raudra' plasma pyrolysis plant for medical waste",
+   "summary": "The plant will treat biomedical waste equal to about 10,000 hospital beds with far less smoke and toxic gas.",
+   "body": [
+    "Varanasi will get India's first advanced plasma pyrolysis plant, named 'Raudra', for the safe disposal of hospital waste. The plant will come up in the Ramna area. A memorandum of understanding between three institutions was signed on Saturday at Trinetra Bhawan in Sigra.",
+    "The agreement is between the Varanasi Municipal Corporation, the Institute for Plasma Research (IPR) in Gandhinagar, which works under the Department of Atomic Energy, and the Mahamana Pandit Madan Mohan Malaviya Cancer Centre with Homi Bhabha Cancer Hospital. The municipal commissioner and IPR director Dr Tapas Ganguly exchanged the documents, with cancer centre director Dr B.K. Mishra present.",
+    "According to officials, the plant will handle all four categories of biomedical waste from about 10,000 hospital beds. Daily waste from hospitals and health centres in Varanasi and nearby areas will be brought there. The technology was developed by IPR and is fully indigenous.",
+    "In plasma pyrolysis, waste is broken down at very high temperatures without oxygen. Officials said this releases far fewer toxic gases and dioxins than burning, and can cut the volume of waste by up to 99 per cent. At present most hospital waste is burnt in incinerators, which carries a pollution risk. The cost of the plant and the date it will be ready have not yet been announced."
+   ]
+  },
+  "district": "Varanasi",
+  "division": "Varanasi",
+  "category": "Health",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amar Ujala: India's first Raudra plasma pyrolysis plant in Ramna",
+    "url": "https://www.amarujala.com/uttar-pradesh/varanasi/india-first-raudra-plasma-pyrolysis-plant-will-be-set-up-in-ramna-at-varanasi-2026-12-19"
+   },
+   {
+    "name": "UNI Varta: Biomedical waste plant in Varanasi",
+    "url": "https://www.univarta.com/%E0%A4%B2%E0%A4%96%E0%A4%A8%E0%A4%8A/%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%BF%E0%A4%95-%E0%A4%95%E0%A4%9A%E0%A4%B0%E0%A4%BE-%E0%A4%A8%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A4%A3/282496"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.342Z",
+  "id": "varanasi-s-ramna-to-get-india-s-first-raudra-8cc4e6"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "अखिलेश का आरोप: परिसीमन से सत्ता बचाना चाहती है भाजपा, आज़म बोले- जीत मानकर न बैठें",
+   "summary": "लखनऊ में सपा मुख्यालय के कार्यक्रम में अखिलेश यादव ने कहा कि 2027 का चुनाव प्रदेश ही नहीं, पूरे देश का भविष्य तय करेगा।",
+   "body": [
+    "समाजवादी पार्टी के अध्यक्ष अखिलेश यादव ने शनिवार को लखनऊ में पार्टी मुख्यालय पर आरोप लगाया कि भाजपा विधानसभा और लोकसभा सीटों के परिसीमन में हेरफेर करके सत्ता में बने रहना चाहती है। उन्होंने कहा कि 2027 का विधानसभा चुनाव सिर्फ उत्तर प्रदेश का नहीं, बल्कि पूरे देश का भविष्य तय करेगा। इसी कार्यक्रम में कई नए लोग सपा में शामिल हुए।",
+    "अखिलेश ने कहा कि महिला आरक्षण कानून को भाजपा ने परिसीमन का बहाना बनाया है। उनका दावा था कि अगर भाजपा फिर सत्ता में आई तो आगे चलकर चुनाव होना भी बंद हो सकते हैं और लोगों का वोट का अधिकार छिन सकता है। उन्होंने सरकार की नई सीएम कमल योजना को अधूरी तैयारी वाली योजना बताया और कहा कि इससे विवाद खड़े हो गए हैं। उन्होंने दावा किया कि सीटों की सीमा चाहे जैसे बदली जाए, पीडीए के उम्मीदवार जीतेंगे।",
+    "इसी मंच से वरिष्ठ नेता आज़म खान ने कार्यकर्ताओं को सावधान किया। उन्होंने कहा कि यह मानकर न बैठें कि सरकार बन गई है या बनने की स्थिति में है। उनके मुताबिक मुख्यालय की भीड़ जीत का ऐलान नहीं है, असली परीक्षा गांव-कस्बों के दौरों में होगी। उन्होंने कार्यकर्ताओं को नींव की ईंट बताया और कहा कि नींव कमजोर हुई तो इमारत गिर जाएगी।",
+    "आज़म खान ने अखिलेश को सलाह दी कि कभी-कभी सख्ती जरूरी होती है और उन्हें मुलायम सिंह यादव जैसी दृढ़ता अपनानी चाहिए। उन्होंने रामपुर, संभल और कुंदरकी जैसी हारों का जिक्र करते हुए कहा कि कार्यकर्ता डटे रहते तो ये टाली जा सकती थीं। भाजपा की ओर से इन आरोपों पर तुरंत कोई जवाब सामने नहीं आया।"
+   ]
+  },
+  "en": {
+   "headline": "Akhilesh accuses BJP of eyeing delimitation to stay in power; Azam warns against complacency",
+   "summary": "At the SP headquarters in Lucknow, Akhilesh Yadav said the 2027 election would decide the future of the country, not just the state.",
+   "body": [
+    "Samajwadi Party president Akhilesh Yadav on Saturday accused the BJP of planning to manipulate the delimitation of constituencies to hold on to power. Speaking at the party headquarters in Lucknow, where several new members joined the SP, he said the 2027 Assembly election would decide the future not only of Uttar Pradesh but of the whole country.",
+    "Akhilesh said the BJP had used the women's reservation law as a pretext for delimitation. He claimed that if the BJP returned to power, elections might eventually stop and people could lose their right to vote. He called the government's new CM KAMAL scheme for women poorly prepared and said it had already run into disputes. He said PDA candidates would win however the constituencies were redrawn.",
+    "Senior leader Azam Khan, who shared the stage, cautioned party workers. He told them not to assume the SP had already formed the government or was sure to form it. The crowd at the headquarters, he said, was not a declaration of victory; the real test would be the turnout when leaders tour towns and villages. He compared grassroots workers to the unseen bricks of a foundation.",
+    "Azam Khan also advised Akhilesh to be tougher at times and to adopt the firmness of Mulayam Singh Yadav. He said recent defeats in places such as Rampur, Sambhal and Kundarki could have been avoided if workers had stood firm. There was no immediate response from the BJP to the allegations."
+   ]
+  },
+  "district": "Lucknow",
+  "division": "Lucknow",
+  "category": "Politics",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ThePrint (PTI): Akhilesh says UP polls will decide India's future",
+    "url": "https://theprint.in/india/akhilesh-says-up-polls-will-decide-indias-future-alleges-bjp-bid-to-manipulate-delimitation/3131260/"
+   },
+   {
+    "name": "Deccan Herald: Azam Khan cautions SP against complacency",
+    "url": "https://www.deccanherald.com/india/uttar-pradesh/up-assembly-polls-2027-dont-assume-we-have-formed-govt-azam-khan-cautions-sp-against-complacency-4260481"
+   },
+   {
+    "name": "Amrit Vichar: Azam Khan advice to Akhilesh",
+    "url": "https://www.amritvichar.com/uttar-pradesh/lucknow/azam-khan-advice-akhilesh-yadav-mulayam-singh-politics/article-602713"
+   }
+  ],
+  "time": "2026-12-19T12:08:28.340Z",
+  "id": "akhilesh-accuses-bjp-of-eyeing-delimitation-to-stay-in-0b0645"
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
    "headline": "देश में बने टिकाऊ विमान ईंधन से एयर इंडिया की पहली अंतरराष्ट्रीय उड़ान लंदन रवाना",
    "summary": "इंडियन ऑयल की पानीपत रिफाइनरी में इस्तेमाल हुए खाने के तेल से बना ईंधन दिल्ली-लंदन उड़ान में भरा गया।",
    "body": [

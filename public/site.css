@@ -5,9 +5,9 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17.5px/1.6 Hind,system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
 a{color:inherit;text-decoration:none}a:hover h3,a:hover h2{text-decoration:underline;text-decoration-color:var(--mari);text-decoration-thickness:3px}
-h1,h2,h3{font-family:"Rozha One",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+h1,h2,h3{font-family:Poppins,Hind,system-ui,sans-serif;font-weight:700;line-height:1.25;letter-spacing:-.01em;margin:0}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw)}
 button,input,select{font:inherit}
 :focus-visible{outline:3px solid var(--mari);outline-offset:2px}
@@ -28,7 +28,7 @@ header{background:var(--jam);color:#fff;border-top:1px solid #ffffff22}
 .mast{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding-block:18px 10px;flex-wrap:wrap}
 .logo{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap}
 .logo img{display:block;height:clamp(56px,8vw,84px);width:auto}
-.logo b{font-family:"Rozha One",serif;font-weight:400;font-size:clamp(38px,6vw,56px);line-height:1;color:#fff}
+.logo b{font-family:Poppins,sans-serif;font-weight:800;letter-spacing:-.02em;font-size:clamp(38px,6vw,56px);line-height:1;color:#fff}
 .logo b i{font-style:normal;color:var(--mari)}
 .logo small{font-size:15px;color:#d9c6df}
 .tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
@@ -98,7 +98,7 @@ aside{display:flex;flex-direction:column;gap:clamp(28px,3vw,40px)}
 .nat{list-style:none;margin:0;padding:0;counter-reset:n}
 .nat li{border-bottom:1px solid var(--rule)}
 .nat a{display:grid;grid-template-columns:40px minmax(0,1fr);gap:10px;padding:12px 0}
-.nat a::before{counter-increment:n;content:counter(n);font-family:"Rozha One",serif;font-size:30px;line-height:1;color:var(--mari)}
+.nat a::before{counter-increment:n;content:counter(n);font-family:Poppins,sans-serif;font-weight:800;font-size:30px;line-height:1;color:var(--mari)}
 .nat h3{font-size:19px}
 .nat .meta{margin-top:4px}
 

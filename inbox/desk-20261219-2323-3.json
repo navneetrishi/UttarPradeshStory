@@ -1,0 +1,92 @@
+[
+{"section": "up", "district": "Moradabad", "category": "Transport", "importance": 3,
+ "hi": {"headline": "कोहरे और मरम्मत ब्लॉक से मुरादाबाद मंडल की 22 ट्रेनें रद्द, 16 के फेरे घटे",
+  "summary": "दिल्ली की ओर जाने वाली कई एक्सप्रेस गाड़ियां घंटों देरी से चल रही हैं; रेलवे ने यात्रियों से सफर से पहले स्थिति जांचने को कहा है।",
+  "body": [
+   "घने कोहरे और पटरियों की मरम्मत के कामों के चलते मुरादाबाद रेल मंडल में ट्रेनों की रफ्तार थम गई है। मंडल में 22 ट्रेनें रद्द कर दी गई हैं और 16 ट्रेनों के फेरे घटा दिए गए हैं। बरेली से होकर गुजरने वाली करीब 35 और ट्रेनें भी इससे प्रभावित हैं। शनिवार को दिल्ली की ओर जाने वाली कई प्रमुख एक्सप्रेस गाड़ियां घंटों देरी से चलीं।",
+   "रेलवे के अनुसार मुरादाबाद-गाजियाबाद, लखनऊ, सहारनपुर, यमुनानगर-जगाधरी और जफराबाद-वाराणसी रेलखंडों पर निर्माण और मरम्मत के लिए ब्लॉक लिए जा रहे हैं। सर्दी में कोहरे के कारण दिसंबर से फरवरी तक कई गाड़ियों को अस्थायी रूप से रोका गया है और कुछ ट्रेनें फरवरी तक बंद रहेंगी।",
+   "रद्द होने वाली गाड़ियों में मुरादाबाद-गाजियाबाद मेमू, लखनऊ-शाहजहांपुर पैसेंजर, लखनऊ-बालामऊ पैसेंजर, बालामऊ-शाहजहांपुर पैसेंजर और सीतापुर सिटी-शाहजहांपुर पैसेंजर शामिल हैं। गोरखपुर-आनंद विहार, लालकुआं-आनंद विहार, डिब्रूगढ़-चंडीगढ़ और कामाख्या-आनंद विहार एक्सप्रेस अलग-अलग तारीखों पर रद्द रहेंगी। अवध-असम, दिल्ली-काठगोदाम, बनारस-देहरादून और बनारस-नई दिल्ली एक्सप्रेस के फेरे कम किए गए हैं।",
+   "रोज सफर करने वाले यात्रियों, खासकर पैसेंजर ट्रेनों से आने-जाने वाले मजदूरों और छात्रों को सबसे ज्यादा परेशानी हो रही है। रेलवे ने यात्रियों से अपील की है कि वे घर से निकलने से पहले रेलवे की आधिकारिक वेबसाइट या पूछताछ सेवा पर अपनी ट्रेन की स्थिति जरूर जांच लें।"
+  ]},
+ "en": {"headline": "Fog and repair blocks: 22 trains cancelled, 16 cut back in Moradabad division",
+  "summary": "Several Delhi-bound express trains ran hours late; railways have asked passengers to check train status before setting out.",
+  "body": [
+   "Dense fog and track repair work have slowed train services in the Moradabad railway division. Twenty-two trains have been cancelled and the number of trips of 16 others has been reduced. About 35 more trains that pass through Bareilly are also affected. On Saturday several major Delhi-bound express trains ran hours late.",
+   "According to the railways, blocks are being taken for construction and maintenance on the Moradabad-Ghaziabad, Lucknow, Saharanpur, Yamunanagar-Jagadhri and Jafrabad-Varanasi sections. Because of winter fog, several trains have been suspended for periods between December and February, and some will stay off the tracks until February.",
+   "The cancelled trains include the Moradabad-Ghaziabad MEMU and the Lucknow-Shahjahanpur, Lucknow-Balamau, Balamau-Shahjahanpur and Sitapur City-Shahjahanpur passenger trains. The Gorakhpur-Anand Vihar, Lalkuan-Anand Vihar, Dibrugarh-Chandigarh and Kamakhya-Anand Vihar express trains will be cancelled on different dates. Trips of the Awadh-Assam, Delhi-Kathgodam, Banaras-Dehradun and Banaras-New Delhi express trains have been reduced.",
+   "Daily commuters, especially workers and students who depend on passenger trains, are worst hit. The railways have asked passengers to check the status of their train on the official railway website or enquiry service before leaving home."
+  ]},
+ "sources": [
+  {"name": "Amrit Vichar: fog, blocks and repairs slow trains, 22 cancelled", "url": "https://www.amritvichar.com/uttar-pradesh/bareilly/speed-of-trains-stopped-due-to-fog-block-and-repairs/article-602684"},
+  {"name": "Amrit Vichar: Moradabad division trains cancelled for fog", "url": "https://www.amritvichar.com/uttar-pradesh/bareilly/speed-of-trains-will-slow-down-due-to-fog-26/article-598016"}
+ ]},
+
+{"section": "up", "positive": true, "district": "Gorakhpur", "category": "Education", "importance": 3,
+ "hi": {"headline": "गोरखपुर में प्रदेश का सबसे बड़ा 3डी डोम थिएटर और ज्ञान-विज्ञान पार्क शुरू",
+  "summary": "मुख्यमंत्री योगी ने नए रूप में तैयार वीर बहादुर सिंह नक्षत्रशाला का लोकार्पण किया और युवाओं को रील छोड़कर एआई और अंतरिक्ष तकनीक सीखने की सलाह दी।",
+  "body": [
+   "गोरखपुर के बच्चों और युवाओं को अब विज्ञान को करीब से देखने-समझने का नया ठिकाना मिल गया है। मुख्यमंत्री योगी आदित्यनाथ ने वीर बहादुर सिंह नक्षत्रशाला के नए रूप, प्रदेश के सबसे बड़े 3डी डोम थिएटर और महंत अवेद्यनाथ ज्ञान-विज्ञान पार्क का लोकार्पण किया। डोम थिएटर में 8के प्रोजेक्शन से अंतरिक्ष और ब्रह्मांड से जुड़ी फिल्में दिखाई जाएंगी।",
+   "कार्यक्रम में मुख्यमंत्री ने कहा कि ये सुविधाएं बच्चों में विज्ञान के प्रति जिज्ञासा जगाएंगी और उन्हें ब्रह्मांड, भारत की वैज्ञानिक विरासत और नई तकनीकों को समझने में मदद करेंगी। उन्होंने युवाओं से कहा कि वे रील बनाने में समय बर्बाद करने के बजाय स्मार्टफोन को डिजिटल लाइब्रेरी की तरह इस्तेमाल करें और एआई, रोबोटिक्स, ड्रोन, अंतरिक्ष तकनीक और सेमीकंडक्टर जैसे क्षेत्रों को सीखें।",
+   "मुख्यमंत्री ने अंतरिक्ष यात्री शुभांशु शुक्ला और चंद्रयान मिशन से जुड़ी वैज्ञानिक रितु करिधाल श्रीवास्तव का उदाहरण दिया। उन्होंने आर्यभट और भास्कराचार्य जैसे प्राचीन वैज्ञानिकों और तक्षशिला-नालंदा जैसे शिक्षा केंद्रों को भी याद किया।",
+   "उन्होंने कहा कि विज्ञान का लाभ आम लोगों तक पहुंचना चाहिए। सैटेलाइट डेटा की मदद से अब बिजली गिरने, बाढ़ और बादल फटने जैसी घटनाओं की पहले से चेतावनी दी जा सकती है, जिससे लोगों की जान बचाई जा रही है।",
+   "इस मौके पर औरैया के एक शिक्षक ने भी मुख्यमंत्री को बच्चों के लिए बनाई वैज्ञानिक गतिविधियां दिखाईं। नक्षत्रशाला पूर्वी उत्तर प्रदेश के स्कूली बच्चों के लिए शैक्षिक भ्रमण का बड़ा केंद्र बन सकती है।"
+  ]},
+ "en": {"headline": "Gorakhpur gets UP's largest 3D dome theatre and a science park",
+  "summary": "Chief Minister Yogi Adityanath opened the revamped Veer Bahadur Singh planetarium and urged young people to swap reels for AI and space technology.",
+  "body": [
+   "Children and young people in Gorakhpur now have a new place to see science up close. Chief Minister Yogi Adityanath has opened the revamped Veer Bahadur Singh planetarium, the state's largest 3D dome theatre and the Mahant Avaidyanath science park. The dome theatre uses 8K projection to show films on space and the universe.",
+   "Speaking at the event, the chief minister said the facilities would spark children's curiosity about science and help them understand the universe, India's scientific heritage and new technologies. He told young people to stop wasting time making reels, to use their smartphones as a digital library, and to learn about AI, robotics, drones, space technology and semiconductors.",
+   "He cited astronaut Shubhanshu Shukla and scientist Ritu Karidhal Srivastava, who worked on the Chandrayaan missions, as examples, and recalled ancient scholars such as Aryabhata and Bhaskaracharya and centres of learning such as Takshashila and Nalanda.",
+   "He said science must reach ordinary people, pointing out that satellite data can now give advance warning of lightning, floods and cloudbursts, helping to save lives.",
+   "A teacher from Auraiya also showed the chief minister science activities he has created for children. The planetarium is expected to become a major destination for school trips from across eastern Uttar Pradesh."
+  ]},
+ "sources": [
+  {"name": "Aaj Tak: Yogi advises youth to explore AI and space technology", "url": "https://www.aajtak.in/elections/assembly-chunav/story/yogi-adityanath-advises-youth-to-explore-ai-space-technology-gorakhpur-ntc-dhrj-rpti-2725356-2026-12-19"},
+  {"name": "Newstrack: Yogi inaugurates 3D dome theatre and planetarium", "url": "https://newstrack.com/uttar-pradesh/gorakhpur/uttarpradesh-gorakhpur-yogi-3d-dome-theatre-planetarium-inauguration-656080"},
+  {"name": "Dynamite News: UP breaking news live, 19 December", "url": "https://hindi.dynamitenews.com/uttar-pradesh/up-breaking-news-live-today-uttar-pradesh-politics-crime-education-jobs-weather-government-schemes-19-december"}
+ ]},
+
+{"section": "up", "positive": true, "district": "Kanpur Nagar", "category": "Achievers", "importance": 2,
+ "hi": {"headline": "कानपुर में 18 देहदानियों के परिवारों को 'युग दधीचि सम्मान', अब तक 329 देहदान",
+  "summary": "जीएसवीएम मेडिकल कॉलेज में हुए कार्यक्रम में लोगों से नेत्रदान और देहदान का संकल्प लेने की अपील की गई।",
+  "body": [
+   "मृत्यु के बाद अपना शरीर मेडिकल पढ़ाई के लिए दान करने वाले 18 लोगों के परिवारों को कानपुर में सम्मानित किया गया। युग दधीचि देहदान अभियान की ओर से जीएसवीएम मेडिकल कॉलेज के सभागार में हुए कार्यक्रम में इन 'महादानियों' के परिजनों को युग दधीचि सम्मान दिया गया और देहदानियों को श्रद्धांजलि दी गई।",
+   "अभियान के प्रमुख मनोज सेंगर और महासचिव माधवी सेंगर ने बताया कि अभियान के जरिए अब तक 329 देह प्रदेश के कई सरकारी मेडिकल कॉलेजों को सौंपी जा चुकी हैं। उन्होंने कहा कि मेडिकल छात्रों को शरीर की बनावट समझने के लिए दान की गई देह की जरूरत होती है, और हर देहदान आने वाले डॉक्टरों की पढ़ाई में मदद करता है।",
+   "सम्मानित देहदानियों में सरोज मिश्रा, मोहन लाल कटियार, आशा तिवारी, प्रमोद शंकर दीक्षित, सुशीला पांडेय, मेजर दिनेश चंद्र गुप्ता, किर्तिपाल सिंह, सुरेश चंद्र सैनी, सिद्धनाथ श्रीवास्तव, स्वर्णकांता तनेजा और कमल कपूर समेत अन्य लोग शामिल रहे।",
+   "कार्यक्रम में मौजूद लोगों से नेत्रदान और देहदान का संकल्प लेने की अपील की गई। आयोजकों ने कहा कि देहदान को लेकर समाज में अब भी झिझक है, लेकिन ऐसे परिवार दूसरों के लिए मिसाल हैं जिन्होंने अपने प्रियजन की अंतिम इच्छा का सम्मान किया। कार्यक्रम में डॉ. अलका दीक्षित, धर्म संघ के संयोजक पं. शेषनारायण त्रिवेदी, मेजर योगेंद्र कटियार और डॉ. निधि गुप्ता समेत कई लोग मौजूद रहे।"
+  ]},
+ "en": {"headline": "Kanpur honours families of 18 body donors; campaign has given 329 bodies so far",
+  "summary": "At an event in GSVM Medical College, people were urged to pledge their eyes and bodies for medical education.",
+  "body": [
+   "The families of 18 people who donated their bodies for medical education after death were honoured in Kanpur. At an event organised by the Yug Dadhichi Dehdaan Abhiyan in the auditorium of GSVM Medical College, relatives of these donors received the Yug Dadhichi Samman, and tributes were paid to the donors.",
+   "Campaign head Manoj Sengar and general secretary Madhavi Sengar said 329 bodies donated through the campaign have so far been handed over to several government medical colleges in the state. Medical students need donated bodies to learn human anatomy, they said, and every donation helps train future doctors.",
+   "Those honoured included Saroj Mishra, Mohan Lal Katiyar, Asha Tiwari, Pramod Shankar Dixit, Susheela Pandey, Major Dinesh Chandra Gupta, Kirtipal Singh, Suresh Chandra Saini, Siddhnath Srivastava, Swarnakanta Taneja and Kamal Kapoor, among others.",
+   "People at the event were urged to pledge their eyes and bodies. The organisers said there is still hesitation in society about body donation, but families who respected the last wish of their loved ones were an example to others. Dr Alka Dixit, Dharm Sangh convenor Pandit Sheshnarayan Trivedi, Major Yogendra Katiyar and Dr Nidhi Gupta were among those present."
+  ]},
+ "sources": [
+  {"name": "Amar Ujala: Dedication of 18 body donors honoured", "url": "https://www.amarujala.com/uttar-pradesh/kanpur/dedication-of-18-body-donors-honored-kanpur-news-c-362-1-ka11001-163260-2026-12-19"}
+ ]},
+
+{"section": "up", "positive": true, "district": "", "category": "Sports", "importance": 3,
+ "hi": {"headline": "विजय हजारे ट्रॉफी: आर्यन जुयाल के शतक से यूपी ने पुडुचेरी को 179 रन से हराया",
+  "summary": "यूपी ने 50 ओवर में 359 रन बनाए; भुवनेश्वर कुमार और कार्तिक त्यागी ने तीन-तीन विकेट लिए।",
+  "body": [
+   "विजय हजारे ट्रॉफी में उत्तर प्रदेश ने शनिवार को पुडुचेरी को 179 रन के बड़े अंतर से हराया। रांची के जेएससीए अंतरराष्ट्रीय स्टेडियम में खेले गए मैच में यूपी ने पहले बल्लेबाजी करते हुए 50 ओवर में पांच विकेट पर 359 रन बनाए। जवाब में पुडुचेरी की टीम 29.2 ओवर में 180 रन पर सिमट गई।",
+   "यूपी की पारी के हीरो आर्यन जुयाल रहे, जिन्होंने 105 गेंदों पर 103 रन की शानदार शतकीय पारी खेली। आखिरी ओवरों में रिंकू सिंह ने सिर्फ 38 गेंदों पर 62 रन ठोककर स्कोर को 350 के पार पहुंचा दिया।",
+   "बड़े लक्ष्य का पीछा करने उतरी पुडुचेरी की शुरुआत खराब रही। अनुभवी तेज गेंदबाज भुवनेश्वर कुमार ने छह ओवर में 30 रन देकर तीन विकेट लिए, जबकि कार्तिक त्यागी ने चार ओवर में 25 रन देकर तीन बल्लेबाजों को आउट किया। करण चौधरी को दो विकेट मिले। पुडुचेरी की ओर से सागर त्रिवेदी ने 26 गेंदों पर 66 रन बनाकर कुछ देर संघर्ष किया, लेकिन बाकी बल्लेबाज टिक नहीं सके।",
+   "इस जीत से यूपी को एलीट ग्रुप में अहम अंक मिले हैं और टीम का आत्मविश्वास बढ़ा है। बल्लेबाजों और गेंदबाजों के इस संतुलित प्रदर्शन से टीम की नॉकआउट दौर की उम्मीदें मजबूत हुई हैं। प्रदेश के क्रिकेट प्रेमियों को उम्मीद है कि टीम आगे के मैचों में भी यही लय बनाए रखेगी।"
+  ]},
+ "en": {"headline": "Vijay Hazare Trophy: Aryan Juyal's century powers UP to 179-run win over Puducherry",
+  "summary": "UP piled up 359 in 50 overs; Bhuvneshwar Kumar and Kartik Tyagi took three wickets each.",
+  "body": [
+   "Uttar Pradesh beat Puducherry by a big margin of 179 runs in the Vijay Hazare Trophy on Saturday. Batting first at the JSCA International Stadium in Ranchi, UP scored 359 for five in their 50 overs. In reply, Puducherry were bowled out for 180 in 29.2 overs.",
+   "The star of UP's innings was Aryan Juyal, who made a fine 103 off 105 balls. Late in the innings Rinku Singh hammered 62 off just 38 balls to take the total past 350.",
+   "Chasing a huge target, Puducherry made a poor start. Veteran pace bowler Bhuvneshwar Kumar took three wickets for 30 runs in six overs, while Kartik Tyagi claimed three for 25 in four overs. Karan Chaudhary picked up two wickets. Sagar Trivedi fought back for a while with a quick 66 off 26 balls, but the rest of the batting could not stay long.",
+   "The win gives UP valuable points in the Elite group and a boost in confidence. The balanced showing by batters and bowlers has strengthened the team's hopes of reaching the knockout stage, and cricket fans across the state will hope the side keeps up this form in the coming matches."
+  ]},
+ "sources": [
+  {"name": "BCCI: PON v UP, Vijay Hazare Trophy Elite, 19 Dec", "url": "https://www.bcci.tv/matches/a8ca373f-b7b5-49c6-90ca-0ee4e6389385/puducherry-vs-uttar-pradesh"},
+  {"name": "BCCI: Aryan Juyal's 103(105) drives Uttar Pradesh", "url": "https://www.bcci.tv/videos/s-vijay-hazare-trophy-2026-27-pondicherry-vs-uttar-pradesh-aryan-juyals-fantastic-103105-drives-uttar-pradesh-eqvrcp"},
+  {"name": "BCCI: Rinku Singh shines with 62(38)", "url": "https://www.bcci.tv/videos/s-vijay-hazare-trophy-2026-27-pondicherry-vs-uttar-pradesh-rinku-singh-shines-with-6238-vs-pondicherry-rfj1gy"}
+ ]}
+]

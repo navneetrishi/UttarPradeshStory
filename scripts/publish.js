@@ -129,7 +129,7 @@ function page(a) {
 ${a.photo ? `<meta property="og:image" content="${esc(a.photo.url)}">\n<meta name="twitter:card" content="summary_large_image">` : `<meta property="og:image" content="${SITE}/logo.png">`}
 <link rel="icon" href="/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Hind:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head>

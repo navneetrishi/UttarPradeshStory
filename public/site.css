@@ -196,3 +196,4 @@ html[lang=hi] .lv[data-l=en],html[lang=en] .lv[data-l=hi]{display:none}
 .pic-grid a:not(:first-child) .cap{padding:12px clamp(14px,1.6vw,18px) 16px;background:none}
 .pic-grid a:not(:first-child) h3{-webkit-line-clamp:3}
 @media(max-width:760px){.pic-grid a:first-child{min-height:340px}}
+figcaption:empty{display:none}

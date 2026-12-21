@@ -2,7 +2,8 @@ name: Publish articles
 
 # The news desk (a scheduled Claude task, see WRITING.md) pushes article drafts to inbox/ on a claude/... branch.
 # This copies the new drafts onto main, runs scripts/publish.js (checks, article pages, home list, sitemap)
-# and pushes the result to main, which Vercel deploys. A push of inbox/ files straight to main works too.
+# and pushes the result to main, which Vercel deploys. The publisher also takes each new article's photo from the
+# main photo of its source pages (scripts/photos.js); "Run workflow" by hand retries that for every article without one. A push of inbox/ files straight to main works too.
 
 on:
   push:
@@ -20,7 +21,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -48,7 +49,9 @@ jobs:
       - name: Publish
         run: |
           [ -f scripts/publish.js ] || exit 0
-          ls inbox/*.json >/dev/null 2>&1 || { echo "No drafts"; exit 0; }
+          # A manual run (workflow_dispatch) with no drafts still looks up photos for articles that have none.
+          ls inbox/*.json >/dev/null 2>&1 || [ "${{ github.event_name }}" = "workflow_dispatch" ] || { echo "No drafts"; exit 0; }
+          mkdir -p inbox
           node scripts/publish.js
           git config user.name "Uttar Pradesh Story desk"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

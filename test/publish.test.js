@@ -39,12 +39,47 @@ test('publish: good news, national and statewide stories', () => {
   assert.strictEqual(s.district, 'Uttar Pradesh');
 });
 
-test('publish: only free Commons photos with a credit are kept; sources never reach the page', () => {
-  assert.strictEqual(check(draft({ photo: { url: 'https://cdn.example.com/x.jpg', credit: 'c' } }), [])[0].photo, undefined);
-  const [a] = check(draft({ photo: { url: 'https://upload.wikimedia.org/x.jpg', credit: 'A, CC BY-SA 4.0' } }), []);
-  assert.strictEqual(a.photo.credit, 'A, CC BY-SA 4.0');
+test('publish: draft photos must be https; sources never reach the page', () => {
+  assert.strictEqual(check(draft({ photo: { url: 'http://cdn.example.com/x.jpg' } }), [])[0].photo, undefined);
+  const [a] = check(draft({ photo: { url: 'https://cdn.example.com/x.jpg' } }), []);
+  assert.strictEqual(a.photo.url, 'https://cdn.example.com/x.jpg');
+  assert.strictEqual(a.photo.credit, '');
   const html = page(a);
   assert.ok(!html.includes('example.com/a'));
+  assert.ok(html.includes('og:image" content="https://cdn.example.com/x.jpg'));
   assert.ok(html.includes('वाराणसी में नया पुल खुला') && html.includes('New bridge opens in Varanasi'));
   assert.ok(!('sources' in card(a)) && !('body' in card(a).hi));
+});
+
+const { findPhoto, addPhotos, size } = require('../scripts/photos');
+const jpeg = (w, h, pad = 40000) => { const b = Buffer.alloc(pad); Buffer.from([0xff, 0xd8, 0xff, 0xc0, 0, 17, 8, h >> 8, h & 255, w >> 8, w & 255]).copy(b); return b; };
+const fakeFetch = (pages) => async (url) => {
+  const p = pages[url];
+  if (!p) return { ok: false, headers: new Map(), arrayBuffer: async () => new ArrayBuffer(0) };
+  const body = Buffer.isBuffer(p) ? p : Buffer.from(p);
+  return { ok: true, url, headers: new Map([['content-type', Buffer.isBuffer(p) ? 'image/jpeg' : 'text/html; charset=utf-8']]), arrayBuffer: async () => body };
+};
+
+test('photos: reads JPEG, PNG and WebP sizes', () => {
+  assert.deepStrictEqual(size(jpeg(1200, 675)), { w: 1200, h: 675 });
+  const png = Buffer.alloc(32); png.writeUInt32BE(0x89504e47, 0); png.writeUInt32BE(800, 16); png.writeUInt32BE(450, 20);
+  assert.deepStrictEqual(size(png), { w: 800, h: 450 });
+});
+
+test('photos: takes the source page\'s main photo, skipping logos, small, tall and missing images', async () => {
+  const pages = {
+    'https://a.example/news/1': '<html><head><meta property="og:image" content="https://a.example/logo.png"><meta property="og:image" content="https://img.a.example/small.jpg"></head></html>',
+    'https://img.a.example/small.jpg': jpeg(300, 200),
+    'https://b.example/story': `<head><meta content='https://img.b.example/tall.jpg' name='twitter:image'><script type="application/ld+json">{"image":{"@type":"ImageObject","url":"https:\\/\\/img.b.example\\/main.jpg"}}</script></head>`,
+    'https://img.b.example/tall.jpg': jpeg(600, 900),
+    'https://img.b.example/main.jpg': jpeg(1200, 675),
+  };
+  const fetchImpl = fakeFetch(pages);
+  const p = await findPhoto([{ url: 'https://news.google.com/x' }, { url: 'https://a.example/news/1' }, { url: 'https://b.example/story' }], { fetchImpl });
+  assert.strictEqual(p.url, 'https://img.b.example/main.jpg');
+  const arts = [{ id: 'x', sources: [{ url: 'https://b.example/story' }] }, { id: 'y', sources: [{ url: 'https://b.example/story' }] }, { id: 'z', sources: [] }];
+  const changed = await addPhotos(arts, { fetchImpl });
+  assert.strictEqual(changed.length, 1, 'one photo is never given to two articles');
+  assert.ok(arts.every((a) => a.photoTried));
+  assert.deepStrictEqual(await addPhotos(arts, { fetchImpl }), [], 'tried articles are not looked up again');
 });

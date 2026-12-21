@@ -48,9 +48,12 @@ paraphrase another outlet's sentences; never translate one article line by line.
   "Prayagraj", "Kanpur Nagar"); "" for a statewide story; leave it out for national stories.
 - `category`: a short English label (Crime, Politics, Courts, Education, Jobs, Health, Farming, Weather,
   Transport, Religion, Business, Sports, Achievers, Civic).
-- Photo (optional): only a freely licensed Wikimedia Commons photo that really shows this place, person or
-  event: `"photo": {"url": "https://upload.wikimedia.org/...", "credit": "Author, CC BY-SA 4.0", "caption": "..."}`.
-  Never a photo from a news site. With no photo the site shows a labelled representative photo of the place.
+- Photo: every article gets a real photo of its own event. The publisher does this by itself: it opens the
+  `sources` pages and takes the main photo (og:image) of the first one that has a good, wide picture, so always
+  list the 2-4 article pages you read (real article URLs, not search or Google News links). If you saw a better
+  photo of this exact event, person or place on one of those pages, put its direct https image URL in
+  `"photo": {"url": "https://...jpg", "caption": "..."}`. Never use a site logo, a stock or AI picture, or a photo
+  of a different event. Only when no source has a photo does the site fall back to a labelled representative photo.
 
 Format (one file can hold a list):
 ```json

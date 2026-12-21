@@ -1,5 +1,845 @@
 [
  {
+  "section": "up",
+  "positive": true,
+  "hi": {
+   "headline": "गोरखपुर विश्वविद्यालय में 23 से 29 दिसंबर तक पुस्तक महोत्सव, 100 से ज्यादा प्रकाशक आएंगे",
+   "summary": "राष्ट्रीय पुस्तक न्यास के इस आयोजन में 200 से ज्यादा स्टॉल लगेंगे; मुख्यमंत्री योगी आदित्यनाथ 23 दिसंबर को शुभारंभ करेंगे।",
+   "body": [
+    "गोरखपुर में किताब पढ़ने वालों के लिए अच्छी खबर है। दीनदयाल उपाध्याय गोरखपुर विश्वविद्यालय के मुख्य मैदान में 23 से 29 दिसंबर तक गोरखपुर पुस्तक महोत्सव लगेगा। इसे राष्ट्रीय पुस्तक न्यास और केंद्रीय शिक्षा मंत्रालय विश्वविद्यालय के सहयोग से लगा रहे हैं। मुख्यमंत्री योगी आदित्यनाथ 23 दिसंबर को इसका शुभारंभ करेंगे।",
+    "आयोजकों के मुताबिक महोत्सव में देशभर के 100 से ज्यादा प्रकाशक आएंगे और 200 से ज्यादा स्टॉल लगेंगे। साहित्य, इतिहास, राजनीति, संस्कृति, प्रतियोगी परीक्षा, शोध और विज्ञान की हजारों किताबें एक ही जगह मिलेंगी। बच्चों के लिए खास कार्यक्रम होंगे और शाम को सांस्कृतिक कार्यक्रम भी होंगे। नौकरी करने वाले लोगों की सुविधा के लिए मेला रात आठ बजे तक खुला रहेगा।",
+    "कुलपति प्रो. कृष्ण पाल सिंह ने कहा कि मोबाइल और डिजिटल स्क्रीन के इस दौर में यह महोत्सव युवाओं में पढ़ने की आदत फिर से जगाने में अहम भूमिका निभाएगा। राष्ट्रीय पुस्तक न्यास के परियोजना प्रभारी अशोक धनखड़ ने कहा कि न्यास चाहता है कि हर उम्र के पाठक तक अच्छी किताबें आसानी से पहुंचें।",
+    "आयोजकों ने शिक्षकों, कर्मचारियों और आम लोगों से परिवार के साथ मेले में आने की अपील की है। पिछले साल के महोत्सव में गोरखपुर के साथ देवरिया, कुशीनगर और महराजगंज से भी बड़ी संख्या में पाठक पहुंचे थे।"
+   ]
+  },
+  "en": {
+   "headline": "Gorakhpur University to host book festival from December 23 to 29 with 100-plus publishers",
+   "summary": "The National Book Trust event will have more than 200 stalls; Chief Minister Yogi Adityanath will open it on December 23.",
+   "body": [
+    "Book lovers in Gorakhpur have a week-long treat ahead. The Gorakhpur Book Festival will be held on the main ground of Deen Dayal Upadhyaya Gorakhpur University from December 23 to 29. It is being organised by the National Book Trust, India, and the Union Ministry of Education with the university's support, and Chief Minister Yogi Adityanath is to inaugurate it on December 23.",
+    "According to the organisers, more than 100 publishers from across the country will take part, with over 200 stalls. Thousands of titles on literature, history, politics, culture, competitive exams, research and science will be on offer in one place. There will be special activities for children and cultural programmes in the evenings, and the fair will stay open until 8 pm so that working people can visit.",
+    "Vice-Chancellor Professor Krishna Pal Singh said the festival would play an important role in reviving the reading habit among young people in an age of mobile phones and digital screens. Ashok Dhankhar, project in-charge at the National Book Trust, said the Trust wanted good books to be easily available to readers of every age.",
+    "The organisers have invited teachers, employees and residents to visit with their families. At last year's festival, a large number of readers came not only from Gorakhpur but also from Deoria, Kushinagar and Maharajganj."
+   ]
+  },
+  "district": "Gorakhpur",
+  "division": "Gorakhpur",
+  "category": "Education",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "UP Ki Baat: CM Yogi to inaugurate Gorakhpur Book Festival on December 23",
+    "url": "https://www.upkibaat.com/gorakhpur-book-festival-2026-yogi-adityanath/"
+   },
+   {
+    "name": "Amar Ujala: Gorakhpur book festival open until 8 pm for working professionals",
+    "url": "https://www.amarujala.com/video/gorakhpur/video-gorakhpur-book-festival-from-december-23-to-29-fair-to-remain-open-until-8-pm-for-working-professionals-2026-12-21"
+   },
+   {
+    "name": "Navbharat Live: Gorakhpur book festival 23-29 December at DDU University",
+    "url": "https://navbharatlive.com/uttar-pradesh/gorakhpur/gorakhpur-book-festival-23-29-december-2026-ddu-university-location-dates-npp09"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.073Z",
+  "id": "gorakhpur-university-to-host-book-festival-from-december-23-ada9e3"
+ },
+ {
+  "section": "up",
+  "positive": true,
+  "hi": {
+   "headline": "एएमयू के शोध में इमारतों का मलबा बना मजबूत कंक्रीट, बैक्टीरिया भरेंगे दरारें",
+   "summary": "सिविल इंजीनियरिंग विभाग के शोधकर्ताओं ने पाया कि खास बैक्टीरिया मिलाने से कंक्रीट की मजबूती करीब 11 फीसदी बढ़ी और 28 दिन में दो मिमी तक की दरारें भर गईं।",
+   "body": [
+    "अलीगढ़ मुस्लिम यूनिवर्सिटी (एएमयू) के सिविल इंजीनियरिंग विभाग के शोधकर्ताओं ने टूटी इमारतों के मलबे से मजबूत और खुद मरम्मत करने वाला कंक्रीट बनाने का तरीका खोजा है। यह शोध प्रो. रिजवान खान, हर्षित वार्ष्णेय और इकबाल खलील खान ने किया है, जो स्प्रिंगर नेचर की अंतरराष्ट्रीय पत्रिका में छपा है।",
+    "शोध में टूटे कंक्रीट से निकली गिट्टी को प्राकृतिक गिट्टी की जगह 50 और 100 फीसदी तक इस्तेमाल किया गया। सात तरह के मिश्रण बनाए गए, जिनमें पीवीए फाइबर और स्पोरोसार्सिना पाश्चुरी नाम का बैक्टीरिया मिलाया गया। यह बैक्टीरिया कंक्रीट जैसे बहुत क्षारीय माहौल में भी जिंदा रहता है।",
+    "नतीजों के मुताबिक बैक्टीरिया मिलाने से कंक्रीट की दबाव झेलने की ताकत 10.95 फीसदी तक बढ़ी। पीवीए फाइबर से खिंचाव सहने की क्षमता 24.17 फीसदी तक बढ़ी। बैक्टीरिया वाले कंक्रीट में 0.1 से दो मिलीमीटर तक की दरारें 28 दिन में अपने आप भर गईं और सरिये में जंग लगने का खतरा 47 फीसदी तक कम हुआ।",
+    "शोधकर्ताओं का कहना है कि इससे मलबे का बोझ घटेगा, प्राकृतिक पत्थर की बचत होगी और इमारतों की मरम्मत का खर्च कम होगा। हालांकि शुरुआती लागत अभी ज्यादा है और कई मंजिला इमारतों में इस्तेमाल से पहले मानक तय करने होंगे।"
+   ]
+  },
+  "en": {
+   "headline": "AMU researchers turn demolition rubble into stronger, self-healing concrete",
+   "summary": "Adding a special bacterium raised compressive strength by nearly 11 per cent and sealed cracks of up to 2 mm within 28 days, the study found.",
+   "body": [
+    "Researchers in the civil engineering department of Aligarh Muslim University have found a way to make strong, self-repairing concrete from the debris of demolished buildings. The study, by Professor Rizwan Khan, Harshit Varshney and Iqbal Khalil Khan, has been published in an international journal from Springer Nature.",
+    "The team replaced natural aggregate with recycled coarse aggregate from broken concrete at levels of 50 and 100 per cent. They prepared seven concrete mixes, adding PVA fibre and a bacterium called Sporosarcina pasteurii, which can survive the highly alkaline conditions inside concrete. Electron microscopy was used to study the internal structure and the minerals formed.",
+    "According to the results, the bacteria raised compressive strength by up to 10.95 per cent, while the PVA fibre increased tensile capacity by up to 24.17 per cent and flexural capacity by up to 16 per cent. In the bacterial concrete, cracks between 0.1 and 2 mm wide sealed themselves within 28 days, and the risk of corrosion of steel reinforcement fell by up to 47 per cent.",
+    "The researchers say the approach can reduce the load of construction waste on landfills, save natural stone and cut long-term repair costs. They note that initial costs are higher for now, and that standards and careful load calculations are needed before such concrete is used in multi-storey buildings."
+   ]
+  },
+  "district": "Aligarh",
+  "division": "Aligarh",
+  "category": "Achievers",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Amar Ujala: Research conducted at AMU on building debris",
+    "url": "https://www.amarujala.com/uttar-pradesh/aligarh/research-conducted-at-amu-on-building-debris-2026-12-21"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.072Z",
+  "id": "amu-researchers-turn-demolition-rubble-into-stronger-self-healing-3b2ec5"
+ },
+ {
+  "section": "up",
+  "positive": true,
+  "hi": {
+   "headline": "पति की शहादत के बाद सिपाही बनीं आशा, पासिंग आउट परेड में तस्वीर को किया सैल्यूट",
+   "summary": "शाहजहांपुर पुलिस लाइन में नौ महीने की ट्रेनिंग पूरी करने के बाद आशा यादव ने दिवंगत पति की फोटो के सामने टोपी रखी; वीडियो खूब देखा जा रहा है।",
+   "body": [
+    "शाहजहांपुर पुलिस लाइन में हुई पासिंग आउट परेड के बाद एक भावुक पल ने सबका ध्यान खींचा। नई सिपाही आशा यादव ने अपने दिवंगत पति शैलेंद्र की तस्वीर मैदान में एक कुर्सी पर रखी, कदमताल करते हुए उसके सामने पहुंचीं, सैल्यूट किया और अपनी टोपी तस्वीर के आगे रख दी। फिर तस्वीर को गले लगाकर रो पड़ीं। इसका वीडियो सोशल मीडिया पर खूब देखा जा रहा है।",
+    "आशा के पति शैलेंद्र 2018 बैच के सिपाही थे और संभल जिले के गुन्नौर थाने में तैनात थे। दोनों की शादी 12 दिसंबर 2020 को हुई थी। करीब ढाई महीने बाद 27 फरवरी 2021 को ड्यूटी के दौरान दिल का दौरा पड़ने से शैलेंद्र की मौत हो गई।",
+    "हाथरस के सिकंदराराऊ क्षेत्र के मधुरी गांव की रहने वाली आशा को मृतक आश्रित कोटे में पुलिस की नौकरी मिली। उन्होंने शाहजहांपुर पुलिस लाइन में नौ महीने की कड़ी ट्रेनिंग पूरी की। अब उनकी तैनाती संभल में होगी, उसी जिले में जहां उनके पति ने सेवा की थी।",
+    "मृतक आश्रित कोटे के तहत हर साल कई परिवारों को सहारा मिलता है, लेकिन आशा ने जिस तरह पति की याद को अपनी वर्दी से जोड़ा, उसने परेड मैदान में मौजूद लोगों को भावुक कर दिया। सोशल मीडिया पर यह वीडियो तेजी से फैल रहा है और लोग इसे बड़े पैमाने पर साझा कर रहे हैं। आशा अब उसी वर्दी में जनता की सेवा करेंगी, जिसे कभी उनके पति पहनते थे।"
+   ]
+  },
+  "en": {
+   "headline": "Widow becomes constable, salutes late husband's photo at passing-out parade",
+   "summary": "After nine months of training at Shahjahanpur Police Lines, Asha Yadav placed her cap before her husband's picture; the video has been widely shared.",
+   "body": [
+    "An emotional moment after a passing-out parade at the Shahjahanpur Police Lines has touched many people. New constable Asha Yadav placed a photograph of her late husband, Shailendra, on a chair on the parade ground, marched up to it, saluted and laid her cap in front of it. She then hugged the picture and broke down. A video of the moment has been widely shared on social media.",
+    "Shailendra was a constable of the 2018 batch posted at Gunnaur police station in Sambhal district. The couple married on December 12, 2020. About two and a half months later, on February 27, 2021, he died of a heart attack while on duty.",
+    "Asha, who is from Madhuri village in the Sikandrarau area of Hathras, got the police job under the quota for dependants of employees who die in service. She completed nine months of training at the Shahjahanpur Police Lines and will now be posted in Sambhal, the same district where her husband served.",
+    "The dependants' quota helps many families every year, but the way Asha linked her husband's memory to her own uniform moved those present on the parade ground. The video of the salute has spread quickly online and is being shared widely. Asha will now serve the public in the same uniform her husband once wore."
+   ]
+  },
+  "district": "Shahjahanpur",
+  "division": "Bareilly",
+  "category": "Achievers",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Aaj Tak: Shahjahanpur woman constable salutes husband's photo",
+    "url": "https://www.aajtak.in/india/news/story/shahjahanpur-woman-police-constable-husband-photo-prade-salute-cry-viral-video-ntc-vhrw-rptc-2726885-2026-12-21"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.072Z",
+  "id": "widow-becomes-constable-salutes-late-husband-s-photo-at-1d1dae"
+ },
+ {
+  "section": "up",
+  "positive": true,
+  "hi": {
+   "headline": "मजदूरों की बेटियां खेलेंगी राष्ट्रीय हैंडबॉल, काशी की पांच खिलाड़ी यूपी टीम में",
+   "summary": "विकास इंटर कॉलेज की पांचों छात्राएं 25 से 29 दिसंबर तक पंजाब के संगरूर में होने वाली सीनियर महिला राष्ट्रीय चैंपियनशिप में उतरेंगी।",
+   "body": [
+    "वाराणसी के विकास इंटर कॉलेज की पांच छात्राओं को उत्तर प्रदेश की सीनियर महिला हैंडबॉल टीम में जगह मिली है। ऋतिका पटेल, सुहानी प्रजापति, सुषमा मौर्य, सुरम्या पाठक और स्नेहा चौहान 55वीं सीनियर महिला राष्ट्रीय हैंडबॉल चैंपियनशिप में यूपी की ओर से खेलेंगी। यह प्रतियोगिता 25 से 29 दिसंबर तक पंजाब के संगरूर में होगी।",
+    "इन खिलाड़ियों की कहानी इस कामयाबी को और खास बनाती है। ऋतिका, सुहानी और स्नेहा के पिता दिहाड़ी मजदूरी करते हैं। सुषमा के पिता राजमिस्त्री हैं और सुरम्या के पिता फोटोग्राफी का काम करते हैं। कम साधनों के बावजूद इन बेटियों ने लगातार मेहनत की और अब राष्ट्रीय स्तर पर खेलने जा रही हैं।",
+    "उत्तर प्रदेश हैंडबॉल संघ के उपाध्यक्ष डॉ. एके सिंह ने बताया कि पिछले हफ्ते आगरा में हुए चयन ट्रायल के बाद टीम चुनी गई। उन्होंने कहा कि पांचों खिलाड़ियों ने अपने खेल के दम पर टीम में जगह बनाई है।",
+    "काशी की बेटियां पहले भी हैंडबॉल में नाम कमा चुकी हैं। पिछले कुछ सालों में यहां की कई छात्राएं राष्ट्रीय खेलों और राष्ट्रीय शिविर के लिए चुनी गई थीं। अब संगरूर में इन पांचों खिलाड़ियों के प्रदर्शन पर सबकी नजर रहेगी। उनकी कामयाबी गांव और कस्बों की उन लड़कियों के लिए भी हौसला है जो कम साधनों में खेल का सपना देखती हैं।"
+   ]
+  },
+  "en": {
+   "headline": "Labourers' daughters from Kashi make UP team for national handball",
+   "summary": "Five students of Vikas Inter College will play at the Senior Women's National Championship in Punjab's Sangrur from December 25 to 29.",
+   "body": [
+    "Five students of Vikas Inter College in Varanasi have been picked for the Uttar Pradesh team for the 55th Senior Women's National Handball Championship. Ritika Patel, Suhani Prajapati, Sushma Maurya, Suramya Pathak and Sneha Chauhan will represent the state at the tournament, to be held in Sangrur, Punjab, from December 25 to 29.",
+    "Their backgrounds make the achievement stand out. The fathers of Ritika, Suhani and Sneha are daily wage labourers, Sushma's father is a mason, and Suramya's father works in photography. Despite limited means, the young players kept training and have now earned a place at the national level.",
+    "Dr AK Singh, vice-president of the Uttar Pradesh Handball Association, said the team was chosen after selection trials held in Agra last week. He said all five players had won their places on the strength of their performance.",
+    "Players from Kashi have made their mark in handball before, with several girls from the city selected for the National Games and national camps in recent years. All eyes will now be on how the five perform in Sangrur. Their success is also encouragement for girls in villages and small towns who dream of a career in sport but have few resources."
+   ]
+  },
+  "district": "Varanasi",
+  "division": "Varanasi",
+  "category": "Sports",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amar Ujala: Five players from Kashi to compete in national handball championship",
+    "url": "https://www.amarujala.com/uttar-pradesh/varanasi/varanasi-daughters-of-laborers-to-showcase-mettle-five-players-from-kashi-compete-national-handball-championsh-2026-12-21"
+   },
+   {
+    "name": "Amar Ujala: Naina and Suman of Kashi in UP handball team (background)",
+    "url": "https://www.amarujala.com/uttar-pradesh/varanasi/naina-and-suman-of-kashi-will-play-in-up-handball-team-2025-02-03"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.071Z",
+  "id": "labourers-daughters-from-kashi-make-up-team-for-national-2e77db"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "मुरादाबाद के पीतल निर्यातक जर्मनी के एम्बियन्ते मेले में तलाशेंगे नए खरीदार",
+   "summary": "29 जनवरी से दो फरवरी तक फ्रैंकफर्ट में लगने वाले मेले के लिए फर्नीचर, आईने और टेबलवेयर के नमूने तैयार हो रहे हैं।",
+   "body": [
+    "पीतलनगरी मुरादाबाद के निर्यातक जर्मनी के फ्रैंकफर्ट में लगने वाले एम्बियन्ते मेले में नए बाजार तलाशने की तैयारी में जुटे हैं। यह मेला 29 जनवरी से दो फरवरी तक चलेगा। निर्यातक पीतल, एल्युमिनियम, लोहे, लकड़ी और कांच से बने सामान के नमूने लेकर जाएंगे। इनमें सजावटी सामान, टेबलवेयर, आईने, कंसोल और छोटा फर्नीचर शामिल है।",
+    "निर्यातकों का कहना है कि वे मेले में नए ऑर्डर के साथ यह भी समझना चाहते हैं कि यूरोप के खरीदार कौन से डिजाइन, रंग और फिनिश पसंद कर रहे हैं। बताया गया है कि खरीदार कम दाम में अच्छी गुणवत्ता, आकर्षक डिजाइन और पर्यावरण के अनुकूल उत्पाद चाहते हैं।",
+    "अल्पाइन प्लस के एमडी और निर्यातक राजीव भंडूला ने बताया कि वे छोटे फर्नीचर, कंसोल और आईनों के नमूने ले जाएंगे और उन्हें अच्छे ऑर्डर की उम्मीद है। एक्सपोर्टर्स वॉयस एसोसिएशन के महासचिव विशाल अग्रवाल ने कहा कि अमेरिका और यूरोप के साथ हुए व्यापार समझौतों से निर्यात के नए मौके खुलेंगे। मुरादाबाद एसईजेड एक्सपोर्टर्स एसोसिएशन के अध्यक्ष विकास अरोड़ा ने कहा कि भारत-यूरोपीय संघ समझौते से ऑर्डर बढ़ने की उम्मीद है।",
+    "एमएचईए के अध्यक्ष नावेद उर रहमान ने बताया कि वे स्टॉल नहीं लगाएंगे, लेकिन खरीदारों से मिलकर मांग और डिजाइन के नए चलन को समझेंगे। मुरादाबाद का हस्तशिल्प उद्योग हजारों कारीगरों और मजदूरों की रोजी-रोटी से जुड़ा है।"
+   ]
+  },
+  "en": {
+   "headline": "Moradabad brass exporters to hunt for new buyers at Germany's Ambiente fair",
+   "summary": "Samples of furniture, mirrors and tableware are being readied for the Frankfurt fair, which runs from January 29 to February 2.",
+   "body": [
+    "Exporters from Moradabad, known as the brass city, are preparing to look for new markets at the Ambiente fair in Frankfurt, Germany, which runs from January 29 to February 2. They will take samples of products made from brass, aluminium, iron, wood and glass, including decorative items, tableware, mirrors, consoles and small furniture, across the dining, living, gifting and home decor categories.",
+    "Exporters say that besides new orders, they want to learn which designs, colours and finishes European buyers now prefer. Buyers are reportedly looking for good quality at lower prices, attractive designs and eco-friendly products.",
+    "Rajeev Bhandula, an exporter and managing director of Alpine Plus, said he would take samples of small furniture, consoles and mirrors and expected good orders. Vishal Agarwal, general secretary of the Exporters Voice Association, said India's trade deals with the US and Europe should open up new export opportunities. Vikas Arora, president of the Moradabad SEZ Exporters Association, said he expected the India-EU agreement to raise order prospects.",
+    "Naved ur Rehman, president of the Moradabad Handicraft Exporters Association, said he would not set up a stall but would meet buyers to understand demand and new design trends. Moradabad's handicraft industry supports thousands of artisans and workers, and the European market is among its most important destinations."
+   ]
+  },
+  "district": "Moradabad",
+  "division": "Moradabad",
+  "category": "Business",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Amar Ujala: Moradabad exporters to seek new markets at the Ambiente fair",
+    "url": "https://www.amarujala.com/uttar-pradesh/moradabad/exporters-from-the-brass-city-to-seek-new-markets-at-the-ambiente-fair-moradabad-news-c-15-mbd1028-1061430-2026-12-21"
+   },
+   {
+    "name": "Business Standard: Uttar Pradesh plans export push",
+    "url": "https://business-standard.com/economy/uttar-pradesh/uttar-pradesh-plans-export-push-seeks-to-leverage-global-trade-deals-126122100801_1.html"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.070Z",
+  "id": "moradabad-brass-exporters-to-hunt-for-new-buyers-at-b226aa"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "यूपी पर्यटन निगम का नया पोर्टल, देशभर के ट्रैवल एजेंट बेच सकेंगे टूर पैकेज",
+   "summary": "होटल बुकिंग पर 15 फीसदी तक कमीशन मिलेगा; पंजीकरण के लिए पैन, जीएसटी और दो हजार रुपये फीस जरूरी है।",
+   "body": [
+    "उत्तर प्रदेश राज्य पर्यटन विकास निगम (यूपीएसटीडीसी) ने डिजिटल जनरल सेल्स एजेंट (जीएसए) पोर्टल शुरू किया है। इसके जरिए देशभर के ट्रैवल एजेंट और टूर ऑपरेटर निगम के होटलों की बुकिंग कर सकेंगे और उसके टूर पैकेज बेच सकेंगे। पर्यटन और संस्कृति मंत्री जयवीर सिंह ने कहा कि इससे यूपी के पर्यटन को देश और विदेश के बाजारों तक पहुंचाने में मदद मिलेगी।",
+    "ट्रैवल एजेंसी, टूर ऑपरेटर और पर्यटन से जुड़ी दूसरी संस्थाएं इसमें पंजीकरण करा सकती हैं। इसके लिए वैध पैन और जीएसटी पंजीकरण, दफ्तर का प्रमाणित पता और कम से कम एक साल का अनुभव चाहिए। डीपीआईआईटी से मान्यता प्राप्त स्टार्टअप को अनुभव की शर्त से छूट है। आवेदन फीस दो हजार रुपये है और 15 कार्यदिवस में आवेदन निपटाया जाएगा। पंजीकरण दो साल के लिए होगा।",
+    "नए एजेंट पहले 'एम्पैनल्ड सेल्स एजेंट' होंगे, जिनका सालाना बिक्री लक्ष्य दो लाख रुपये है। अच्छा काम करने वालों को 'प्रिफर्ड सेल्स एजेंट' बनाया जाएगा, जिनका लक्ष्य चार लाख रुपये होगा। होटल बुकिंग पर 10 से 15 फीसदी और टूर पैकेज पर पांच से सात फीसदी कमीशन मिलेगा। लक्ष्य पूरा करने पर पांच फीसदी तक अतिरिक्त प्रोत्साहन भी मिलेगा।",
+    "एजेंटों को डिजिटल वॉलेट में कम से कम 25 हजार रुपये रखने होंगे और निगम की तय दरों पर ही बिक्री करनी होगी। निगम के एमडी आशीष कुमार ने बताया कि आवेदन यूपीएसटीडीसी की वेबसाइट पर किया जा सकता है।"
+   ]
+  },
+  "en": {
+   "headline": "UP tourism corporation's new portal lets travel agents nationwide sell its packages",
+   "summary": "Agents can earn up to 15 per cent commission on hotel bookings; registration needs PAN, GST and a Rs 2,000 fee.",
+   "body": [
+    "The Uttar Pradesh State Tourism Development Corporation (UPSTDC) has launched a digital General Sales Agent (GSA) portal through which travel agents and tour operators from across the country can book the corporation's hotels and sell its tour packages. Tourism and Culture Minister Jaiveer Singh said the move would help take UP's tourism products to wider markets in India and abroad.",
+    "Travel agencies, tour operators and other tourism businesses can register. They need valid PAN and GST registration, a certified office address and at least one year of experience, a condition waived for startups recognised by DPIIT. The application fee is Rs 2,000, applications will be processed within 15 working days, and registration will be valid for two years.",
+    "New agents will start as Empanelled Sales Agents with an annual sales target of Rs 2 lakh, and strong performers can become Preferred Sales Agents with a target of Rs 4 lakh. Commission will be 10 to 15 per cent on hotel bookings and 5 to 7 per cent on tour packages, with up to 5 per cent extra for meeting annual targets. Agents will also get co-branding and a place in tourism fairs and campaigns.",
+    "Agents must keep at least Rs 25,000 in a digital wallet and sell only at UPSTDC's fixed rates, without extra charges or discounts of their own. Managing Director Ashish Kumar said applications can be made on the UPSTDC website."
+   ]
+  },
+  "district": "Lucknow",
+  "division": "Lucknow",
+  "category": "Business",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Amar Ujala: UPSTDC launches digital General Sales Agent portal",
+    "url": "https://www.amarujala.com/lucknow/upstdc-has-launched-a-digital-general-sales-agent-portal-2026-12-21"
+   },
+   {
+    "name": "Amrit Vichar: UP Tourism GSA portal, agents to get up to 15% commission",
+    "url": "https://www.amritvichar.com/uttar-pradesh/lucknow/upst%E2%80%8B%E2%80%8Bdc-gsa-portal-travel-agents-commission-tourism/article-602888"
+   },
+   {
+    "name": "Newstrack: UPSTDC GSA portal",
+    "url": "https://newstrack.com/uttar-pradesh/lucknow/uttarpradesh-upstdc-gsa-portal-registration-tourism-agents-15-percent-commission-656740"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.069Z",
+  "id": "up-tourism-corporation-s-new-portal-lets-travel-agents-d16e8d"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "यूपी में 24 दिसंबर तक घना कोहरा और ठंड, क्रिसमस पर बारिश के आसार",
+   "summary": "18 जिलों में बेहद घने कोहरे का ऑरेंज अलर्ट है; प्रयागराज में कक्षा आठ तक के स्कूल अब सुबह नौ बजे से खुलेंगे।",
+   "body": [
+    "मौसम विभाग के मुताबिक उत्तर प्रदेश में 24 दिसंबर तक घना कोहरा और दिन में भी ठंड का असर बना रहेगा। सहारनपुर, बिजनौर, मुरादाबाद, रामपुर, बरेली, पीलीभीत, लखीमपुर खीरी, बहराइच, श्रावस्ती, गोंडा, बलरामपुर, बस्ती, संतकबीरनगर, गोरखपुर, देवरिया, सिद्धार्थनगर, महराजगंज और कुशीनगर में बेहद घने कोहरे का ऑरेंज अलर्ट जारी किया गया है। कुछ जगहों पर दिखना लगभग बंद हो सकता है।",
+    "लखनऊ, कानपुर, वाराणसी, प्रयागराज, आगरा, मेरठ, गाजियाबाद, नोएडा और अयोध्या समेत करीब 50 जिलों में घने कोहरे का पीला अलर्ट है। विभाग ने कहा है कि 23 दिसंबर की रात से एक पश्चिमी विक्षोभ असर दिखाएगा। इसके चलते 25 दिसंबर को कुछ इलाकों में गरज-चमक के साथ बारिश हो सकती है और 26 दिसंबर को पश्चिमी और पूर्वी यूपी के कई जिलों में बारिश के आसार हैं।",
+    "ठंड को देखते हुए प्रयागराज में बेसिक शिक्षा अधिकारी अनिल कुमार ने प्री-प्राइमरी से कक्षा आठ तक के सभी स्कूलों का समय बदल दिया है। जिलाधिकारी के निर्देश पर जारी आदेश के मुताबिक 21 दिसंबर से ये स्कूल सुबह नौ बजे खुलेंगे। आदेश परिषदीय, सहायता प्राप्त, मदरसा, सीबीएसई और आईसीएसई समेत सभी बोर्ड के स्कूलों पर लागू है।",
+    "कोहरे के कारण सड़क और रेल यातायात पर असर पड़ रहा है। प्रशासन ने लोगों से धीमी रफ्तार में गाड़ी चलाने, फॉग लाइट इस्तेमाल करने और बंद कमरे में अंगीठी या हीटर जलाकर न सोने की अपील की है।"
+   ]
+  },
+  "en": {
+   "headline": "Dense fog and cold to grip UP till December 24; rain likely around Christmas",
+   "summary": "Eighteen districts are on orange alert for very dense fog; schools up to Class 8 in Prayagraj now open at 9 am.",
+   "body": [
+    "Dense fog and cold-day conditions will continue across Uttar Pradesh until December 24, according to the Meteorological Department. An orange alert for very dense fog has been issued for Saharanpur, Bijnor, Moradabad, Rampur, Bareilly, Pilibhit, Lakhimpur Kheri, Bahraich, Shravasti, Gonda, Balrampur, Basti, Sant Kabir Nagar, Gorakhpur, Deoria, Siddharthnagar, Maharajganj and Kushinagar, where visibility may drop to nearly zero in places.",
+    "About 50 other districts, including Lucknow, Kanpur, Varanasi, Prayagraj, Agra, Meerut, Ghaziabad, Noida and Ayodhya, are under a yellow alert for dense fog. The department said a western disturbance is expected to take effect from the night of December 23. Some areas may get rain with thunder and lightning on December 25, and rain is likely in several districts of western and eastern UP on December 26.",
+    "Because of the cold, Prayagraj's Basic Shiksha Adhikari Anil Kumar has changed the timings of all schools from pre-primary to Class 8. Under the order, issued on the District Magistrate's instructions, these schools open at 9 am from December 21. It covers council, aided, madrasa, CBSE, ICSE and all other board schools in the district.",
+    "Fog is disrupting road and rail traffic across the state. District administrations have advised people to drive slowly, use fog lights, and not to sleep in closed rooms with coal braziers or heaters burning."
+   ]
+  },
+  "district": "Uttar Pradesh",
+  "division": "State",
+  "category": "Weather",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "The Reader: UP weather, dense fog and cold day conditions to continue till Dec 24",
+    "url": "https://thereader.ai/news/politics/up-weather-dense-fog-cold-day-conditions-to-continue-till-dec-24-rain-likely-on-christmas-6b289d4f9140c0259856dbb6"
+   },
+   {
+    "name": "Amar Ujala: Prayagraj school timings changed due to cold wave",
+    "url": "https://www.amarujala.com/uttar-pradesh/allahabad/prayagraj-school-timings-changed-due-to-cold-wave-classes-up-to-8-to-start-at-9-am-from-dec-21-2026-12-21"
+   },
+   {
+    "name": "The Week: IMD issues red alert for UP as dense fog disrupts movement",
+    "url": "https://www.theweek.in/news/india/2026/12/20/imd-issued-red-alert-for-up-as-dense-fog-chilly-weather-disrupts-movement-across-state.html"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.068Z",
+  "id": "dense-fog-and-cold-to-grip-up-till-december-76b381"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "प्रयागराज माघ मेला क्षेत्र में सेना की गाड़ी से कुचलकर युवक की मौत",
+   "summary": "मध्य प्रदेश के रीवा जिले का रहने वाला बाल गोपाल अस्थायी पुलिस लाइन के सामने हादसे का शिकार हुआ; दारागंज पुलिस जांच कर रही है।",
+   "body": [
+    "प्रयागराज में माघ मेला क्षेत्र में सोमवार को सेना की एक गाड़ी की चपेट में आने से एक युवक की मौत हो गई। हादसा मेला क्षेत्र में बनी अस्थायी पुलिस लाइन के सामने हुआ। मृतक की पहचान मध्य प्रदेश के रीवा जिले के टिकरी के रहने वाले बाल गोपाल के रूप में हुई है।",
+    "पुलिस के मुताबिक गाड़ी की टक्कर से युवक गंभीर रूप से घायल हो गया था। उसे तुरंत अस्पताल ले जाया गया, जहां डॉक्टरों ने उसे मृत घोषित कर दिया। दारागंज थाना पुलिस ने शव को कब्जे में लेकर पोस्टमार्टम के लिए भेजा है और मामले की जांच शुरू कर दी है। परिवार को सूचना दे दी गई है। हादसा कैसे हुआ और गाड़ी कौन चला रहा था, यह जांच के बाद ही साफ होगा।",
+    "संगम की रेती पर इन दिनों माघ मेले की तैयारियां जोरों पर हैं। खाक चौक में संतों के शिविर बसने लगे हैं और जमीन आवंटन का काम चल रहा है। मेला क्षेत्र में दिन भर ट्रैक्टर, ट्रक और दूसरी भारी गाड़ियां सामान लेकर आती-जाती हैं, जिससे पैदल चलने वालों के लिए खतरा बढ़ जाता है।",
+    "सुबह और रात में घने कोहरे के कारण भी देखना मुश्किल हो रहा है। लोगों का कहना है कि मेला क्षेत्र में भारी वाहनों की रफ्तार पर रोक और पैदल चलने वालों के लिए अलग रास्ते की जरूरत है, ताकि श्रद्धालुओं के आने से पहले ऐसे हादसे रोके जा सकें।"
+   ]
+  },
+  "en": {
+   "headline": "Youth run over by Army vehicle in Prayagraj's Magh Mela area",
+   "summary": "Bal Gopal of Rewa in Madhya Pradesh died in front of the temporary police lines; Daraganj police are investigating.",
+   "body": [
+    "A young man was killed on Monday after being run over by an Army vehicle in the Magh Mela area of Prayagraj, police said. The accident happened in front of the temporary police lines set up in the fair area. The victim was identified as Bal Gopal, a resident of Tikri in Rewa district of Madhya Pradesh.",
+    "According to police, he was seriously injured in the accident and was rushed to hospital, where doctors declared him dead. Daraganj police took the body into custody, sent it for post-mortem and began an investigation. His family has been informed. How the accident happened and who was driving the vehicle will be known only after the inquiry.",
+    "Preparations for the Magh Mela are in full swing on the sands near the Sangam. Camps of saints have started coming up at Khak Chowk, and allotment of land is under way. Tractors, trucks and other heavy vehicles carrying material move through the fair area through the day, which increases the risk for people on foot.",
+    "Dense fog in the mornings and at night is also reducing visibility. Local people say speed limits for heavy vehicles and separate paths for pedestrians are needed in the fair area to prevent such accidents before the bathing days bring large crowds of pilgrims."
+   ]
+  },
+  "district": "Prayagraj",
+  "division": "Prayagraj",
+  "category": "Transport",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Amar Ujala: Youth killed after being run over by an Army vehicle at Magh Mela",
+    "url": "https://www.amarujala.com/uttar-pradesh/allahabad/crime/youth-killed-after-being-run-over-by-an-army-vehicle-at-magh-mela-2026-12-21"
+   },
+   {
+    "name": "Amar Ujala: Saints begin gathering at Khak Chowk for Magh Mela",
+    "url": "https://www.amarujala.com/uttar-pradesh/allahabad/prayagraj-magh-mela-saints-begin-gathering-at-khak-chowk-a-tent-city-starts-taking-shape-on-the-sands-2026-12-21"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.067Z",
+  "id": "youth-run-over-by-army-vehicle-in-prayagraj-s-d40455"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "लखनऊ नगर निगम का 3,830 करोड़ का बजट तैयार, सड़कों पर सबसे ज्यादा खर्च",
+   "summary": "2027-28 के मूल बजट में निर्माण कार्यों के लिए 1,304 करोड़ और सफाई व्यवस्था के लिए 588 करोड़ रुपये रखे गए हैं; मसौदा कार्यकारिणी को भेजा गया है।",
+   "body": [
+    "लखनऊ नगर निगम ने वित्त वर्ष 2027-28 के लिए करीब 3,830 करोड़ रुपये के खर्च वाला मूल बजट तैयार कर लिया है। ठीक-ठीक आंकड़ा 3,828.96 करोड़ रुपये है। इसका मसौदा मंजूरी के लिए नगर निगम कार्यकारिणी समिति को भेजा गया है। बजट में कुल आय 5,408.30 करोड़ रुपये आंकी गई है।",
+    "सबसे बड़ा हिस्सा निर्माण कार्यों का है, जिसके लिए 1,304 करोड़ रुपये रखे गए हैं। इसमें सड़कों की मरम्मत और नवीनीकरण के लिए 326 करोड़, निर्माण और दूसरी देनदारियों के लिए 425 करोड़, इन्फ्रास्ट्रक्चर फंड के कामों के लिए 180 करोड़, नाले, पुलिया और पुलों के लिए 50 करोड़ और सीएम ग्रिड योजना के लिए 300 करोड़ रुपये प्रस्तावित हैं।",
+    "सफाई और जल निकासी पर 588 करोड़ रुपये खर्च होंगे। इसमें ठोस कचरा प्रबंधन के लिए 330 करोड़, सफाई के लिए 150 करोड़ और नालों की सफाई के लिए 15 करोड़ रुपये हैं। गौशालाओं के लिए 35 करोड़, शूटिंग रेंज के लिए 50 करोड़, स्वास्थ्य और पशु चिकित्सा के लिए 148.30 करोड़ और शिक्षा के लिए 36.90 करोड़ रुपये रखे गए हैं। पेंशन पर 130 करोड़ रुपये खर्च होंगे।",
+    "सरकारी योजनाओं में समग्र विकास निधि के लिए 80 करोड़ और मुख्यमंत्री नगर सृजन और विश्व नगरोदय योजनाओं के लिए 50-50 करोड़ रुपये रखे गए हैं। कार्यकारिणी और फिर सदन से मंजूरी मिलने के बाद यह बजट लागू होगा। शहर के लोगों को उम्मीद है कि इससे टूटी सड़कों और जलभराव की समस्या कम होगी।"
+   ]
+  },
+  "en": {
+   "headline": "Lucknow civic body drafts Rs 3,830 crore budget; roads get the biggest share",
+   "summary": "The 2027-28 draft sets aside Rs 1,304 crore for public works and Rs 588 crore for sanitation; it has gone to the executive committee for approval.",
+   "body": [
+    "The Lucknow Municipal Corporation has prepared a draft budget with proposed spending of about Rs 3,830 crore, or Rs 3,828.96 crore to be exact, for the financial year 2027-28. The draft has been sent to the corporation's executive committee for approval. Total income for the year has been estimated at Rs 5,408.30 crore.",
+    "Public works take the largest share at Rs 1,304 crore. This includes Rs 326 crore for repairing and renewing roads, Rs 425 crore for construction and other obligations, Rs 180 crore for works under the infrastructure fund, Rs 50 crore for drains, culverts and bridges, and Rs 300 crore for the CM Grid scheme.",
+    "Sanitation and drainage have been allotted Rs 588 crore, including Rs 330 crore for solid waste management, Rs 150 crore for cleaning and Rs 15 crore for desilting drains. The draft also proposes Rs 35 crore for cow shelters, Rs 50 crore for a shooting range, Rs 148.30 crore for health and veterinary services, Rs 36.90 crore for education and Rs 130 crore for pensions.",
+    "Among state schemes, Rs 80 crore is earmarked for the Samagra Vikas Nidhi and Rs 50 crore each for the Mukhyamantri Nagar Srijan and Vishwa Nagarodaya schemes. The budget will take effect after approval by the executive committee and then the full house. Residents hope the spending will ease the city's problems with broken roads and waterlogging."
+   ]
+  },
+  "district": "Lucknow",
+  "division": "Lucknow",
+  "category": "Civic",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amar Ujala: Budget of Rs 3,830 crore prepared for Lucknow",
+    "url": "https://www.amarujala.com/lucknow/budget-of-rs-3830-crore-prepared-city-transformation-to-gain-momentum-lucknow-news-c-13-lko1070-2060031-2026-12-21"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.066Z",
+  "id": "lucknow-civic-body-drafts-rs-3-830-crore-budget-aa01d8"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "नए व्यापार समझौतों के सहारे निर्यात बढ़ाने की तैयारी में उत्तर प्रदेश",
+   "summary": "प्रदेश का माल निर्यात अभी 23 अरब डॉलर का है; यूरोपीय संघ सबसे बड़ा बाजार है, जहां 6.2 अरब डॉलर का सामान जाता है।",
+   "body": [
+    "उत्तर प्रदेश सरकार भारत के नए अंतरराष्ट्रीय व्यापार समझौतों का फायदा उठाकर प्रदेश का निर्यात बढ़ाने की योजना बना रही है। अभी प्रदेश से हर साल करीब 23 अरब डॉलर का माल विदेश जाता है। अमेरिका के साथ प्रस्तावित अंतरिम व्यापार समझौता, यूरोपीय संघ के साथ मुक्त व्यापार समझौता, कनाडा के साथ सीईपीए और ब्रिटेन के साथ सीईटीए से कपड़ा, चमड़ा, जूते-चप्पल, खाद्य प्रसंस्करण और इलेक्ट्रिकल सामान को बढ़ावा मिलने की उम्मीद है।",
+    "प्रदेश ने बिजली की मशीनरी, चमड़ा, कपड़ा, कालीन, लोहे और स्टील के सामान, रसायन, फर्नीचर और जूतों को निर्यात बढ़ाने के लिए खास क्षेत्र माना है। यूरोपीय संघ प्रदेश का सबसे बड़ा बाजार है, जहां 6.2 अरब डॉलर यानी कुल निर्यात का 27.3 फीसदी सामान जाता है। ब्रिटेन को 1.3 अरब डॉलर का निर्यात होता है, जिसमें सबसे बड़ा हिस्सा तैयार कपड़ों का है।",
+    "एमएसएमई और निर्यात प्रोत्साहन विभाग के प्रमुख सचिव शशि भूषण लाल सुशील ने कहा कि भारत के व्यापार समझौते निर्यातकों को दुनिया के बाजारों तक पहुंचने का मौका दे रहे हैं और प्रदेश अपनी अर्थव्यवस्था को निवेश और निर्यात के लक्ष्यों से जोड़ रहा है।",
+    "इंडो-अमेरिकन चैंबर ऑफ कॉमर्स के यूपी चैप्टर के चेयरमैन मुकेश बहादुर सिंह ने सुझाव दिया कि भारत-अमेरिका निर्यात प्रोत्साहन सेल बने, जिलेवार अवसरों का डेटाबेस तैयार हो, आम और प्रसंस्कृत खाद्य के लिए मजबूत कोल्ड चेन बने और छोटे उद्योगों को निर्यात कर्ज में मदद मिले।"
+   ]
+  },
+  "en": {
+   "headline": "Uttar Pradesh plans export push riding on India's new trade deals",
+   "summary": "The state's merchandise exports stand at $23 billion; the EU is its biggest market at $6.2 billion.",
+   "body": [
+    "The Uttar Pradesh government is preparing to use India's new international trade agreements to raise the state's exports, which currently stand at about $23 billion a year. The proposed interim trade deal with the United States, the free trade agreement with the European Union, the CEPA with Canada and the India-UK CETA are expected to help textiles, leather, footwear, food processing and electrical goods.",
+    "The state has identified electrical machinery, leather, textiles, carpets, iron and steel products, organic chemicals, furniture and footwear as key sectors for growth. The EU is its largest overseas market, taking $6.2 billion or 27.3 per cent of total exports, with Germany, the Netherlands, Spain, France and Italy among the leading destinations. Exports to the UK are worth $1.3 billion, led by garments and electrical machinery.",
+    "Shashi Bhushan Lal Sushil, Principal Secretary for MSME and Export Promotion, said India's trade agreements were giving exporters access to global markets and that the state was aligning its economy with investment and export goals.",
+    "Mukesh Bahadur Singh, chairman of the UP chapter of the Indo-American Chamber of Commerce, suggested an Indo-US export promotion cell, a district-wise database of export opportunities, a strong cold chain for mangoes and processed food, export credit for small units, and buyer-seller meets with US importers. Better global access could give a significant lift to the state's large MSME sector."
+   ]
+  },
+  "district": "Uttar Pradesh",
+  "division": "State",
+  "category": "Business",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Business Standard: Uttar Pradesh plans export push, seeks to leverage global trade deals",
+    "url": "https://business-standard.com/economy/uttar-pradesh/uttar-pradesh-plans-export-push-seeks-to-leverage-global-trade-deals-126122100801_1.html"
+   },
+   {
+    "name": "Amar Ujala: Moradabad exporters to seek new markets at Ambiente fair",
+    "url": "https://www.amarujala.com/uttar-pradesh/moradabad/exporters-from-the-brass-city-to-seek-new-markets-at-the-ambiente-fair-moradabad-news-c-15-mbd1028-1061430-2026-12-21"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.065Z",
+  "id": "uttar-pradesh-plans-export-push-riding-on-india-s-d77a65"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "लखनऊ में केंद्र के जेनेसिस इन्वेस्टर कनेक्ट में 50 से ज्यादा स्टार्टअप और 20 निवेशक मिले",
+   "summary": "करीब तीन-चौथाई संस्थापक छोटे शहरों से थे और लगभग एक-चौथाई महिलाएं थीं; डीप-टेक स्टार्टअप के लिए 7.5 करोड़ तक की मदद की योजना बताई गई।",
+   "body": [
+    "केंद्रीय इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (मेइटी) के मेइटी स्टार्टअप हब ने सोमवार को लखनऊ में 'जेनेसिस इन्वेस्टर कनेक्ट' सीरीज का पहला आयोजन किया। इसमें 50 से ज्यादा स्टार्टअप और 20 निवेशक शामिल हुए। संस्थापकों ने निवेशकों से आमने-सामने बैठकर अपने कारोबार के बारे में बताया, सुझाव लिए और निवेश की संभावनाओं पर बात की।",
+    "आयोजकों के मुताबिक करीब तीन-चौथाई संस्थापक टियर-2 और टियर-3 शहरों से थे और लगभग एक-चौथाई महिलाएं थीं। स्टार्टअप शुरुआती दौर से लेकर सीरीज-ए स्तर तक के थे। इस सीरीज का मकसद महानगरों से बाहर के उद्यमियों को पूंजी, मार्गदर्शन और बाजार तक पहुंच दिलाना है।",
+    "मंत्रालय के संयुक्त सचिव कृष्ण कुमार सिंह ने कहा कि डीप-टेक, शोध और पेटेंट जैसी बौद्धिक संपदा में ज्यादा निवेश होना चाहिए और सेवा आधारित मॉडल से आगे बढ़कर उत्पाद बनाने पर जोर देना होगा। मेइटी स्टार्टअप हब के सीईओ पन्नीरसेल्वम मदनगोपाल ने कहा कि स्टार्टअप के लिए सबसे जरूरी चीज ग्राहक हैं और तकनीक तभी काम की है जब वह लोगों की जिंदगी बेहतर बनाए।",
+    "कार्यक्रम में बताया गया कि 490 करोड़ रुपये की जेनेसिस योजना छोटे शहरों के स्टार्टअप को फंडिंग, इनक्यूबेशन और विस्तार में मदद देती है। 'अदम्य' कार्यक्रम के तहत राष्ट्रीय महत्व की समस्याओं पर काम करने वाले डीप-टेक स्टार्टअप को 7.5 करोड़ रुपये तक की मदद मिल सकती है।"
+   ]
+  },
+  "en": {
+   "headline": "Over 50 startups meet 20 investors at MeitY's GENESIS Investor Connect in Lucknow",
+   "summary": "About three-fourths of the founders came from smaller cities and nearly a quarter were women; a scheme offering up to Rs 7.5 crore for deep-tech startups was highlighted.",
+   "body": [
+    "The MeitY Startup Hub of the Union Ministry of Electronics and Information Technology held the first edition of its GENESIS Investor Connect series in Lucknow on Monday, bringing together more than 50 startups and 20 investors. Founders pitched their businesses in one-on-one meetings, received feedback and explored funding opportunities.",
+    "According to the organisers, nearly three-fourths of the founders came from Tier-II and Tier-III cities and nearly a quarter were women. The startups ranged from pre-seed to Series A stage. The series aims to widen access to capital, mentoring and markets for entrepreneurs outside the metros.",
+    "MeitY Joint Secretary Krishan Kumar Singh called for more investment in deep technology, research and intellectual property, and for a shift from service-led to product-led business models. MeitY Startup Hub chief executive Panneerselvam Madanagopal said customers were the most important part of a startup and that technology was valuable only if it improved people's lives. He named mentorship, market access and money as the three key enablers of growth.",
+    "Speakers outlined the GENESIS scheme, which has a total outlay of Rs 490 crore to support startups in smaller cities through funding, incubation and scale-up help. Under a separate programme, ADAMYA, deep-tech startups working on problems of national importance can receive up to Rs 7.5 crore to develop and deploy their solutions."
+   ]
+  },
+  "district": "Lucknow",
+  "division": "Lucknow",
+  "category": "Business",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "The Tribune (ANI): MeitY's GENESIS Investor Connect brings together over 50 startups, 20 investors in Lucknow",
+    "url": "https://www.tribuneindia.com/news/business/meitys-genesis-investor-connect-brings-together-over-50-startups-20-investors-in-lucknow"
+   },
+   {
+    "name": "The Statesman: GENESIS Investor Connect debuts in Lucknow",
+    "url": "https://www.thestatesman.com/business/meity-startup-hubs-genesis-investor-connect-powered-by-assocham-debuts-in-lucknow-opening-doors-to-capital-for-50-startups-and-20-investors-1503674767.html"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.063Z",
+  "id": "over-50-startups-meet-20-investors-at-meity-s-578a27"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "सहारनपुर में 1.76 करोड़ की स्मैक के साथ तस्कर गिरफ्तार, 10 मुकदमे पहले से दर्ज",
+   "summary": "गंगोह पुलिस ने 882 ग्राम स्मैक बरामद की; पुलिस के मुताबिक आरोपी का नेटवर्क मुरादाबाद से बरेली और उत्तराखंड सीमा तक फैला है।",
+   "body": [
+    "सहारनपुर की गंगोह थाना पुलिस ने सोमवार को एक नशा तस्कर को 882 ग्राम स्मैक के साथ गिरफ्तार किया। पुलिस के मुताबिक बरामद स्मैक की अंतरराष्ट्रीय बाजार में कीमत करीब 1.76 करोड़ रुपये है। आरोपी की पहचान बाढ़ीमाजरा गांव के जुल्फान के रूप में हुई है। उसे बानूखेड़ी गांव की ओर जाने वाले रास्ते पर पकड़ा गया।",
+    "एसएसपी अभिनंदन सिंह ने बताया कि यह गिरफ्तारी नशे के खिलाफ चल रहे 'ऑपरेशन सवेरा' के तहत हुई है। आरोपी पर 2015 से 2023 के बीच गंगोह थाने में 10 मुकदमे दर्ज हैं। इनमें 2022 के एनडीपीएस एक्ट के दो मामले, गैंगस्टर एक्ट और आर्म्स एक्ट के मामले शामिल हैं। अब उसके खिलाफ एनडीपीएस एक्ट में नया केस दर्ज किया गया है।",
+    "पुलिस का कहना है कि आरोपी का नेटवर्क मुरादाबाद से बरेली तक फैला है। सहारनपुर, शामली, मुजफ्फरनगर और उत्तराखंड से सटे जिलों में भी वह माल पहुंचाता था। पुलिस अब यह पता लगा रही है कि स्मैक कहां से आई और किसे दी जानी थी।",
+    "एसएसपी ने कहा कि आरोपी की संपत्ति और कमाई के स्रोतों की जांच होगी। नशे के कारोबार से बनाई गई संपत्ति की पहचान कर नियमों के तहत उसे जब्त किया जाएगा। जिले में नशा तस्करों के खिलाफ अभियान आगे भी जारी रहेगा।"
+   ]
+  },
+  "en": {
+   "headline": "Smack worth Rs 1.76 crore seized in Saharanpur; accused faces 10 earlier cases",
+   "summary": "Gangoh police recovered 882 grams of the drug; police say the accused's network stretched from Moradabad to Bareilly and the Uttarakhand border.",
+   "body": [
+    "Police in Saharanpur's Gangoh area on Monday arrested an alleged drug peddler with 882 grams of smack, a crude form of heroin, valued at about Rs 1.76 crore in the international market. The accused was identified as Julfan of Badhimajra village and was caught on the road leading to Banukhedi village, police said.",
+    "Senior Superintendent of Police Abhinandan Singh said the arrest was made under Operation Savera, the district's ongoing drive against drug trafficking. Ten cases were registered against the accused at Gangoh police station between 2015 and 2023, including two under the Narcotic Drugs and Psychotropic Substances (NDPS) Act from 2022 and cases under the Gangster Act and the Arms Act. A fresh case has been registered under the NDPS Act.",
+    "According to police, the accused's network stretched from Moradabad to Bareilly and also covered Saharanpur, Shamli, Muzaffarnagar and districts bordering Uttarakhand. Investigators are now trying to find out where the consignment came from and to whom it was to be delivered.",
+    "The SSP said the accused's assets and sources of income would be investigated, and any property found to have been built from the drug trade would be identified and attached under the rules. He said the campaign against drug smugglers would continue across the district."
+   ]
+  },
+  "district": "Saharanpur",
+  "division": "Saharanpur",
+  "category": "Crime",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amar Ujala: Saharanpur drug smuggler arrested with smack worth Rs 1.76 crore",
+    "url": "https://www.amarujala.com/uttar-pradesh/saharanpur/saharanpur-drug-smuggler-arrested-with-smack-worth-1-76-crore-network-spans-across-western-up-10-cases-2026-12-21"
+   },
+   {
+    "name": "ThePrint (PTI): Drug peddler arrested with 882 gm heroin in Saharanpur",
+    "url": "https://theprint.in/india/up-drug-peddler-arrested-with-882-gm-heroin-worth-rs-1-76-cr-in-saharanpur/3132634"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.062Z",
+  "id": "smack-worth-rs-1-76-crore-seized-in-saharanpur-0f3cc2"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "अलीगढ़ के राजकीय आईटीआई में 24 दिसंबर को रोजगार मेला, 2000 से ज्यादा पदों पर भर्ती",
+   "summary": "50 से ज्यादा कंपनियां आएंगी; हाईस्कूल पास से लेकर एमबीए तक के युवा हिस्सा ले सकेंगे, पहले पोर्टल पर पंजीकरण जरूरी है।",
+   "body": [
+    "अलीगढ़ में नौकरी की तलाश कर रहे युवाओं के लिए 24 दिसंबर को बड़ा मौका है। क्षेत्रीय सेवायोजन कार्यालय परिसर में बने राजकीय आईटीआई में उस दिन सुबह 10 बजे से रोजगार मेला लगेगा। इसे क्षेत्रीय सेवायोजन कार्यालय, मॉडल करियर सेंटर और राजकीय आईटीआई मिलकर लगा रहे हैं। मेले में 50 से ज्यादा कंपनियां करीब 2000 से ज्यादा पदों के लिए युवाओं का चयन करेंगी।",
+    "आने वाली कंपनियों में दिल्ली की एनआईआईटी, नोएडा की विजन इंडिया सर्विसेज और पेटीएम सर्विसेज, अलीगढ़ की ईएफएस प्राइवेट लिमिटेड और एचडीएफसी फाइनेंस, और देहरादून की एसआईएस शामिल हैं। सुरक्षा सेवा, मार्केटिंग, अकाउंटेंट, प्रोडक्शन एसोसिएट, कंप्यूटर ऑपरेटर, सेल्स और वेलनेस एडवाइजर, सुपरवाइजर, स्टोर इंचार्ज, पैकिंग इंचार्ज और टेलीकॉलर जैसे पदों पर भर्ती होगी।",
+    "हाईस्कूल और इंटर पास, स्नातक, परास्नातक, आईटीआई और डिप्लोमा धारक, बीटेक, बीबीए और एमबीए किए युवा इसमें हिस्सा ले सकते हैं। मेले में वही अभ्यर्थी शामिल हो पाएंगे जिन्होंने rojgaarsangam.up.gov.in या ncs.gov.in पोर्टल पर पंजीकरण कराया है।",
+    "अभ्यर्थियों को सभी शैक्षिक प्रमाणपत्रों की मूल और फोटोकॉपी, फोटो पहचान पत्र, दो फोटो, बायोडाटा और पंजीकरण कार्ड साथ लाना होगा। ज्यादा जानकारी के लिए युवा क्षेत्रीय सेवायोजन कार्यालय से संपर्क कर सकते हैं। वेतन की जानकारी पहले से नहीं दी गई है; यह कंपनी और पद के हिसाब से तय होगा। मेला सुबह 10 बजे शुरू होगा, इसलिए अभ्यर्थी कागजात के साथ समय से पहुंचें तो बेहतर रहेगा।"
+   ]
+  },
+  "en": {
+   "headline": "Job fair at Aligarh's government ITI on December 24 for over 2,000 posts",
+   "summary": "More than 50 companies will recruit candidates from high school pass to MBA; registration on the state job portal is required.",
+   "body": [
+    "Job seekers in Aligarh will get a chance at more than 2,000 posts on December 24, when a job fair will be held from 10 am at the government ITI on the Regional Employment Office campus. The fair is being organised jointly by the Regional Employment Office, the Model Career Centre and the government ITI, and more than 50 companies are expected to take part.",
+    "The companies include NIIT of Delhi, Vision India Services and Paytm Services of Noida, EFS Pvt Ltd and HDFC Finance of Aligarh, and SIS of Dehradun. They will recruit for posts such as security staff, marketing executive, accountant, production associate, computer operator, sales and wellness adviser, supervisor, store in-charge, packing in-charge and telecaller.",
+    "Candidates who have passed high school or intermediate, graduates and postgraduates, ITI and diploma holders, and those with BTech, BBA and MBA degrees can apply. Only candidates registered on the rojgaarsangam.up.gov.in or ncs.gov.in portals will be allowed to take part.",
+    "Applicants have to bring originals and photocopies of all their educational certificates, a photo identity card, two photographs, a resume and their registration card. Salaries were not announced in advance and will depend on the employer and the post. Further details are available from the Regional Employment Office in Aligarh."
+   ]
+  },
+  "district": "Aligarh",
+  "division": "Aligarh",
+  "category": "Jobs",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Amar Ujala: Job fair at government ITI in Aligarh on December 24",
+    "url": "https://www.amarujala.com/uttar-pradesh/aligarh/job-fair-at-government-iti-in-aligarh-on-december-24-2026-12-21"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.062Z",
+  "id": "job-fair-at-aligarh-s-government-iti-on-december-134738"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "काशी विद्यापीठ के आचार्य नरेंद्रदेव छात्रावास में दो छात्र गुटों के बीच पथराव",
+   "summary": "पुलिस मौके पर पहुंची तो छात्रों से उसकी भी धक्का-मुक्की हुई; विवाद की वजह अभी साफ नहीं है।",
+   "body": [
+    "वाराणसी के महात्मा गांधी काशी विद्यापीठ के आचार्य नरेंद्रदेव छात्रावास में सोमवार को छात्रों के दो गुट आपस में भिड़ गए। किसी बात पर शुरू हुआ झगड़ा बढ़ते-बढ़ते पथराव में बदल गया। दोनों ओर से पत्थर चलने से कुछ देर तक हॉस्टल परिसर में अफरा-तफरी मची रही और आसपास के छात्र इधर-उधर भागते दिखे।",
+    "सूचना मिलने पर पुलिस मौके पर पहुंची और हालात काबू में करने की कोशिश की। बताया गया है कि इस दौरान कुछ छात्रों की पुलिस से भी धक्का-मुक्की हुई। बाद में परिसर में पुलिस बल तैनात किया गया। झगड़े की असली वजह अभी सामने नहीं आई है और यह भी साफ नहीं है कि कोई छात्र घायल हुआ या नहीं। पुलिस और विश्वविद्यालय प्रशासन पूरे मामले की जानकारी जुटा रहे हैं।",
+    "काशी विद्यापीठ में छात्र गुटों के बीच झगड़े पहले भी होते रहे हैं। इसी साल मई में भी परिसर में दो गुटों के बीच मारपीट के बाद भारी पुलिस बल बुलाना पड़ा था। छात्रावासों में बाहरी लोगों के आने-जाने और कमरों पर कब्जे को लेकर भी पहले शिकायतें उठती रही हैं।",
+    "विश्वविद्यालय में इन दिनों पढ़ाई और परीक्षाओं का समय चल रहा है। छात्रों और अभिभावकों का कहना है कि ऐसी घटनाओं से माहौल खराब होता है, इसलिए हॉस्टल में सुरक्षा और निगरानी बढ़ाई जानी चाहिए। विश्वविद्यालय प्रशासन की ओर से अभी कोई आधिकारिक बयान नहीं आया है।"
+   ]
+  },
+  "en": {
+   "headline": "Students clash and throw stones at Kashi Vidyapeeth hostel in Varanasi",
+   "summary": "Students also scuffled with police who arrived to restore order at the Acharya Narendra Dev hostel; the cause of the dispute is not yet clear.",
+   "body": [
+    "Two groups of students clashed on Monday at the Acharya Narendra Dev hostel of Mahatma Gandhi Kashi Vidyapeeth in Varanasi. A quarrel over an as yet unknown issue escalated into stone-throwing from both sides, and the hostel premises were in chaos for some time as other students ran for cover.",
+    "Police reached the campus after being alerted and tried to bring the situation under control. Some students also scuffled with the officers, according to reports, and a police force was later deployed on the campus. The exact reason for the dispute has not come out, and it is not yet clear whether anyone was hurt. Police and the university administration are gathering details.",
+    "Clashes between student groups are not new at Kashi Vidyapeeth. In May this year, heavy police deployment was needed on the campus after a fight between two groups. There have also been past complaints about outsiders entering hostels and rooms being occupied by people who are not allotted them.",
+    "The clash comes at a time when classes and examinations are under way at the university. Students and parents say such incidents spoil the atmosphere on campus and that security and monitoring in the hostels should be stepped up. The university administration had not issued an official statement by Monday evening."
+   ]
+  },
+  "district": "Varanasi",
+  "division": "Varanasi",
+  "category": "Education",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Amar Ujala: Stone pelting between two groups of students at Kashi Vidyapeeth hostel",
+    "url": "https://www.amarujala.com/uttar-pradesh/varanasi/varanasi-stone-pelting-between-two-groups-of-students-at-acharya-narendra-dev-hostel-of-kashi-vidyapeeth-2026-12-21"
+   },
+   {
+    "name": "Patrika: MGKVP students clash, stone pelting",
+    "url": "https://www.patrika.com/varanasi-news/mgkvp-university-students-clash-stone-pelting-varanasi-21269038"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.060Z",
+  "id": "students-clash-and-throw-stones-at-kashi-vidyapeeth-hostel-bdce72"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "प्रधानमंत्री के दौरे पर वाराणसी में मंगलवार को 34 जगह डायवर्जन, सुबह सात बजे से भारी वाहन बंद",
+   "summary": "हरहुआ, रखौना और गंजारी के आसपास कार्यक्रम को देखते हुए सिटी बसें, ऑटो और ई-रिक्शा कई रास्तों पर नहीं चलेंगे; एंबुलेंस को छूट रहेगी।",
+   "body": [
+    "प्रधानमंत्री नरेंद्र मोदी के मंगलवार, 22 दिसंबर के वाराणसी दौरे को देखते हुए ट्रैफिक पुलिस ने शहर में 34 जगहों पर रास्ते बदलने का इंतजाम किया है। सुबह सात बजे से कार्यक्रम खत्म होने तक काशी और वरुणा जोन में मालवाहक गाड़ियों की एंट्री बंद रहेगी। हरहुआ, रखौना और गंजारी के आसपास भारी वाहनों के लिए अलग डायवर्जन रहेगा। प्रधानमंत्री इस दौरे में सीएम कमल योजना की पहली किस्त जारी करेंगे और 100 बिस्तर वाले नेत्र अस्पताल का लोकार्पण करेंगे।",
+    "सुबह आठ बजे से पुलिस लाइन-चौकाघाट, राजघाट और तेलियाबाग से लहुराबीर की ओर ऑटो और ई-रिक्शा नहीं चलेंगे। लहरतारा से चौकाघाट और पुलिस लाइन, सारनाथ की ओर और कैंट स्टेशन से रथयात्रा की ओर सिटी बसें नहीं जाएंगी। चौबेपुर, चोलापुर, सारनाथ, लालपुर, बड़ागांव और फूलपुर से आने वाले ट्रक रिंग रोड की जगह बाबतपुर एयरपोर्ट और कपसेठी होकर एनएच-19 पर भेजे जाएंगे।",
+    "काशी डिपो और कैंट स्टेशन की बसें हरहुआ और संदहा के अस्थायी स्टैंड से चलेंगी। प्रयागराज, चंदौली, भदोही, सोनभद्र और मिर्जापुर की रोडवेज बसें मोहनसराय और जगतपुर डिग्री कॉलेज होकर चलेंगी। जौनपुर, गाजीपुर और आजमगढ़ की बसें हरहुआ चौराहे के कृषक इंटर कॉलेज से मिलेंगी।",
+    "ऑटो और ई-रिक्शा की पार्किंग लकड़मंडी रोड पर, चार पहिया गाड़ियों की संपूर्णानंद परिसर में और लहुराबीर की ओर से आने वाली गाड़ियों की क्वींस कॉलेज में रहेगी। पुलिस ने कहा है कि एंबुलेंस और शव वाहनों पर कोई रोक नहीं होगी। लोगों से अपील है कि जरूरी हो तभी निकलें।"
+   ]
+  },
+  "en": {
+   "headline": "PM's Varanasi visit: diversions at 34 points on Tuesday, heavy vehicles barred from 7 am",
+   "summary": "City buses, autos and e-rickshaws will stay off several routes near the Harhua, Rakhauna and Ganjari venue area; ambulances are exempt.",
+   "body": [
+    "Varanasi traffic police have announced diversions at 34 points in the city for Prime Minister Narendra Modi's visit on Tuesday, December 22. From 7 am until the programme ends, goods vehicles will not be allowed into the Kashi and Varuna zones, and heavy vehicles around Harhua, Rakhauna and Ganjari will follow separate routes. During the visit the Prime Minister is to release the first instalment of the CM Kamal scheme and open a 100-bed eye hospital.",
+    "From 8 am, autos and e-rickshaws will not run from Police Line and Chowkaghat, Rajghat and Teliyabagh towards Lahurabir. City buses will not run from Lahartara to Chowkaghat and Police Line, towards Sarnath, or from the Cantt station towards Rathyatra. Trucks from Chaubepur, Cholapur, Sarnath, Lalpur, Badagaon and Phulpur will be sent to NH-19 via Babatpur airport and Kapsethi instead of the Ring Road.",
+    "Buses from the Kashi depot and Cantt station will run from temporary stands at Harhua and Sandaha. Roadways buses from Prayagraj, Chandauli, Bhadohi, Sonbhadra and Mirzapur will go via Mohansarai and Jagatpur Degree College, while buses for Jaunpur, Ghazipur and Azamgarh will leave from Krishak Inter College at the Harhua crossing.",
+    "Autos and e-rickshaws can park on Lakdmandi road, cars at the Sampurnanand complex, and vehicles coming from Lahurabir at Queen's College. Police said ambulances and hearses will face no restrictions, and asked residents to step out only if necessary."
+   ]
+  },
+  "district": "Varanasi",
+  "division": "Varanasi",
+  "category": "Transport",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amar Ujala: 34 diversions in Varanasi on December 22 for PM visit",
+    "url": "https://www.amarujala.com/uttar-pradesh/varanasi/varanasi-traffic-diversions-place-34-locations-across-city-december-22-pm-visit-heavy-vehicles-prohibited-2026-12-20"
+   },
+   {
+    "name": "DD India: PM Modi to inaugurate 100-bed eye hospital in Varanasi on December 22",
+    "url": "https://ddindia.co.in/2026/12/pm-modi-to-launch-womens-welfare-initiatives-inaugurate-100-bed-eye-hospital-in-varanasi-on-december-22/"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.059Z",
+  "id": "pm-s-varanasi-visit-diversions-at-34-points-on-222297"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "'कट्टा के सप्लायर' गाने पर भाजपा ने अखिलेश यादव को घेरा",
+   "summary": "अवधी लोकगायक संजय यदुवंशी के गाने और उनके साथ अखिलेश की तस्वीर सोशल मीडिया पर फैलने के बाद सियासी बहस तेज हो गई है।",
+   "body": [
+    "विधानसभा चुनाव से पहले उत्तर प्रदेश की राजनीति में एक गाने को लेकर बहस छिड़ गई है। अवधी लोकगायक संजय यदुवंशी का गाना 'कट्टा के सप्लायर' और उनके साथ सपा प्रमुख अखिलेश यादव की एक तस्वीर सोशल मीडिया पर खूब शेयर की जा रही है। बताया जा रहा है कि गाने में कट्टे की सप्लाई, पैरवी और विधानसभा में 'चाचा-भैया' जैसी बातें हैं।",
+    "भाजपा नेता प्रियंक पांडेय ने रविवार को गाने के बोलों पर आपत्ति जताई। उन्होंने कहा कि ये बोल समाजवादी पार्टी के चरित्र और चेहरे को दिखाते हैं और अखिलेश यादव को बताना चाहिए कि क्या वे इनसे सहमत हैं। उन्होंने अखिलेश सरकार के समय की कानून-व्यवस्था पर भी सवाल उठाए। सपा की ओर से गाने पर अब तक कोई बयान सामने नहीं आया है।",
+    "संजय यदुवंशी पहले भी चर्चा में रहे हैं। अक्टूबर में सुल्तानपुर पुलिस ने एक व्यक्ति पर लोहे की रॉड से हमले के आरोप में उनके घर पर देर रात दबिश दी थी। तब गायक ने एक पुलिस प्रभारी पर नशे में बदसलूकी का आरोप लगाया था, जिसे पुलिस ने बेबुनियाद बताया था। उस समय अखिलेश यादव ने गायक का साथ दिया था।",
+    "2025 के बिहार चुनाव में भी हथियारों वाले भोजपुरी गानों पर ऐसा ही विवाद हुआ था। उसके बाद अखिलेश यादव ने पार्टी से जुड़े कलाकारों से ऐसे गाने न बनाने को कहा था।"
+   ]
+  },
+  "en": {
+   "headline": "BJP targets Akhilesh Yadav over 'Katta Ke Supplier' song",
+   "summary": "A song by Awadhi folk singer Sanjay Yaduvanshi and a photo of him with the SP chief have set off a political row ahead of the 2027 polls.",
+   "body": [
+    "A song has become the latest flashpoint in Uttar Pradesh politics ahead of the 2027 Assembly elections. 'Katta Ke Supplier', sung by Awadhi folk singer Sanjay Yaduvanshi, is being widely shared on social media along with a photo of the singer with Samajwadi Party chief Akhilesh Yadav. The lyrics reportedly refer to supplying country-made guns, influence and the 'chacha-bhaiya' of the Assembly.",
+    "BJP leader Priyank Pandey objected to the lyrics on Sunday, saying they reflected the character and face of the Samajwadi Party, and asked whether Akhilesh Yadav agreed with them. He also attacked law and order during Akhilesh Yadav's term as chief minister. The SP has not yet commented on the song.",
+    "Yaduvanshi has been in the news before. In October, Sultanpur police raided his home late at night after he and others were accused of assaulting a man with an iron rod. The singer alleged that a police officer misbehaved while drunk, which police called baseless. Akhilesh Yadav had backed the singer at the time.",
+    "A similar row broke out during the 2025 Bihar election over Bhojpuri songs with references to guns. After that election, Akhilesh Yadav reportedly asked artists linked to his party not to make such songs. With campaigning heating up, both sides are expected to use the episode in their attacks on law and order."
+   ]
+  },
+  "district": "Uttar Pradesh",
+  "division": "State",
+  "category": "Politics",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Aaj Tak: Katta ke supplier song controversy",
+    "url": "https://www.aajtak.in/elections/assembly-chunav/story/uttar-pradesh-election-katta-ke-supplier-song-controversy-crime-political-protection-cm-yogi-akhilesh-yadav-ntc-pvp-dskc-2727364-2026-12-21"
+   },
+   {
+    "name": "Newstrack: 'Katta Ke Supplier' song sparks BJP-Akhilesh row",
+    "url": "https://newstrack.com/uttar-pradesh/up-politics-katta-ke-supplier-song-akhilesh-yadav-azam-khan-row-656683"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.058Z",
+  "id": "bjp-targets-akhilesh-yadav-over-katta-ke-supplier-song-056cba"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "ओवैसी बोले- यूपी संविधान से चले, गोलियों से नहीं; आजम खान पर पलटवार",
+   "summary": "एआईएमआईएम प्रमुख ने सामाजिक परिवर्तन मोर्चा को भाजपा का मजबूत विकल्प बताया और दारुस्सलाम बैंक पर आजम खान के आरोपों को झूठा कहा।",
+   "body": [
+    "एआईएमआईएम प्रमुख असदुद्दीन ओवैसी ने सोमवार को संसद के बाहर पत्रकारों से कहा कि उत्तर प्रदेश संविधान से चलना चाहिए, गोलियों से नहीं। उन्होंने कहा कि आने वाले विधानसभा चुनाव में सामाजिक परिवर्तन मोर्चा भाजपा का मजबूत विकल्प बन सकता है। इस मोर्चे में मुख्यमंत्री पद के उम्मीदवार आजाद समाज पार्टी (कांशीराम) के प्रमुख चंद्रशेखर आजाद हैं।",
+    "ओवैसी ने आरोप लगाया कि प्रदेश सरकार कानून के राज की जगह पुलिस एनकाउंटर पर भरोसा करती है। उन्होंने दावा किया कि चार साल में करीब 300 लोग एनकाउंटर में मारे गए। उन्होंने भीड़ हिंसा और परीक्षाओं के पेपर लीक का मुद्दा भी उठाया और कहा कि मोर्चा किसानों, छात्रों और बेरोजगार युवाओं के सवालों पर चुनाव लड़ेगा। ये सब ओवैसी के आरोप हैं; सरकार पहले भी कहती रही है कि अपराधियों पर कार्रवाई कानून के दायरे में होती है।",
+    "एक दिन पहले सपा नेता आजम खान ने प्रयागराज में ओवैसी पर हमला बोला था। आजम खान ने कहा था कि ओवैसी को हैदराबाद तक सीमित रहना चाहिए और उनका दारुस्सलाम बैंक 17 फीसदी ब्याज लेता है। उन्होंने यह भी कहा था कि सपा-कांग्रेस गठबंधन दोनों दलों के हित में है।",
+    "जवाब में ओवैसी ने आजम खान के दावों को झूठा बताया। उन्होंने कहा कि यह बैंक 1986 में आरबीआई की अनुमति से बना था और किसी को शिकायत है तो वह आरबीआई के पास जाए।"
+   ]
+  },
+  "en": {
+   "headline": "Owaisi says UP must be run by Constitution, not bullets; hits back at Azam",
+   "summary": "The AIMIM chief called the Samajik Parivartan Morcha a strong alternative to the BJP and rejected Azam Khan's claims about Darussalam Bank.",
+   "body": [
+    "AIMIM chief Asaduddin Owaisi said on Monday that Uttar Pradesh should be governed by the Constitution and not by bullets. Speaking to reporters outside Parliament, he said the Samajik Parivartan Morcha could emerge as a strong alternative to the BJP in the coming Assembly elections, with Azad Samaj Party (Kanshi Ram) chief Chandrashekhar Azad as its chief ministerial candidate.",
+    "Owaisi accused the state government of relying on police encounters instead of the rule of law and claimed that about 300 people had been killed in encounters over four years. He also raised mob lynching and leaks of exam papers, and said the Morcha would focus on farmers, students and unemployed youth. These are Owaisi's allegations; the government has maintained that action against criminals is taken within the law.",
+    "His remarks came a day after Samajwadi Party leader Azam Khan attacked him in Prayagraj. Azam Khan had said Owaisi should confine himself to Hyderabad, and alleged that the Darussalam Cooperative Bank linked to Owaisi charges 17 per cent interest. Azam Khan also said an SP-Congress alliance was in the interest of both parties.",
+    "Owaisi called Azam Khan's claims false. He said the bank was set up in 1986 with Reserve Bank of India permission and that anyone with a complaint should take it to the RBI. The exchange shows the growing contest for Muslim votes in Uttar Pradesh ahead of the 2027 polls."
+   ]
+  },
+  "district": "Uttar Pradesh",
+  "division": "State",
+  "category": "Politics",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "The Hawk (IANS): UP should be governed by Constitution, not bullets: Owaisi",
+    "url": "https://www.thehawk.in/news/states-and-uts/uttar-pradesh/up-should-be-governed-by-constitution-not-bullets-owaisi"
+   },
+   {
+    "name": "Aaj Tak: Azam Khan attacks Owaisi over Darussalam Bank",
+    "url": "https://www.aajtak.in/elections/assembly-chunav/story/azam-khan-attacks-aimim-asaduddin-owaisi-darussalam-bank-up-election-ntc-vhrw-dskc-2726884-2026-12-21"
+   },
+   {
+    "name": "Devdiscourse: Samajik Parivartan Morcha represents a very strong combination",
+    "url": "https://www.devdiscourse.com/article/politics/4023900-samajik-parivartan-morcha-represents-a-very-strong-combination-aimim-chief-owaisi-pitches-alternative-ahead-of-up-assembly"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.057Z",
+  "id": "owaisi-says-up-must-be-run-by-constitution-not-efe1ee"
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
+   "headline": "जीएसटी अफसरों से गिरफ्तारी का अधिकार हटेगा, लोकसभा में तीन संशोधन बिल पेश",
+   "summary": "मुकदमा चलाने की सीमा एक करोड़ से बढ़ाकर पांच करोड़ रुपये करने और छोटे मामलों में नोटिस न भेजने का प्रस्ताव है।",
+   "body": [
+    "संसद के शीतकालीन सत्र के पहले दिन सोमवार को लोकसभा में जीएसटी कानून बदलने वाले तीन बिल पेश किए गए। ये हैं केंद्रीय जीएसटी (संशोधन) बिल 2026, एकीकृत जीएसटी (संशोधन) बिल 2026 और केंद्र शासित प्रदेश जीएसटी (संशोधन) बिल 2026। सत्र 30 दिसंबर तक चलेगा।",
+    "केंद्रीय जीएसटी बिल में धारा 69 हटाने का प्रस्ताव है, जिसके तहत जीएसटी कमिश्नर गिरफ्तारी की इजाजत दे सकते थे। आपराधिक मुकदमा चलाने की सीमा एक करोड़ से बढ़ाकर पांच करोड़ रुपये की जाएगी और कम से कम छह महीने की जेल की अनिवार्यता खत्म होगी। पांच से 10 करोड़ रुपये के मामलों में अधिकतम दो साल और 10 करोड़ से ऊपर के मामलों में अधिकतम पांच साल की सजा का प्रावधान रखा गया है। 10 हजार रुपये से कम टैक्स वाले मामलों में नोटिस नहीं भेजा जाएगा।",
+    "बिलों में रिफंड की प्रक्रिया आसान बनाने की भी बात है। शून्य दर वाली सप्लाई के 90 फीसदी रिफंड दावे अपने आप अस्थायी रूप से मंजूर होंगे। एकीकृत जीएसटी बिल में सेवाओं के निर्यात की परिभाषा बदली गई है।",
+    "उत्तर प्रदेश के लाखों छोटे कारोबारी और एमएसएमई जीएसटी में पंजीकृत हैं। व्यापारी संगठन लंबे समय से छोटी गलतियों पर सख्त कार्रवाई और गिरफ्तारी के डर की शिकायत करते रहे हैं। बिल पास होने के बाद ही ये बदलाव लागू होंगे।"
+   ]
+  },
+  "en": {
+   "headline": "Three GST bills in Lok Sabha would end officers' power to arrest",
+   "summary": "The bills raise the threshold for prosecution from Rs 1 crore to Rs 5 crore and drop notices for tax amounts under Rs 10,000.",
+   "body": [
+    "Three bills to amend India's Goods and Services Tax laws were introduced in the Lok Sabha on Monday, the first day of Parliament's Winter Session, which runs until December 30. They are the Central GST (Amendment) Bill, the Integrated GST (Amendment) Bill and the Union Territory GST (Amendment) Bill, all of 2026.",
+    "The Central GST bill proposes to remove Section 69, under which GST commissioners could authorise arrests. It would raise the threshold for criminal prosecution from Rs 1 crore to Rs 5 crore and do away with the mandatory minimum jail term of six months. Maximum sentences would be two years for cases involving Rs 5 crore to Rs 10 crore and five years above Rs 10 crore. No notice would be issued where the tax involved is less than Rs 10,000, and pre-deposit for appeals against penalties alone would be capped at Rs 40 crore.",
+    "The bills also aim to speed up refunds: 90 per cent of claims on zero-rated supplies and inverted duty structures would be sanctioned provisionally. The Integrated GST bill updates the definition of export of services and extends zero-rated treatment to certain supplies in special economic zones.",
+    "The changes matter to the lakhs of small traders and MSMEs registered under GST in Uttar Pradesh, whose associations have long complained about harsh action and the fear of arrest over minor lapses. The changes will take effect only after Parliament passes the bills."
+   ]
+  },
+  "category": "Business",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "OpIndia: What are the three GST amendment bills introduced in Lok Sabha",
+    "url": "https://www.opindia.com/2026/12/three-gst-amendment-bills-introduced-lok-sabha-winter-session-begins/"
+   },
+   {
+    "name": "NewsMobile: Parliament Winter Session begins today",
+    "url": "https://www.newsmobile.in/nation/parliament-winter-session-2026-jaishankar-on-trade-deals-opposition-protests-top-updates/"
+   },
+   {
+    "name": "Tribune: Parliament's Winter Session live",
+    "url": "https://www.tribuneindia.com/live-blog/india/parliaments-winter-session-lok-sabha-adjourned-till-noon"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.056Z",
+  "id": "three-gst-bills-in-lok-sabha-would-end-officers-5192f3"
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
+   "headline": "गुरुग्राम की ऊंची सोसाइटी में आग, 14वीं मंजिल से कूदी महिला की मौत",
+   "summary": "सेक्टर 37 के आईएलडी ग्रैंड टावर में दो फ्लैटों में आग लगी; महिला के साथ नीचे आए तीन बच्चों को बचा लिया गया।",
+   "body": [
+    "हरियाणा के गुरुग्राम में सेक्टर 37 की आईएलडी ग्रैंड टावर सोसाइटी में सोमवार सुबह आग लग गई। पुलिस के मुताबिक आग 13वीं और 14वीं मंजिल के दो फ्लैटों में लगी। आग से बचने के लिए एक महिला 14वीं मंजिल से नीचे लगाए गए सुरक्षा जाल पर कूद गई। उसे गंभीर चोटें आईं और अस्पताल ले जाने पर डॉक्टरों ने मृत घोषित कर दिया।",
+    "महिला के साथ तीन बच्चे भी थे, जिन्हें सुरक्षित बचा लिया गया। जांच अधिकारी एएसआई संत कुमार ने बताया कि महिला की पहचान अभी नहीं हो पाई है। सूचना मिलने पर दमकल की दो गाड़ियां मौके पर भेजी गईं और आग बुझाने का काम देर तक चलता रहा। धुआं उठते ही सोसाइटी के लोगों में अफरा-तफरी मच गई और कई परिवार नीचे आ गए।",
+    "आग लगने की वजह अभी साफ नहीं है। दमकल विभाग और पुलिस इसकी जांच कर रहे हैं। सोशल मीडिया पर हादसे के वीडियो भी सामने आए हैं, जिनमें ऊंची मंजिल से धुआं निकलता दिख रहा है।",
+    "यह हादसा एक बार फिर ऊंची इमारतों में आग से बचाव के इंतजाम पर सवाल खड़ा करता है। दिल्ली-एनसीआर, नोएडा और गाजियाबाद में भी बड़ी संख्या में लोग ऐसी ऊंची सोसाइटियों में रहते हैं। जानकार कहते हैं कि सर्दियों में हीटर और बिजली के ज्यादा इस्तेमाल से आग का खतरा बढ़ जाता है, इसलिए फायर अलार्म, स्प्रिंकलर और निकास के रास्ते हमेशा ठीक रखने चाहिए।"
+   ]
+  },
+  "en": {
+   "headline": "Woman dies after jumping from 14th floor in Gurugram high-rise fire",
+   "summary": "Fire broke out in two flats of ILD Grand Tower in Sector 37; three children who came down with her were rescued.",
+   "body": [
+    "A woman died on Monday after jumping from the 14th floor of a burning high-rise housing society in Gurugram's Sector 37, police said. The fire broke out in the morning in two flats, one on the 13th floor and one on the 14th, at the ILD Grand Tower.",
+    "To escape the flames, the woman jumped onto a safety net spread below. She was badly hurt in the fall and was declared dead at a hospital. Three children who were with her were rescued. Investigating officer ASI Sant Kumar said the woman had not yet been identified. Two fire tenders were sent to the society, and firefighters worked for a long time to bring the blaze under control as residents rushed out of the building.",
+    "The cause of the fire is not yet known, and the fire department and police are investigating. Videos of the incident circulating on social media show smoke pouring out of the upper floors.",
+    "The incident again raises questions about fire safety in tall residential towers, which house a large number of families across Delhi-NCR, including Noida and Ghaziabad in Uttar Pradesh. Fire officials routinely advise that heavier use of heaters and electrical appliances in winter raises the risk of fires, and that alarms, sprinklers and exit routes in such buildings must be kept in working order at all times."
+   ]
+  },
+  "category": "Civic",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Business Standard: Woman dies after fire breaks out in Gurugram Sector 37 housing society",
+    "url": "https://www.business-standard.com/india-news/fire-breaks-out-in-two-flats-at-gurugram-housing-society-in-sector-37-126122100155_1.html"
+   },
+   {
+    "name": "Free Press Journal: Massive fire at Gurugram's ILD Grand Tower",
+    "url": "https://www.freepressjournal.in/india/massive-fire-breaks-out-at-gurugrams-ild-grand-tower-in-sector-37-fire-tenders-rush-to-spot-video"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.054Z",
+  "id": "woman-dies-after-jumping-from-14th-floor-in-gurugram-82e87f"
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
+   "headline": "आईआरसीटीसी मनी लॉन्ड्रिंग केस में राबड़ी देवी और तेजस्वी यादव पर आरोप तय",
+   "summary": "दिल्ली की राउज एवेन्यू कोर्ट में दोनों ने खुद को बेकसूर बताया; तेजस्वी ने इसे राजनीतिक बदले की कार्रवाई कहा।",
+   "body": [
+    "दिल्ली की राउज एवेन्यू कोर्ट ने सोमवार को आईआरसीटीसी होटल टेंडर से जुड़े मनी लॉन्ड्रिंग मामले में बिहार की पूर्व मुख्यमंत्री राबड़ी देवी और बिहार विधानसभा में नेता प्रतिपक्ष तेजस्वी यादव के खिलाफ आरोप तय कर दिए। विशेष न्यायाधीश नवीन कुमार कश्यप की अदालत में दोनों खुद पेश हुए। दोनों ने आरोपों से इनकार किया और कहा कि वे मुकदमे का सामना करेंगे।",
+    "यह मामला प्रवर्तन निदेशालय (ईडी) ने सीबीआई के केस के आधार पर दर्ज किया था। आरोप है कि जब लालू प्रसाद यादव रेल मंत्री थे, तब रांची और पुरी के आईआरसीटीसी होटलों के रखरखाव का ठेका सुजाता होटल्स को दिया गया। इसके बदले पटना की एक जमीन कम दाम पर एक कंपनी को बेची गई, जिसकी हिस्सेदारी बाद में मामूली रकम पर राबड़ी देवी और तेजस्वी यादव के नाम कर दी गई। ये सब अभी आरोप हैं, जिन्हें अदालत में साबित होना है।",
+    "सेहत ठीक न होने की वजह से लालू प्रसाद वीडियो कॉन्फ्रेंस से सुनवाई में जुड़े। अदालत ने 10 सितंबर को 16 में से सात आरोपियों को बरी कर दिया था और लालू समेत नौ पर मुकदमा चलाने का आदेश दिया था। लालू यादव और सुजाता होटल्स ने उस आदेश को दिल्ली हाईकोर्ट में चुनौती दी है।",
+    "अदालत के बाहर तेजस्वी यादव ने कहा कि यह राजनीतिक बदले की कार्रवाई है, लेकिन परिवार को न्यायपालिका पर पूरा भरोसा है और वे आरोप तय होने के फैसले को ऊपरी अदालत में चुनौती देंगे।"
+   ]
+  },
+  "en": {
+   "headline": "Charges framed against Rabri Devi, Tejashwi Yadav in IRCTC money laundering case",
+   "summary": "Both pleaded not guilty before a Rouse Avenue special judge; Tejashwi called the case political vendetta and said the family will appeal.",
+   "body": [
+    "A Delhi court on Monday framed money laundering charges against former Bihar chief minister Rabri Devi and Bihar Leader of Opposition Tejashwi Yadav in the case linked to IRCTC hotel tenders. Both RJD leaders appeared in person before Special Judge Naveen Kumar Kashyap at the Rouse Avenue court, pleaded not guilty and said they would contest the allegations at trial.",
+    "The Enforcement Directorate registered the case under the Prevention of Money Laundering Act after a CBI case over railway hotel contracts. The agencies allege that while Lalu Prasad was Railway Minister, the upkeep and lease of IRCTC hotels in Ranchi and Puri went to Sujata Hotels, and that in return a plot of land in Patna was sold cheaply to a firm whose shares later passed to Rabri Devi and Tejashwi Yadav for small sums. These remain allegations to be proved in court.",
+    "Lalu Prasad joined the hearing by video conference for health reasons. On September 10 the court had discharged seven of the 16 people originally named and ordered nine, including Lalu Prasad, to stand trial. Lalu Prasad and Sujata Hotels have challenged that order in the Delhi High Court.",
+    "Speaking after the hearing, Tejashwi Yadav described the case as political vendetta. He said the family had full faith in the judiciary and would challenge the framing of charges before a higher court. No date for the next hearing was reported."
+   ]
+  },
+  "category": "Courts",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Outlook: Delhi court frames charges against Tejashwi, Rabri Devi in IRCTC money laundering case",
+    "url": "https://www.outlookindia.com/national/delhi-court-frames-charges-tejashwi-rabri-devi-irctc-money-laundering-case"
+   },
+   {
+    "name": "Daily Jagran: IRCTC scam case, both deny allegations",
+    "url": "https://www.thedailyjagran.com/india/news/irctc-scam-case-delhi-court-frames-charges-against-rabri-devi-tejashwi-yadav-both-deny-allegations-10340702"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.053Z",
+  "id": "charges-framed-against-rabri-devi-tejashwi-yadav-in-irctc-8a61bf"
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
+   "headline": "दिल्ली के संगम विहार में बेकाबू डीटीसी बस ने लोगों को कुचला, छह की मौत",
+   "summary": "रूट 440 की इलेक्ट्रिक बस ने पहले कई गाड़ियों और राहगीरों को टक्कर मारी, फिर मेट्रो साइट की दीवार से टकराकर रुकी; 30 से ज्यादा लोग घायल हैं।",
+   "body": [
+    "दक्षिण दिल्ली के संगम विहार इलाके में सोमवार को दिल्ली परिवहन निगम (डीटीसी) की एक इलेक्ट्रिक बस बेकाबू हो गई और सड़क पर चल रहे लोगों और गाड़ियों को रौंदती चली गई। पुलिस के मुताबिक इस हादसे में कम से कम छह लोगों की मौत हो गई है और 30 से ज्यादा लोग घायल हैं। हादसा महरौली-बदरपुर रोड पर हमदर्द चौराहे के पास हुआ।",
+    "बताया गया है कि रूट नंबर 440 की यह बस लाडो सराय की ओर जा रही थी। रास्ते में इसने एक ऑटो, एक ई-रिक्शा, एक मोटरसाइकिल और पैदल चल रहे लोगों को टक्कर मारी। आखिर में बस दिल्ली मेट्रो की एक निर्माणाधीन साइट की दीवार से टकराकर रुकी। कुछ लोग बस के नीचे फंस गए थे, जिन्हें क्रेन से बस उठाकर निकाला गया। घायलों को एम्स ट्रॉमा सेंटर और आसपास के अस्पतालों में भर्ती कराया गया है।",
+    "दिल्ली के परिवहन मंत्री पंकज सिंह ने कहा कि अब तक मिली जानकारी के हिसाब से पहली नजर में ब्रेक फेल होना हादसे की वजह लग रहा है, लेकिन पूरी सच्चाई जांच के बाद ही सामने आएगी। उन्होंने जांच के आदेश देकर 24 घंटे में रिपोर्ट मांगी है और कहा है कि जिम्मेदार लोगों पर सख्त कार्रवाई होगी। पुलिस ने बस चालक को हिरासत में ले लिया है।",
+    "मुख्यमंत्री रेखा गुप्ता ने हादसे पर दुख जताया और मृतकों के परिवारों को आर्थिक मदद देने के निर्देश दिए हैं। प्रधानमंत्री नरेंद्र मोदी ने भी शोक जताते हुए घायलों के जल्द ठीक होने की कामना की। तकनीकी टीम बस की जांच कर रही है।"
+   ]
+  },
+  "en": {
+   "headline": "Runaway DTC bus mows down people in Delhi's Sangam Vihar, six dead",
+   "summary": "The route 440 electric bus hit several vehicles and pedestrians before crashing into a Metro site wall; more than 30 people were injured.",
+   "body": [
+    "At least six people were killed and more than 30 injured on Monday when a Delhi Transport Corporation (DTC) electric bus went out of control in Sangam Vihar in south Delhi, according to Delhi Police. The crash happened on the Mehrauli-Badarpur Road near the Hamdard junction.",
+    "The bus, running on route 440 towards Lado Sarai, first struck an auto-rickshaw, an e-rickshaw, a motorcycle and people walking along the road. It finally came to a stop after hitting the wall of an under-construction Delhi Metro site. Some people were trapped under the bus and were pulled out after rescuers lifted it with a crane. The injured were taken to the AIIMS Trauma Centre and other nearby hospitals.",
+    "Delhi Transport Minister Pankaj Singh said that, going by the information received so far, brake failure appeared to be the cause, but that the full facts would be known only after an inquiry. He ordered a probe with a report due within 24 hours and promised strict action against anyone found responsible. Police have detained the driver, and a technical team is examining the bus.",
+    "Chief Minister Rekha Gupta expressed grief and directed that financial help be given to the families of those killed; the amount has not yet been announced. Prime Minister Narendra Modi also offered condolences to the bereaved families and wished the injured a quick recovery."
+   ]
+  },
+  "category": "Transport",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "Deccan Chronicle: DTC Bus Accident: Delhi Orders Probe as Brake Failure Suspected",
+    "url": "https://www.deccanchronicle.com/nation/current-affairs/dtc-bus-accident-delhi-orders-probe-as-brake-failure-suspected-2016075"
+   },
+   {
+    "name": "Oneindia Hindi: Delhi DTC bus accident, CM Rekha Gupta reaction",
+    "url": "https://hindi.oneindia.com/news/delhi/delhi-sangam-vihar-dtc-electric-bus-accident-brake-failure-cm-rekha-gupta-reaction-1708921.html"
+   },
+   {
+    "name": "Pratidin Time: 6 killed as DTC electric bus hits pedestrians",
+    "url": "https://www.pratidintime.com/national/delhi-6-killed-over-30-injured-as-dtc-electric-bus-hits-pedestrians-12933321"
+   }
+  ],
+  "time": "2026-12-21T12:05:02.050Z",
+  "id": "runaway-dtc-bus-mows-down-people-in-delhi-s-1f2a71"
+ },
+ {
   "section": "national",
   "positive": false,
   "hi": {

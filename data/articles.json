@@ -1,5 +1,939 @@
 [
  {
+  "section": "national",
+  "positive": false,
+  "hi": {
+   "headline": "पश्चिम बंगाल के अलीपुरद्वार में जहरीली शराब से आठ लोगों की मौत, कई अस्पताल में भर्ती",
+   "summary": "कालचीनी ब्लॉक में संदिग्ध नकली शराब पीने के बाद 12-13 लोगों को जिला अस्पताल में भर्ती कराया गया था।",
+   "body": [
+    "पश्चिम बंगाल के अलीपुरद्वार जिले के कालचीनी ब्लॉक में संदिग्ध जहरीली शराब पीने से मरने वालों की संख्या बढ़कर आठ हो गई है। अलीपुरद्वार जिला अस्पताल के अधीक्षक डॉ. परितोष मंडल ने सोमवार को आठ मौतों की पुष्टि की। इनमें कुछ लोगों की मौत घर पर हुई, जबकि कुछ ने अस्पताल में इलाज के दौरान दम तोड़ा।",
+    "जानकारी के मुताबिक घटना के बाद 12 से 13 लोगों को अलीपुरद्वार जिला अस्पताल में भर्ती कराया गया था। कुछ मरीजों की हालत गंभीर बताई जा रही है और डॉक्टरों की टीम उनकी निगरानी कर रही है। गांवों में दहशत का माहौल है और परिवार वाले मृतकों के अंतिम संस्कार में जुटे हैं।",
+    "अभी यह साफ नहीं है कि शराब कहां बनी थी और किसने बेची थी। अस्पताल प्रशासन ने कहा है कि भर्ती मरीजों के इलाज पर पूरा ध्यान दिया जा रहा है। मौतों की असल वजह पोस्टमार्टम और जांच रिपोर्ट आने के बाद ही पक्की होगी।",
+    "हाल के हफ्तों में देश के कई राज्यों से जहरीली शराब से मौतों की खबरें आई हैं। इसी महीने ओडिशा में जहरीली शराब से कई लोगों की जान गई थी, जबकि नवंबर में मणिपुर में भी ऐसा हादसा हुआ था। डॉक्टरों ने लोगों से अपील की है कि अवैध या बिना लेबल वाली शराब से दूर रहें और उल्टी, धुंधला दिखने या पेट दर्द जैसे लक्षण होने पर तुरंत अस्पताल पहुंचें।"
+   ]
+  },
+  "en": {
+   "headline": "Suspected hooch kills eight in West Bengal's Alipurduar district",
+   "summary": "Twelve to 13 people were admitted to the district hospital after drinking suspected spurious liquor in Kalchini block.",
+   "body": [
+    "The death toll from suspected spurious liquor in Kalchini block of West Bengal's Alipurduar district has risen to eight. Paritosh Mandal, superintendent of Alipurduar District Hospital, confirmed the eight deaths on Monday. Some of the victims died at home and others while being treated in hospital.",
+    "Twelve to 13 people were admitted to the district hospital after the incident. Some patients are said to be in a serious condition and are being watched by a team of doctors. The affected villages are in shock as families perform the last rites of the dead.",
+    "It is not yet clear where the liquor was made or who sold it. Hospital authorities say the patients still admitted are receiving full attention. The exact cause of the deaths will be confirmed only after post-mortem and test reports.",
+    "Several states have reported deaths from toxic liquor in recent weeks. Many people died in a hooch tragedy in Odisha earlier this month, and Manipur saw a similar disaster in November. Doctors have urged people to stay away from illicit or unlabelled liquor and to go to hospital immediately if they develop symptoms such as vomiting, blurred vision or stomach pain after drinking."
+   ]
+  },
+  "category": "Crime",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "UNI Varta: Kalchini spurious liquor death toll rises",
+    "url": "https://univarta.com/%E0%A4%85%E0%A4%A8%E0%A5%8D%E0%A4%AF%20%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A5%8D%E0%A4%AF/%E0%A4%AC%E0%A4%82%E0%A4%82%E0%A4%97%E0%A4%BE%E0%A4%B2-%E0%A4%A8%E0%A4%95%E0%A4%B2%E0%A5%80-%E0%A4%B6%E0%A4%B0%E0%A4%BE%E0%A4%AC-%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%95-%E0%A4%B8%E0%A4%82%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%BE/284850"
+   },
+   {
+    "name": "Amar Ujala: Odisha hooch tragedy death toll",
+    "url": "https://www.amarujala.com/india-news/odisha-hooch-tragedy-death-toll-rises-amid-ongoing-hospitalisation-2026-12-12"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.306Z",
+  "id": "suspected-hooch-kills-eight-in-west-bengal-s-alipurduar-8496ab",
+  "photoTried": true
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
+   "headline": "मेघालय विधानसभा को 25 साल बाद मिलेगा अपना नया भवन, मंगलवार को उद्घाटन",
+   "summary": "2001 में पुराने ऐतिहासिक भवन में आग लगने के बाद से विधानसभा अस्थायी जगह से चल रही थी; नया भवन न्यू शिलांग टाउनशिप में बना है।",
+   "body": [
+    "मेघालय विधानसभा के नए भवन का उद्घाटन मंगलवार, 22 दिसंबर को होगा। न्यू शिलांग टाउनशिप में बने इस भवन के साथ राज्य की विधानसभा का 25 साल से ज्यादा लंबा इंतजार खत्म हो जाएगा। विधानसभा अध्यक्ष थॉमस ए संगमा ने उद्घाटन की तारीख की पुष्टि की है।",
+    "शिलांग के खिंडाइलाड में विधानसभा का पुराना ऐतिहासिक भवन 2001 में आग में जल गया था। इसके बाद से विधानसभा की बैठकें दूसरी जगहों से हो रही थीं। नए भवन को बनने में कई साल लगे।",
+    "अधिकारियों के मुताबिक मुख्य भवन लगभग पूरा हो चुका है और विधानसभा हॉल सदन की बैठक के लिए तैयार है। परिसर में लैंडस्केपिंग और पौधरोपण का काम अभी बाकी है। दूसरे चरण में स्पीकर और कर्मचारियों के आवास बनाए जाएंगे, जिन्हें 2027-28 तक पूरा करने का लक्ष्य है।",
+    "उद्घाटन की तैयारियों के लिए विधानसभा अध्यक्ष, मुख्यमंत्री, दोनों उपमुख्यमंत्रियों और मुख्य सचिव की पांच सदस्यीय समिति बनाई गई है। राज्य के लोगों के लिए यह भवन एक लंबे इंतजार के पूरा होने जैसा है। उम्मीद है कि आगे विधानसभा के सत्र इसी नए भवन में होंगे, जिससे कामकाज के लिए बेहतर जगह और सुविधाएं मिलेंगी।"
+   ]
+  },
+  "en": {
+   "headline": "Meghalaya Assembly gets its own building after 25 years, opening on Tuesday",
+   "summary": "The House has worked from temporary premises since its historic building burned down in 2001; the new complex is in New Shillong Township.",
+   "body": [
+    "Meghalaya's new Legislative Assembly building will be inaugurated on Tuesday, December 22. The complex in New Shillong Township ends a wait of more than 25 years for a permanent home for the state legislature. Speaker Thomas A. Sangma has confirmed the date.",
+    "The historic Assembly building at Khyndailad in Shillong was gutted by fire in 2001. Since then the House has met in other premises. The new building took several years to complete.",
+    "Officials say the main building is nearly complete and the Assembly hall is ready for a sitting of the House. Landscaping and tree planting on the campus are still to be finished. A second phase, which includes residences for the Speaker and staff, is planned for completion in 2027-28.",
+    "A five-member panel made up of the Speaker, the Chief Minister, the two Deputy Chief Ministers and the Chief Secretary has been set up to oversee the arrangements for the inauguration. For people in the state, the opening marks the end of a long wait, and future sessions of the Assembly are expected to be held in the new building with better space and facilities."
+   ]
+  },
+  "category": "Politics",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "EastMojo: Meghalaya's new Assembly building to open on December 22",
+    "url": "https://eastmojo.com/meghalaya/2026/12/04/meghalaya-new-assembly-building-inauguration/"
+   },
+   {
+    "name": "The Shillong Times: New Assembly building to be inaugurated on December 22",
+    "url": "https://theshillongtimes.com/2026/12/04/new-assembly-building-to-be-inaugurated-on-december-22/"
+   },
+   {
+    "name": "Northeast News: Meghalaya Assembly inauguration scheduled for December 22",
+    "url": "https://nenews.in/meghalaya/meghalaya-assembly-building-inauguration-scheduled-for-december-22-speaker-confirms/74487/"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.306Z",
+  "id": "meghalaya-assembly-gets-its-own-building-after-25-years-a8145a",
+  "photoTried": true
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
+   "headline": "आसनसोल खदान हादसा: नौवें दिन बचाव में उतरी सेना, पैरा स्पेशल फोर्स के गोताखोर भी लगे",
+   "summary": "चिनाकुड़ी खदान में 13 दिसंबर के विस्फोट के बाद खदान मैनेजर समेत आठ लोग गिरफ्तार हो चुके हैं; जहरीली गैस और पानी निकालने के लिए 350 मीटर गहरा बोरहोल बनेगा।",
+   "body": [
+    "पश्चिम बंगाल के आसनसोल के पास कुल्टी में ईस्टर्न कोलफील्ड्स की चिनाकुड़ी नंबर तीन खदान में हुए विस्फोट के नौवें दिन सोमवार को सेना बचाव अभियान में उतर गई। सेना ने करीब 200 जवान भेजे हैं, जिनमें पैरा स्पेशल फोर्स की तीन टीमें, इंजीनियर और मेडिकल विशेषज्ञ शामिल हैं। पैरा एसएफ के गोताखोर पानी से भरी सुरंगों में तलाश कर रहे हैं।",
+    "13 दिसंबर की शाम करीब साढ़े सात बजे शिफ्ट बदलने के दौरान खदान में विस्फोट हुआ था। शुरुआती तौर पर मीथेन गैस को इसकी वजह माना जा रहा है। रिपोर्टों के मुताबिक अब तक 40 से ज्यादा शव मिल चुके हैं और कई मजदूरों की तलाश जारी है। डीएनए जांच से शवों की पहचान की जा रही है। पहचाने गए मृतकों में एक मजदूर उत्तर प्रदेश का भी है।",
+    "सेना के इंजीनियरों ने खराब वेंटिलेशन पंखे ठीक किए हैं और पानी निकालने के लिए भारी पंप लगाए हैं। अधिकारी खदान के मुहाने से कुछ दूरी पर सतह से 350 मीटर गहरा बोरहोल बनाने की तैयारी कर रहे हैं, ताकि अंदर के हालात जांचे जा सकें और जहरीली गैस व पानी बाहर निकाला जा सके। एनडीआरएफ, एसडीआरएफ और कोल इंडिया की टीमें भी काम में लगी हैं।",
+    "पुलिस खदान मैनेजर समेत आठ लोगों को गिरफ्तार कर चुकी है। मजदूर यूनियन का आरोप है कि हादसे से दो दिन पहले खतरनाक हालात की चेतावनी दी गई थी। खदान चलाने वाली कंपनी के संचालक ने कलकत्ता हाईकोर्ट में अग्रिम जमानत मांगी है, लेकिन अदालत ने तुरंत सुनवाई से इनकार कर दिया। केंद्रीय कोयला मंत्रालय की उच्चस्तरीय समिति 15 दिन में रिपोर्ट देगी।"
+   ]
+  },
+  "en": {
+   "headline": "Asansol mine blast: Army joins rescue on day nine, Para SF divers search tunnels",
+   "summary": "Eight people including the mine manager have been arrested; a 350-metre borehole is planned to flush out gas and water.",
+   "body": [
+    "The Army on Monday joined the rescue operation at Eastern Coalfields' Chinakuri No. 3 colliery in Kulti, near Asansol in West Bengal, on the ninth day after an explosion tore through the mine. About 200 personnel have been deployed, including three Para Special Forces teams, engineers and medical specialists. Para SF divers are searching flooded tunnels.",
+    "The blast took place at about 7.30 pm on December 13, during a shift change, and is suspected to have been caused by methane gas. According to reports, more than 40 bodies have been found so far and the search for other miners continues. The dead are being identified through DNA tests, and one of those identified is from Uttar Pradesh.",
+    "Army engineers have repaired damaged ventilation fans and installed heavy pumps to remove water. Officials are also preparing to drill a 350-metre borehole from the surface some distance from the mine entrance to assess conditions inside and to flush out toxic gases and water. Teams from the National and State Disaster Response Forces and Coal India are working alongside the Army.",
+    "Police have arrested eight people, including the mine manager. A contract workers' union says it warned of hazardous conditions two days before the blast. An operator of the mine has sought anticipatory bail in the Calcutta High Court, which declined an urgent hearing. A high-level committee of the Union Coal Ministry is to report within 15 days."
+   ]
+  },
+  "category": "Disaster",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "Outlook India: Army deploys 200 troops, Para SF in Asansol rescue",
+    "url": "https://www.outlookindia.com/national/bengal-asansol-coal-mine-blast-army-deploys-200-troops-para-sf"
+   },
+   {
+    "name": "The Week: Asansol coal mine blast, 350-metre borehole",
+    "url": "https://www.theweek.in/news/india/2026/12/21/asansol-coal-mine-blast-authorities-prepare-350-metre-borehole-to-pump-out-water-and-toxic-gases.html"
+   },
+   {
+    "name": "UNI News Digest Dec 21, 2026",
+    "url": "https://www.uniindia.com/national/uni-news-digest-dec-21-2026/284667"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.305Z",
+  "id": "asansol-mine-blast-army-joins-rescue-on-day-nine-82b82a",
+  "photo": {
+   "url": "https://cf-images.assettype.com/outlookindia/2026-12-20/ekt6dsk8/Asansolcoalmineexplosion720261214.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
+   "headline": "शीतकालीन सत्र का पहला दिन हंगामे में डूबा, आदिवासी मुद्दे पर विपक्ष का विरोध, ट्रेड डील पर बोले जयशंकर",
+   "summary": "लोकसभा में स्पीकर की ओर कागज फेंके जाने का आरोप लगा; सरकार ने कहा कि अमेरिका, यूरोपीय संघ और कनाडा से समझौतों में किसानों के हित सुरक्षित हैं।",
+   "body": [
+    "संसद का शीतकालीन सत्र सोमवार को भारी हंगामे के साथ शुरू हुआ। विपक्ष ने छत्तीसगढ़ में आदिवासियों के जल, जंगल, जमीन और स्वशासन के अधिकारों पर चर्चा की मांग को लेकर दोनों सदनों में नारेबाजी की। लोकसभा में विपक्षी सांसदों पर स्पीकर ओम बिरला की ओर कागज फेंकने का आरोप लगा। हंगामे के कारण दोनों सदनों की कार्यवाही बार-बार स्थगित करनी पड़ी।",
+    "लोकसभा में विपक्ष के नेता राहुल गांधी ने आदिवासियों के मुद्दे पर स्थगन प्रस्ताव का नोटिस दिया और संसद के मकर द्वार पर विरोध में भी शामिल हुए। विपक्ष ने मतदाता सूची के विशेष पुनरीक्षण, महंगाई और पश्चिम बंगाल के कोयला खदान हादसे का मुद्दा भी उठाया। संसदीय कार्य मंत्री किरेन रिजिजू ने कांग्रेस पर दशकों तक आदिवासियों की अनदेखी का आरोप लगाया और कहा कि सरकार नियमों के तहत हर मुद्दे पर चर्चा को तैयार है। कानून मंत्री अर्जुन राम मेघवाल ने स्पीकर से हंगामा करने वाले सांसदों पर कार्रवाई की मांग की।",
+    "हंगामे के बीच विदेश मंत्री एस जयशंकर ने लोकसभा में प्रधानमंत्री की आठ दिन की चार देशों की यात्रा और हाल के व्यापार समझौतों की जानकारी दी। उन्होंने कहा कि भारत ने अपनी शर्तों पर बातचीत की और ये समझौते विकसित भारत की नींव रखेंगे। राज्यसभा में वाणिज्य मंत्री पीयूष गोयल ने कहा कि अमेरिका, यूरोपीय संघ और कनाडा के साथ समझौतों से 60 लाख करोड़ डॉलर से बड़े बाजार खुलेंगे, जबकि डेयरी, गेहूं, चावल और पोल्ट्री जैसे संवेदनशील क्षेत्र सुरक्षित रखे गए हैं।",
+    "सत्र 30 दिसंबर तक चलेगा, लेकिन क्रिसमस और सप्ताहांत के कारण करीब सात बैठकें ही होंगी। सरकार ने जीएसटी के तीन संशोधन विधेयकों समेत कई विधेयक सूची में रखे हैं।"
+   ]
+  },
+  "en": {
+   "headline": "Winter Session opens to uproar over tribal rights; Jaishankar defends trade deals",
+   "summary": "Opposition MPs were accused of throwing papers towards the Speaker; the government said deals with the US, EU and Canada protect farm interests.",
+   "body": [
+    "Parliament's Winter Session opened on Monday amid loud protests. Opposition members in both Houses demanded a discussion on the rights of tribal communities in Chhattisgarh over land, forests, water and self-governance. In the Lok Sabha, opposition MPs were accused of throwing papers towards Speaker Om Birla, and proceedings in both Houses were adjourned repeatedly.",
+    "Leader of the Opposition Rahul Gandhi gave notice for an adjournment motion on tribal issues and joined a protest at the Makar Dwar entrance of Parliament. The opposition also raised the special revision of electoral rolls, rising prices and the coal mine disaster in West Bengal. Parliamentary Affairs Minister Kiren Rijiju accused the Congress of neglecting tribal communities for decades and said the government was ready to discuss any issue under the rules. Law Minister Arjun Ram Meghwal asked the Speaker to act against members who disrupted the House.",
+    "Amid the din, External Affairs Minister S. Jaishankar briefed the Lok Sabha on the Prime Minister's eight-day, four-nation tour and the recent trade agreements. India negotiated on its own terms, he said, and the deals would lay the foundation of a developed India. In the Rajya Sabha, Commerce Minister Piyush Goyal said the agreements with the US, the European Union and Canada open up markets worth more than $60 trillion while protecting sensitive sectors such as dairy, wheat, rice and poultry.",
+    "The session runs until December 30 but, with Christmas and a weekend in between, will have only about seven sittings. Three GST amendment bills are among the items on the government's list."
+   ]
+  },
+  "category": "Politics",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "Dainik Jagran English: Winter Session disrupted, Jaishankar defends trade deals",
+    "url": "https://english.dainikjagranmpcg.com/states/delhi/parliament-winter-session-tribal-rights-protest-trade-deals/article-53142"
+   },
+   {
+    "name": "News Today: Winter Session opens to uproar, both Houses adjourned",
+    "url": "https://newstodaynet.com/2026/12/21/winter-session-opens-to-uproar-both-houses-adjourned/"
+   },
+   {
+    "name": "Republic Bharat: Jaishankar in Lok Sabha on trade deals",
+    "url": "https://www.republicbharat.com/india/trade-deals-have-laid-foundation-for-developed-india-says-jaishankar-in-lok-sabha-parliament-winter-session-2026-12-21-133926"
+   },
+   {
+    "name": "Nation Press: Rijiju calls Congress enemy of tribals",
+    "url": "https://www.nationpress.com/national/rijiju-brands-congress-enemy-of-tribals"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.304Z",
+  "id": "winter-session-opens-to-uproar-over-tribal-rights-jaishankar-988d9b",
+  "photo": {
+   "url": "https://img.republicworld.com/all_images/2026/12/whatsappimage2025-07-30at14.52.11-1753867382293-file_16_9-1797845679966.webp",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": true,
+  "hi": {
+   "headline": "कोहरे और ठंड के बीच सेना के सम्मान में दौड़ा लखनऊ, एनसीसी रन में हजारों लोग शामिल",
+   "summary": "एनसीसी ग्रुप मुख्यालय लखनऊ की पांच और दस किलोमीटर की दौड़ में कैडेट, सैनिक, बच्चे और 70 साल से ज्यादा उम्र के धावक उतरे।",
+   "body": [
+    "कड़ाके की ठंड और घने कोहरे के बावजूद रविवार सुबह लखनऊ में हजारों लोग देश की सेनाओं के सम्मान में दौड़े। एनसीसी ग्रुप मुख्यालय लखनऊ और सेंचुरियन डिफेंस एकेडमी की ओर से 'एनसीसी रन लखनऊ-2026' का आयोजन किया गया। इसका मकसद सेना के जवानों के साहस और बलिदान को सम्मान देना था।",
+    "दौड़ पांच और दस किलोमीटर की दो श्रेणियों में हुई। इसमें एनसीसी कैडेट, सेना में जाने की तैयारी कर रहे युवा, मिलिट्री स्कूल के छात्र, सेना के अधिकारी और जवान तथा आम नागरिक शामिल हुए। लोग सुबह साढ़े चार बजे से ही आयोजन स्थल पर पहुंचने लगे थे।",
+    "दौड़ में हर उम्र के लोग दिखे। सबसे कम उम्र की धाविका शांभवी अवस्थी रहीं, जबकि 70 साल से ज्यादा उम्र के कई लोगों ने भी पूरे जोश के साथ हिस्सा लिया। ठंड के बावजूद धावकों का उत्साह देखते ही बन रहा था।",
+    "मुख्य अतिथि मेजर जनरल गौरव गौतम ने युवाओं से फिटनेस, अनुशासन और देश के प्रति जिम्मेदारी पर ध्यान देने को कहा। उन्होंने कहा कि ऐसे आयोजन युवाओं को सेना से जोड़ते हैं और उनमें सेवा का भाव जगाते हैं। आयोजकों ने बताया कि आने वाले समय में भी ऐसे कार्यक्रम होते रहेंगे, ताकि ज्यादा से ज्यादा युवा फिटनेस और सेना के प्रति प्रेरित हों।"
+   ]
+  },
+  "en": {
+   "headline": "Thousands brave fog and cold in Lucknow to run in honour of the armed forces",
+   "summary": "Cadets, soldiers, children and runners over 70 took part in the NCC Run's 5 km and 10 km races.",
+   "body": [
+    "Despite biting cold and thick fog, thousands of people ran through Lucknow on Sunday morning to honour the country's armed forces. NCC Run Lucknow-2026 was organised by the National Cadet Corps Group Headquarters, Lucknow, together with Centurion Defence Academy, to salute the courage and sacrifice of India's soldiers.",
+    "The run was held over 5 km and 10 km. National Cadet Corps cadets, young people preparing to join the forces, students of military schools, Army officers and soldiers, and ordinary citizens all took part. Participants began arriving at the venue as early as 4.30 am.",
+    "The field covered every age group. The youngest runner was Shanbhavi Awasthi, and several runners over the age of 70 also completed the course with enthusiasm. The cold did little to dampen the runners' spirits.",
+    "Chief guest Major General Gaurav Gautam urged young people to focus on fitness, discipline and their responsibility towards the nation. He said events like this bring the young closer to the armed forces and instil a spirit of service. The organisers said they plan to hold more such events so that more young people are inspired to stay fit and consider a career in the forces."
+   ]
+  },
+  "district": "Lucknow",
+  "division": "Lucknow",
+  "category": "Achievers",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Amar Ujala: Thousands ran in honour of the heroes",
+    "url": "https://www.amarujala.com/lucknow/thousands-ran-in-honor-of-the-heroes-lucknow-news-c-13-lko1070-2060755-2026-12-21"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.303Z",
+  "id": "thousands-brave-fog-and-cold-in-lucknow-to-run-d5ef82",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/4cplus/2026/12/21/thaugdha-ma-hasasa-lta-paratabhaga_33292af5d022fa2c45a05002e1d3a9ec.jpeg?w=1200&dpr=1.0",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": true,
+  "hi": {
+   "headline": "काशी में सीनियर नेशनल कुश्ती शुरू, ओलंपियन अंतिम पंघाल ने जीता पहला स्वर्ण",
+   "summary": "बीएचयू के इंडोर हॉल में 21 से 23 दिसंबर तक देशभर के पहलवान दांव आजमा रहे हैं; यूपी के पहलवानों ने गुजरात को एकतरफा मुकाबले में हराया।",
+   "body": [
+    "वाराणसी में सोमवार से सीनियर नेशनल कुश्ती चैंपियनशिप शुरू हो गई। काशी हिंदू विश्वविद्यालय के डॉ. विभूति नारायण इंडोर हॉल में 21 से 23 दिसंबर तक होने वाली इस प्रतियोगिता में देशभर के एक हजार से ज्यादा पहलवान हिस्सा ले रहे हैं। देश के कई नामी पहलवानों के आने से शहर के खेल प्रेमियों में खासा उत्साह है।",
+    "चैंपियनशिप का पहला स्वर्ण पदक ओलंपियन अंतिम पंघाल के नाम रहा। रेलवे की ओर से खेल रहीं अंतिम ने महिलाओं के 55 किलोग्राम फ्रीस्टाइल वर्ग के फाइनल में महाराष्ट्र की अहिल्या शिंदे को हराया। अंतिम राष्ट्रमंडल खेलों में स्वर्ण जीत चुकी हैं और ओलंपिक में देश का प्रतिनिधित्व कर चुकी हैं।",
+    "मेजबान उत्तर प्रदेश के पहलवानों ने भी पहले दिन दमदार शुरुआत की। यूपी के पहलवानों ने गुजरात के खिलाफ मुकाबलों में एकतरफा जीत दर्ज की। स्थानीय दर्शकों ने अपने पहलवानों का जोरदार उत्साह बढ़ाया। प्रो रेसलिंग लीग के सबसे महंगे खिलाड़ी सुजीत कलकल समेत कई नामी पहलवान भी अगले दो दिन मैट पर उतरेंगे।",
+    "मुकाबलों के संचालन के लिए 23 तकनीकी अधिकारी और 11 रेफरी लगाए गए हैं। आयोजकों का कहना है कि इस प्रतियोगिता से पूर्वांचल के युवा पहलवानों को बड़े खिलाड़ियों को करीब से देखने और सीखने का मौका मिल रहा है। प्रतियोगिता के बाकी भार वर्गों के फाइनल मंगलवार और बुधवार को होंगे।"
+   ]
+  },
+  "en": {
+   "headline": "Senior National Wrestling opens in Varanasi, Olympian Antim Panghal wins first gold",
+   "summary": "More than 1,000 wrestlers are competing at BHU from December 21 to 23; UP's wrestlers routed Gujarat on day one.",
+   "body": [
+    "The Senior National Wrestling Championship got under way in Varanasi on Monday. More than 1,000 wrestlers from across the country are competing at Banaras Hindu University's Dr Vibhuti Narayan Indoor Hall from December 21 to 23. The presence of several of the country's best-known wrestlers has drawn keen interest from the city's sports fans.",
+    "Olympian Antim Panghal won the first gold medal of the championship. Wrestling for Railways, she beat Maharashtra's Ahilya Shinde in the final of the women's 55 kg freestyle category. Panghal is a Commonwealth gold medallist and has represented India at the Olympics.",
+    "Host Uttar Pradesh made a strong start too, with its wrestlers recording one-sided wins in their bouts against Gujarat, cheered on by a home crowd. Several big names, including Sujit Kalkal, the most expensive player at the Pro Wrestling League auction, are due on the mat over the next two days.",
+    "Twenty-three technical officials and 11 referees are conducting the bouts. Organisers say the meet gives young wrestlers from Purvanchal a rare chance to watch and learn from the country's best. Finals in the remaining weight categories will be held on Tuesday and Wednesday."
+   ]
+  },
+  "district": "Varanasi",
+  "division": "Varanasi",
+  "category": "Sports",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amar Ujala: Senior National Wrestling, first gold for Antim Panghal",
+    "url": "https://www.amarujala.com/uttar-pradesh/varanasi/senior-national-wrestling-antim-panghal-first-gold-competing-55kg-weight-category-secures-victory-railways-2026-12-21"
+   },
+   {
+    "name": "Amar Ujala: UP wrestlers dominate, defeat Gujarat",
+    "url": "https://www.amarujala.com/video/uttar-pradesh/varanasi/video-national-wrestling-championship-up-wrestlers-dominate-defeat-gujarat-in-one-sided-match-2026-12-21"
+   },
+   {
+    "name": "Amar Ujala: Sujit Kalkal to compete at national wrestling in Kashi",
+    "url": "https://www.amarujala.com/uttar-pradesh/varanasi/national-wrestling-championship-attend-sujit-kalkal-most-expensive-player-in-pro-wrestling-league-in-varanasi-2026-12-21"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.303Z",
+  "id": "senior-national-wrestling-opens-in-varanasi-olympian-antim-panghal-b48634",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/21/atama-paghal_add537908a3147147ab035594994c3f8.jpeg?w=1200&dpr=1.0",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "गोरखपुर के दवा कारोबारी नकली और नशीली दवाओं के खिलाफ चलाएंगे जागरूकता अभियान",
+   "summary": "दवा विक्रेता समिति ने नियमों पर हिंदी गाइडबुक, पांच नई कमेटियां और 30 दिन का सदस्यता अभियान तय किया।",
+   "body": [
+    "गोरखपुर के दवा बाजार में नकली और नशीली दवाओं की बिक्री रोकने के लिए दवा व्यापारी खुद आगे आए हैं। दवा विक्रेता समिति ने रविवार को गोलघर के एक होटल में हुई कार्यकारिणी बैठक में इसके खिलाफ जागरूकता अभियान चलाने का फैसला किया। बैठक की अध्यक्षता समिति अध्यक्ष योगेंद्र नाथ दुबे ने की।",
+    "समिति ने तय किया कि दवा विभाग के नियमों और नए निर्देशों पर व्यापारियों के लिए हिंदी में एक गाइडबुक तैयार की जाएगी। ऑनलाइन पोर्टल, क्यूआर कोड, डिजिटल रिकॉर्ड और स्टॉक अपडेट को लेकर साफ दिशा-निर्देश के लिए खाद्य सुरक्षा एवं औषधि प्रशासन विभाग को पत्र भी लिखा जाएगा।",
+    "महामंत्री आलोक चौरसिया ने व्यापारियों से अपील की कि वे सिर्फ भरोसेमंद लाइसेंसधारी सप्लायर से ही दवा खरीदें, हर खरीद का बिल और बैच नंबर का रिकॉर्ड रखें और कोई संदिग्ध दवा दिखे तो तुरंत औषधि विभाग को बताएं। समिति ने प्रशासनिक तालमेल, सदस्यता, कानूनी सहायता, नकली दवा जागरूकता और मीडिया के लिए पांच नई कमेटियां भी बनाईं।",
+    "बैठक में 30 दिन का सदस्यता अभियान चलाने का फैसला हुआ, जिसमें हर पदाधिकारी 25 से 50 व्यापारियों से संपर्क करेगा और हर रविवार इसकी समीक्षा होगी। 2027 में व्यापारियों का बड़ा सम्मेलन करने की तैयारी पर भी चर्चा हुई। बैठक में अर्जुन अग्रवाल, संतोष श्रीवास्तव, राजेश अग्रवाल, विनोद गुप्ता और दिलीप गुप्ता समेत कई व्यापारी मौजूद रहे।"
+   ]
+  },
+  "en": {
+   "headline": "Gorakhpur chemists launch campaign against fake and narcotic medicines",
+   "summary": "The drug traders' committee plans a Hindi rule book, five new panels and a 30-day membership drive.",
+   "body": [
+    "Medicine traders in Gorakhpur have decided to act on their own against the sale of counterfeit and narcotic drugs. At an executive meeting held at a hotel in Golghar on Sunday, the city's drug traders' committee resolved to run an awareness campaign in the medicine market. The meeting was chaired by committee president Yogendra Nath Dubey.",
+    "The committee will prepare a Hindi guidebook for traders on the rules and latest directions of the drug department. It will also write to the state Food Safety and Drug Administration seeking clear guidelines on online portals, QR codes, digital records and stock updates.",
+    "General secretary Alok Chaurasia urged traders to buy only from reliable licensed suppliers, keep bills and batch-number records for every purchase, and report any suspicious medicine to the drug department immediately. Five new committees were set up to handle coordination with the administration, membership, legal aid, awareness about fake drugs, and media.",
+    "The meeting also approved a 30-day membership drive in which each office-bearer will contact 25 to 50 traders, with progress reviewed every Sunday. Preparations for a large traders' convention in 2027 were discussed. Arjun Agarwal, Santosh Srivastava, Rajesh Agarwal, Vinod Gupta and Dilip Gupta were among those present."
+   ]
+  },
+  "district": "Gorakhpur",
+  "division": "Gorakhpur",
+  "category": "Health",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Amar Ujala: Crackdown on counterfeit and narcotic drugs in Gorakhpur medicine market",
+    "url": "https://www.amarujala.com/gorakhpur/crackdown-to-be-launched-against-counterfeit-and-narcotic-drugs-in-the-pharmaceutical-market-gorakhpur-news-c-7-gkp1038-1554810-2026-12-21"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.302Z",
+  "id": "gorakhpur-chemists-launch-campaign-against-fake-and-narcotic-medicines-1aa637",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2021/12/02/gorakhpur_1638430283.jpeg",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": true,
+  "hi": {
+   "headline": "हरदोई प्रादेशिक हॉकी में शिवगढ़ चैंपियन, फाइनल में एनईआर गोरखपुर को 1-0 से हराया",
+   "summary": "विजेता टीम को 51 हजार रुपये, ट्रॉफी और प्रमाण पत्र मिला; उपविजेता गोरखपुर को 25 हजार रुपये दिए गए।",
+   "body": [
+    "हरदोई के आरआर कॉलेज मैदान पर चल रहे श्रीश चंद्र अग्रवाल प्रादेशिक हॉकी टूर्नामेंट का खिताब शिवगढ़ की टीम ने जीत लिया है। सोमवार को खेले गए फाइनल में शिवगढ़ ने पूर्वोत्तर रेलवे (एनईआर) गोरखपुर को 1-0 से हराया। शिवगढ़ ने मैच में बढ़त बनाई और आखिर तक उसे बनाए रखा।",
+    "टूर्नामेंट 15 दिसंबर से शुरू हुआ था, जिसमें प्रदेश की कई टीमों ने हिस्सा लिया। फाइनल देखने के लिए मैदान पर बड़ी संख्या में खेल प्रेमी पहुंचे। रायबरेली जिले का शिवगढ़ लंबे समय से हॉकी के लिए जाना जाता है और यहां के कई खिलाड़ी राष्ट्रीय स्तर तक खेल चुके हैं। गांव के मैदानों से निकले खिलाड़ियों ने रेलवे जैसी मजबूत टीम को हराकर फिर अपना दम दिखाया।",
+    "समापन समारोह के मुख्य अतिथि पूर्व राज्यसभा सांसद नरेश अग्रवाल रहे। उन्होंने विजेता शिवगढ़ टीम को 51 हजार रुपये नकद, ट्रॉफी और प्रमाण पत्र दिया। उपविजेता एनईआर गोरखपुर को 25 हजार रुपये, ट्रॉफी और प्रमाण पत्र मिला। उन्होंने कहा कि ऐसे टूर्नामेंट से गांव और कस्बों के खिलाड़ियों को आगे बढ़ने का मौका मिलता है।",
+    "समारोह में श्रीश चंद्र पब्लिक इंटर कॉलेज के छात्र-छात्राओं ने सांस्कृतिक कार्यक्रम पेश किए। राम प्रकाश शुक्ला और तेगू सिंह ने संचालन और कमेंट्री की। मैचों में बृजेश यादव, अमित गुप्ता, लाल खान, जावेद और अल्ताफ ने रेफरी की भूमिका निभाई।"
+   ]
+  },
+  "en": {
+   "headline": "Shivgarh win Hardoi regional hockey title, beat NER Gorakhpur 1-0 in final",
+   "summary": "The winners took home Rs 51,000, a trophy and certificates; runners-up NER Gorakhpur received Rs 25,000.",
+   "body": [
+    "Shivgarh have won the Shrish Chandra Agarwal Regional Hockey Tournament at the R.R. College ground in Hardoi. In Monday's final, Shivgarh beat North Eastern Railway (NER) Gorakhpur 1-0, taking the lead and holding on until the final whistle.",
+    "The tournament began on December 15 with teams from across the state. A large crowd turned up for the final. Shivgarh, in Raebareli district, has a long tradition of hockey, and several players from the area have gone on to play at the national level. On Monday the village side again proved its strength by beating a well-drilled railway team.",
+    "Former Rajya Sabha member Naresh Agarwal was the chief guest at the closing ceremony. He presented the Shivgarh team with Rs 51,000 in cash, a trophy and certificates, while runners-up NER Gorakhpur received Rs 25,000, a trophy and certificates. He said tournaments like this give players from villages and small towns a chance to move up.",
+    "Students of Shrish Chandra Public Inter College presented cultural programmes at the ceremony. Ram Prakash Shukla and Tegu Singh hosted and provided commentary, while Brijesh Yadav, Amit Gupta, Lal Khan, Javed and Altaf officiated as referees during the matches."
+   ]
+  },
+  "district": "Hardoi",
+  "division": "Lucknow",
+  "category": "Sports",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Amar Ujala: Shivgarh won regional hockey tournament by defeating Gorakhpur",
+    "url": "https://www.amarujala.com/uttar-pradesh/hardoi/shivgarh-won-the-regional-hockey-tournament-title-by-defeating-gorakhpur-hardoi-news-c-213-1-hra1004-162173-2026-12-21"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.302Z",
+  "id": "shivgarh-win-hardoi-regional-hockey-title-beat-ner-gorakhpur-3fcd17",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/4cplus/2026/12/21/fata-27-haka-taranamata-ka-vajata-tama-ka-caka-oura-tarafa-thakara-kaya-gaya-parasakata-va-majatha-patha-thhaka_cf1bb7b48e2b243233538d7625237543.jpeg?w=1200&dpr=1.0",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "मेरठ के कृष्णा नगर में सड़क-नाली नहीं बनी, लोगों ने दी चुनाव बहिष्कार की चेतावनी",
+   "summary": "वार्ड सात के कृष्णा नगर सोफीपुर और भीमनगर के लोगों का कहना है कि साल भर में कई बार लिखित शिकायत के बाद भी काम शुरू नहीं हुआ।",
+   "body": [
+    "मेरठ नगर निगम के वार्ड सात की कृष्णा नगर सोफीपुर और भीमनगर कॉलोनी के लोगों ने विकास कार्य न होने पर नाराजगी जताई है। कृष्णा नगर कल्याण समिति ने चेतावनी दी है कि अगर जल्द सड़क, नाली और पुलिया का काम शुरू नहीं हुआ तो लोग चुनाव का बहिष्कार करेंगे और गृहकर भी जमा नहीं करेंगे।",
+    "समिति के उपाध्यक्ष प्रभात सिंह शर्मा ने आरोप लगाया कि नगर निगम इलाके की लगातार अनदेखी कर रहा है। लंबे समय से सड़कें टूटी हैं और नालियां व पुलिया नहीं बनी हैं, जिससे लोगों को रोज परेशानी झेलनी पड़ती है।",
+    "समिति अध्यक्ष चरण सिंह बालियान ने बताया कि 27 फरवरी से 15 दिसंबर 2026 के बीच कई बार नगर आयुक्त को लिखित प्रार्थना पत्र दिए गए। अवर अभियंता से भी बार-बार संपर्क किया गया। उनका कहना है कि 6 दिसंबर को बताया गया था कि निगम विकास कार्य के लिए बजट देगा, लेकिन अब तक काम शुरू नहीं हुआ और अब बजट की कमी बताई जा रही है।",
+    "बैठक में महासचिव सूरजपाल सिंह और सचिव रोहताश सिंह सिरोही समेत कई लोग मौजूद रहे। लोगों ने नगर आयुक्त को फिर से प्रार्थना पत्र देकर जल्द काम शुरू कराने की मांग की है। नगर निगम की ओर से इस पर अभी कोई जवाब नहीं आया है।"
+   ]
+  },
+  "en": {
+   "headline": "Meerut's Krishna Nagar residents threaten poll boycott over missing roads and drains",
+   "summary": "Residents of Ward 7 say repeated written complaints to the municipal corporation this year have produced no work.",
+   "body": [
+    "Residents of the Krishna Nagar Sofipur and Bhimnagar colonies in Ward 7 of the Meerut Municipal Corporation have warned that they will boycott elections and stop paying house tax if work on roads, drains and culverts does not begin soon. The warning was issued by the Krishna Nagar Kalyan Samiti, the local residents' welfare committee.",
+    "Committee vice-president Prabhat Singh Sharma accused the corporation of neglecting the area. Roads have been broken for a long time, and drains and culverts have not been built, causing daily hardship, residents said.",
+    "Committee president Charan Singh Baliyan said written applications were submitted to the municipal commissioner several times between February 27 and December 15 this year, and the junior engineer was contacted repeatedly. On December 6 the committee was told the corporation would release funds for the work, he said, but nothing has started and officials are now citing a shortage of budget.",
+    "General secretary Suraj Pal Singh and secretary Rohtash Singh Sirohi were among those present at the meeting. Residents have sent another application to the municipal commissioner asking for work to start without delay. The corporation has not yet responded."
+   ]
+  },
+  "district": "Meerut",
+  "division": "Meerut",
+  "category": "Civic",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Amar Ujala: Public outrage over lack of development work, threat to boycott elections",
+    "url": "https://www.amarujala.com/uttar-pradesh/meerut/public-outrage-over-lack-of-development-work-threat-to-boycott-elections-meerut-news-c-14-1-mrt1002-1384769-2026-12-21"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.301Z",
+  "id": "meerut-s-krishna-nagar-residents-threaten-poll-boycott-over-9eeac7",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2025/04/09/meerut-city_3e8cb1074b876797c924cc60bdd10a91.jpeg?w=1200&dpr=1.0",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "मेरठ में ध्वस्तीकरण के डर से विक्टोरिया पार्क में जुटे सैकड़ों लोग, एमडीए घेरने पर अड़े",
+   "summary": "उल्देपुर, सेंट्रल मार्केट, शास्त्री नगर और जागृति विहार के लोगों ने कहा कि वे अपने मकान नहीं टूटने देंगे; पुलिस से धक्का-मुक्की भी हुई।",
+   "body": [
+    "सुप्रीम कोर्ट के एक आदेश के बाद मकान और दुकानें टूटने की आशंका से नाराज मेरठ के सैकड़ों लोग सोमवार को विक्टोरिया पार्क में जुटे। उल्देपुर, सेंट्रल मार्केट, शास्त्री नगर और जागृति विहार के लोग यहां से मेरठ विकास प्राधिकरण (एमडीए) के दफ्तर का घेराव करने निकलना चाहते थे। प्रदर्शन की घोषणा रविंद्र गुर्जर ने की थी।",
+    "प्रदर्शन में बड़ी संख्या में महिलाएं शामिल रहीं। उन्होंने कहा कि वे किसी भी हाल में अपने घर नहीं टूटने देंगी। लोगों का सवाल था कि जब कॉलोनियां बस रही थीं, तब अधिकारियों ने कार्रवाई क्यों नहीं की और अब सालों बाद लोगों को सजा क्यों दी जा रही है। उन्होंने प्रभावित परिवारों के लिए राहत और जिम्मेदार अफसरों पर कार्रवाई की मांग की।",
+    "हालात को देखते हुए सीओ सिविल लाइंस सौम्या अस्थाना और सीओ कोतवाली संग्राम सिंह भारी पुलिस बल के साथ पार्क के आसपास तैनात रहे। कई बार पुलिस और प्रदर्शनकारियों के बीच धक्का-मुक्की हुई। एसपी सिटी और एडीएम सिटी ने लोगों को समझाने की कोशिश की, लेकिन भीड़ एमडीए दफ्तर पर ताला लगाने की बात पर अड़ी रही।",
+    "रविंद्र गुर्जर ने लोगों को भरोसा दिलाया कि किसी का मकान नहीं टूटेगा और वे सुप्रीम कोर्ट में कानूनी लड़ाई लड़ रहे हैं। उन्होंने एडीएम सिटी और एसपी सिटी को ज्ञापन सौंपा। प्रशासन की ओर से अभी यह साफ नहीं किया गया है कि आदेश के तहत कितने निर्माणों पर कार्रवाई होनी है और इसकी समय सीमा क्या है।"
+   ]
+  },
+  "en": {
+   "headline": "Meerut residents fearing demolition rally at Victoria Park, try to besiege MDA",
+   "summary": "People from Uldepur, Central Market, Shastri Nagar and Jagriti Vihar vowed to save their homes; there were scuffles with police.",
+   "body": [
+    "Hundreds of Meerut residents worried that their homes and shops could be demolished following a Supreme Court order gathered at Victoria Park on Monday. People from Uldepur, Central Market, Shastri Nagar and Jagriti Vihar planned to march from the park and surround the office of the Meerut Development Authority. The protest had been called by Ravindra Gurjar.",
+    "Many women joined the gathering and said they would not let their houses be pulled down under any circumstances. Protesters asked why officials had not acted when the colonies were being built and why residents were being punished years later. They demanded relief for affected families and action against the officials responsible.",
+    "Circle Officers Saumya Asthana of Civil Lines and Sangram Singh of Kotwali were deployed around the park with a large police force, and there were repeated scuffles between police and protesters. The Superintendent of Police (City) and the Additional District Magistrate (City) tried to calm the crowd, but many insisted on locking the authority's office.",
+    "Gurjar assured the crowd that no home would be demolished and said a legal battle was under way in the Supreme Court on residents' behalf. He handed a memorandum to the two officers. The administration has not yet said how many structures the order covers or what the timeline for any action is."
+   ]
+  },
+  "district": "Meerut",
+  "division": "Meerut",
+  "category": "Civic",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amar Ujala: Residents gathered at Victoria Park in Meerut",
+    "url": "https://www.amarujala.com/uttar-pradesh/meerut/meerut-residents-from-uldepur-central-market-and-jagriti-vihar-gathered-at-victoria-park-2026-12-21"
+   },
+   {
+    "name": "News Prahari: Anger at Victoria Park over demolition",
+    "url": "https://www.newsprahari.com/2026/12/blog-post_8482.html"
+   },
+   {
+    "name": "Amar Ujala: Ravindra Gurjar on Meerut demolitions",
+    "url": "https://www.amarujala.com/video/uttar-pradesh/meerut/video-meerut-ravindra-gurjar-says-if-even-a-single-house-is-demolished-i-will-have-my-own-head-severed-have-faith-in-me-2026-12-21"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.300Z",
+  "id": "meerut-residents-fearing-demolition-rally-at-victoria-park-try-d3b0ca",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/21/varathha-jatata-mahale_290b0dbb9f007cc4e732e93d43ba7830.jpeg?w=1200&dpr=1.0",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "वाराणसी-गोरखपुर रूट पर 26 दिसंबर को दो ट्रेनें रद्द, कृषक एक्सप्रेस समेत चार का टर्मिनल बदला",
+   "summary": "बेल्थरा रोड-लार रोड के बीच दोहरीकरण के बाद इंटरलॉकिंग का काम होगा, 26 दिसंबर को रेल संरक्षा आयुक्त निरीक्षण करेंगे।",
+   "body": [
+    "वाराणसी-गोरखपुर रेल मार्ग पर सफर करने वाले यात्रियों को अगले कुछ दिन परेशानी झेलनी पड़ेगी। पूर्वोत्तर रेलवे ने औंड़िहार-भटनी खंड पर बेल्थरा रोड से लार रोड के बीच 13 किलोमीटर लंबे हिस्से के दोहरीकरण के बाद प्री नॉन-इंटरलॉकिंग और नॉन-इंटरलॉकिंग का काम शुरू किया है। रेल संरक्षा आयुक्त 26 दिसंबर को इस खंड का निरीक्षण करेंगे।",
+    "इस काम के कारण 26 दिसंबर को गोरखपुर छावनी-वाराणसी सिटी एक्सप्रेस (15129) और वापसी में वाराणसी सिटी-गोरखपुर छावनी एक्सप्रेस (15130) रद्द रहेंगी। बनारस-भटनी पैसेंजर (55138) 24 से 26 दिसंबर तक भटनी की जगह मऊ तक ही जाएगी, जबकि भटनी-वाराणसी सिटी पैसेंजर (55137) इन्हीं तारीखों में मऊ से चलेगी।",
+    "लखनऊ-वाराणसी सिटी कृषक एक्सप्रेस (15008) 25 दिसंबर को वाराणसी सिटी की जगह गोरखपुर जंक्शन पर ही यात्रा खत्म करेगी। वापसी में वाराणसी सिटी-लखनऊ कृषक एक्सप्रेस (15007) 26 दिसंबर को वाराणसी सिटी की बजाय गोरखपुर जंक्शन से चलेगी। इसके अलावा छह और ट्रेनों के समय में बदलाव किया गया है।",
+    "पूर्वोत्तर रेलवे के वाराणसी मंडल के जनसंपर्क अधिकारी महेश गुप्ता ने यह जानकारी दी। रेलवे ने यात्रियों से अपील की है कि सफर से पहले 139 हेल्पलाइन या एनटीईएस पर अपनी ट्रेन की स्थिति जरूर देख लें। कोहरे के कारण इस समय कई ट्रेनें पहले से देरी से चल रही हैं, इसलिए यात्रा की योजना सोच-समझकर बनाएं।"
+   ]
+  },
+  "en": {
+   "headline": "Two trains cancelled on Varanasi-Gorakhpur route on December 26, four cut short",
+   "summary": "Interlocking work follows doubling between Belthara Road and Lar Road, which the rail safety commissioner inspects on December 26.",
+   "body": [
+    "Passengers on the Varanasi-Gorakhpur rail route face disruption over the coming days. North Eastern Railway has begun pre-non-interlocking and non-interlocking work after doubling a 13 km stretch between Belthara Road and Lar Road on the Aunrihar-Bhatni section. The Commissioner of Railway Safety will inspect the section on December 26.",
+    "Because of the work, the Gorakhpur Cantt-Varanasi City Express (15129) and the return Varanasi City-Gorakhpur Cantt Express (15130) will be cancelled on December 26. The Banaras-Bhatni passenger train (55138) will run only up to Mau instead of Bhatni from December 24 to 26, and the Bhatni-Varanasi City passenger (55137) will start from Mau on those days.",
+    "The Lucknow-Varanasi City Krishak Express (15008) will end its journey at Gorakhpur Junction instead of Varanasi City on December 25. On the return leg, the Varanasi City-Lucknow Krishak Express (15007) will start from Gorakhpur Junction on December 26. The timings of six other trains have also been changed.",
+    "Mahesh Gupta, public relations officer of North Eastern Railway's Varanasi division, gave the details. The railway has asked passengers to check the status of their trains on the 139 helpline or the National Train Enquiry System before setting out. With fog already delaying many services, travellers are advised to plan their journeys carefully."
+   ]
+  },
+  "district": "Gorakhpur",
+  "division": "Gorakhpur",
+  "category": "Transport",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Amar Ujala: Two trains cancelled, terminals changed on Varanasi-Gorakhpur route",
+    "url": "https://www.amarujala.com/uttar-pradesh/varanasi/rail-passengers-varanasi-gorakhpur-route-face-increased-inconvenience-two-trains-cancelled-terminals-changed-2026-12-21"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.299Z",
+  "id": "two-trains-cancelled-on-varanasi-gorakhpur-route-on-december-b0b36e",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/4cplus/2026/09/26/thhasakana-lga-pataraya-sathhara-karaya-ma-jata-ral-madal-kaii-tarana-narasata-brasha-na-macaii-tabha_c923765cb3530a22e2f51983ccd322cb.jpeg?w=1200&dpr=1.0",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "यौन उत्पीड़न जांच में दोषी दरोगा ने तथ्य छिपाकर पाया पदक, अब वापस होगा, वेतन से वसूली",
+   "summary": "लखनऊ कमिश्नरेट में तैनात दरोगा का प्रशंसनीय सेवा पदक और प्रशस्ति पत्र वापस लेकर नकद इनाम की वसूली का आदेश हुआ है।",
+   "body": [
+    "उत्तर प्रदेश पुलिस ने लखनऊ कमिश्नरेट में लिपिक संवर्ग में तैनात एक सब-इंस्पेक्टर से प्रशंसनीय सेवा पदक वापस ले लिया है। आरोप है कि दरोगा ने अपने खिलाफ हुई यौन उत्पीड़न की जांच और उसके नतीजे छिपाकर पदक के लिए आवेदन किया था। विभाग ने पदक के साथ मिला प्रशस्ति पत्र भी वापस ले लिया है और नकद इनाम की रकम उसके वेतन से वसूलने का आदेश दिया है।",
+    "जानकारी के मुताबिक जुलाई 2025 में दरोगा के खिलाफ यौन उत्पीड़न की शिकायत हुई थी। 30 नवंबर 2025 को पूरी हुई प्रारंभिक जांच में उसे दोषी पाया गया। इसके बावजूद 26 जनवरी 2026 को भेजे गए पदक के प्रस्ताव में उसने इस जांच का जिक्र नहीं किया और खुद को बेदाग बताया। इसी आधार पर उसे पदक और प्रशस्ति पत्र मिल गया।",
+    "मामला सामने आने पर लखनऊ कमिश्नरेट ने डीजीपी मुख्यालय में आईजी स्थापना को इसकी जानकारी भेजी। इसके बाद पदक वापस लेने और वसूली की कार्रवाई की गई।",
+    "पुलिस अब यह भी जांच कर रही है कि प्रस्ताव के सत्यापन के दौरान यह बात पकड़ में क्यों नहीं आई और किस स्तर पर चूक हुई। अधिकारियों का कहना है कि पदकों के प्रस्ताव में किसी भी तरह की गलत जानकारी देने वालों पर सख्त कार्रवाई होगी। इस मामले के बाद पदकों के लिए भेजे जाने वाले नामों की जांच प्रक्रिया को और कड़ा करने पर भी विचार हो रहा है।"
+   ]
+  },
+  "en": {
+   "headline": "Lucknow sub-inspector loses police medal for hiding sexual harassment inquiry",
+   "summary": "The commendation medal and certificate have been withdrawn and the cash award will be recovered from his salary.",
+   "body": [
+    "Uttar Pradesh Police have withdrawn a commendable service medal from a sub-inspector posted in the clerical cadre of the Lucknow Police Commissionerate after finding that he concealed a sexual harassment inquiry against him when applying for it. The certificate of appreciation that came with the medal has also been taken back, and the cash award is to be recovered from his salary.",
+    "A sexual harassment complaint was filed against the officer in July 2025, and a preliminary inquiry completed on November 30, 2025, found him guilty. Despite this, the proposal for the medal submitted on January 26, 2026, made no mention of the inquiry and presented his record as clean. He was awarded the medal and certificate on that basis.",
+    "Once the matter came to light, the Lucknow Commissionerate informed the Inspector General (Establishment) at police headquarters, which ordered the medal withdrawn and the money recovered.",
+    "Police are now also examining how the proposal cleared verification without the inquiry being noticed, and at which level the lapse occurred. Officials say anyone who gives false information in a medal proposal will face strict action, and the department is considering tightening the checks on names sent up for awards so that similar cases do not slip through again."
+   ]
+  },
+  "district": "Lucknow",
+  "division": "Lucknow",
+  "category": "Police",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Aaj Tak: UP Police withdraws medal from Lucknow sub-inspector",
+    "url": "https://www.aajtak.in/uttar-pradesh/story/up-police-withdraws-medal-from-lucknow-sub-inspector-who-hid-sexual-harassment-inquiry-findings-lclam-rptc-2727337-2026-12-21"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.298Z",
+  "id": "lucknow-sub-inspector-loses-police-medal-for-hiding-sexual-277f01",
+  "photo": {
+   "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b28db80610f2-accused-sub-inspector-arvind-kumar-verma-photo--itg-215542698-16x9.jpg",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "कानपुर में 2016 में किशोरी से सामूहिक दुष्कर्म के दो दोषियों को उम्रकैद",
+   "summary": "पॉक्सो कोर्ट ने दोनों पर 71-71 हजार रुपये का जुर्माना भी लगाया, पूरी राशि पीड़िता को मिलेगी।",
+   "body": [
+    "कानपुर की विशेष पॉक्सो अदालत ने करीब दस साल पुराने एक मामले में 14 साल की किशोरी से सामूहिक दुष्कर्म के दो दोषियों को उम्रकैद की सजा सुनाई है। विशेष न्यायाधीश पवन कुमार राय ने दोनों पर 71-71 हजार रुपये का जुर्माना भी लगाया। अदालत ने आदेश दिया है कि जुर्माने की पूरी रकम पीड़िता को दी जाएगी।",
+    "अभियोजन के मुताबिक घटना 28 फरवरी 2016 की रात छावनी थाना क्षेत्र की है। किशोरी शौच के लिए पास के जंगल वाले इलाके में गई थी, तभी तीन युवकों ने उसे पकड़ लिया, मारपीट की और दुष्कर्म किया। पास की एक महिला ने उसे ले जाते देखा और परिवार को बताया। परिवार के लोग पहुंचे तो किशोरी बेहोशी की हालत में मिली।",
+    "पीड़िता की बड़ी बहन ने छावनी थाने में रिपोर्ट दर्ज कराई थी। पुलिस ने तीनों आरोपियों के खिलाफ आरोप पत्र दाखिल किया। सुनवाई के दौरान एक आरोपी की मौत हो गई, इसलिए उसके खिलाफ कार्यवाही खत्म हो गई। बाकी दो आरोपियों को अदालत ने गवाहों के बयानों और सबूतों के आधार पर दोषी माना।",
+    "विशेष लोक अभियोजक ने बताया कि अभियोजन ने अदालत में गवाह और चिकित्सा सबूत पेश किए, जिनके आधार पर फैसला आया। फैसले के बाद दोनों दोषियों को जेल भेज दिया गया। पीड़िता के परिवार ने कहा कि लंबे इंतजार के बाद उन्हें न्याय मिला है। ऐसे मामलों में पीड़ित परिवार 1090 या 112 पर मदद ले सकते हैं।"
+   ]
+  },
+  "en": {
+   "headline": "Two get life in prison for 2016 gang rape of teenager in Kanpur",
+   "summary": "The special POCSO court also fined each Rs 71,000, the full amount to go to the survivor.",
+   "body": [
+    "A special court for cases under the Protection of Children from Sexual Offences Act in Kanpur has sentenced two men to life imprisonment for the gang rape of a 14-year-old girl nearly ten years ago. Special Judge Pawan Kumar Rai also fined each of them Rs 71,000 and ordered that the entire amount be paid to the survivor.",
+    "According to the prosecution, the crime took place on the night of February 28, 2016, in the Chhawani police station area. The girl had gone to a wooded area nearby to relieve herself when three young men seized her, beat her and raped her. A woman living nearby saw her being taken away and alerted the family, who found the girl unconscious.",
+    "The girl's elder sister lodged a complaint at Chhawani police station, and police filed a charge sheet against all three accused. One of them died while the trial was under way, ending the proceedings against him. The court convicted the other two on the basis of witness testimony and the evidence on record.",
+    "The special public prosecutor said witnesses and medical evidence presented in court formed the basis of the verdict. Both convicts were sent to jail after sentencing. The family said they had finally received justice after a long wait. Survivors and families in such cases can seek help on the 1090 and 112 helplines."
+   ]
+  },
+  "district": "Kanpur Nagar",
+  "division": "Kanpur",
+  "category": "Courts",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Amar Ujala: Two sentenced to life for gang rape of teenage girl in Kanpur",
+    "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-two-sentenced-to-life-imprisonment-for-gang-misdeeds-of-a-teenage-girl-2026-12-21"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.297Z",
+  "id": "two-get-life-in-prison-for-2016-gang-rape-14d7f2",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2024/11/29/khathaya-patharatha-ma-malvata-para-karata-na-lgaya-jaramana_8bd385377be5b54d3102774de504fe56.jpeg?w=1200&dpr=1.0",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "वरिष्ठ पत्रकार अच्युतानंद मिश्र का काशी के मणिकर्णिका घाट पर अंतिम संस्कार, प्रधानमंत्री ने जताया शोक",
+   "summary": "पत्रकारिता विश्वविद्यालय के पूर्व कुलपति रहे मिश्र का लखनऊ के एसजीपीजीआई में निधन हुआ था; पौत्र ने मुखाग्नि दी।",
+   "body": [
+    "हिंदी पत्रकारिता के वरिष्ठ संपादक और लेखक डॉ. अच्युतानंद मिश्र का सोमवार को वाराणसी के मणिकर्णिका घाट पर अंतिम संस्कार किया गया। उनके पौत्र प्रतीक मिश्र ने मुखाग्नि दी। मिश्र का रविवार को लखनऊ के संजय गांधी स्नातकोत्तर आयुर्विज्ञान संस्थान (एसजीपीजीआई) में निधन हो गया था। वह करीब 90 वर्ष के थे।",
+    "अच्युतानंद मिश्र ने करीब पांच दशक तक पत्रकारिता, संपादन, लेखन और पत्रकारिता शिक्षा में काम किया। वह जनसत्ता समेत कई अखबारों के संपादक रहे और भोपाल के माखनलाल चतुर्वेदी राष्ट्रीय पत्रकारिता एवं संचार विश्वविद्यालय के कुलपति भी रहे। बाद में वह मंगलायतन विश्वविद्यालय के कुलाधिपति रहे। उनके पढ़ाए और साथ काम कर चुके कई पत्रकार आज बड़े पदों पर हैं।",
+    "प्रधानमंत्री नरेंद्र मोदी ने उनके निधन पर गहरा दुख जताया। प्रधानमंत्री ने कहा कि अच्युतानंद मिश्र ने दशकों तक अपने लेखन, संपादन और विचारों के जरिए साहित्य, समाज और पत्रकारिता से जुड़े मुद्दों को उठाया। उन्होंने दिवंगत आत्मा की शांति की प्रार्थना की।",
+    "अंतिम यात्रा में देशभर से पत्रकार, लेखक और जनप्रतिनिधि पहुंचे। दिल्ली से वरिष्ठ पत्रकार राहुल देव आए। आयुष मंत्री डॉ. दयाशंकर मिश्र 'दयालु', भाजपा के प्रदेश प्रवक्ता अशोक पांडेय और एमएलसी धर्मेंद्र राय ने भी श्रद्धांजलि दी। साथियों ने उन्हें सादगी और मूल्यों वाली पत्रकारिता का प्रतीक बताया।"
+   ]
+  },
+  "en": {
+   "headline": "Veteran journalist Achyutanand Mishra cremated at Varanasi's Manikarnika Ghat",
+   "summary": "The former vice-chancellor of a journalism university died at SGPGI in Lucknow; Prime Minister Modi expressed grief.",
+   "body": [
+    "Senior Hindi editor and writer Achyutanand Mishra was cremated at Manikarnika Ghat in Varanasi on Monday, with his grandson Pratik Mishra lighting the pyre. Mishra died on Sunday at the Sanjay Gandhi Postgraduate Institute of Medical Sciences in Lucknow. He was about 90 years old.",
+    "Mishra spent nearly five decades in journalism, editing, writing and journalism education. He edited several newspapers, including Jansatta, and served as vice-chancellor of the Makhanlal Chaturvedi National University of Journalism and Communication in Bhopal. He was later chancellor of Mangalayatan University. Many journalists who trained or worked under him now hold senior posts in the profession.",
+    "Prime Minister Narendra Modi expressed deep sorrow at his death. He said Mishra had for decades raised issues of literature, society and journalism through his writing, editing and ideas, and prayed for the peace of the departed soul.",
+    "Journalists, writers and public figures from across the country attended the funeral. Senior journalist Rahul Dev travelled from Delhi, and Ayush minister Dayashankar Mishra 'Dayalu', BJP state spokesperson Ashok Pandey and MLC Dharmendra Rai paid their respects. Colleagues remembered him as a symbol of simple, principled journalism who remained a mentor to younger reporters until his last years."
+   ]
+  },
+  "district": "Varanasi",
+  "division": "Varanasi",
+  "category": "Society",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amar Ujala: Dr Achyutanand Mishra laid to rest in Kashi",
+    "url": "https://www.amarujala.com/uttar-pradesh/varanasi/varanasi-dr-achyutanand-mishra-laid-rest-in-kashi-pm-modi-expresses-grief-grandson-performs-last-rites-2026-12-21"
+   },
+   {
+    "name": "ThePrint Hindi: PM Modi condoles demise of Achyutanand Mishra",
+    "url": "https://hindi.theprint.in/india/pm-modi-condoles-the-demise-of-senior-journalist-achyutananda-mishra/1097157/"
+   },
+   {
+    "name": "Bhadas4Media: Former Jansatta editor Achyutanand Mishra passes away",
+    "url": "https://www.bhadas4media.com/former-jansatta-editor-achyutanand-mishra-passes-away/"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.296Z",
+  "id": "veteran-journalist-achyutanand-mishra-cremated-at-varanasi-s-manikarni-cf37ab",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/21/ma-naeka-ranaeka-ghata-para-da-acayatanatha-mashara-ka-bra-ma-caraca-karata-ganaemanaya_cccbd64aae7c7938a6880ad03cd99e82.jpeg?w=1200&dpr=1.0",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "कानपुर में ड्रोन से निगरानी के बाद तीन इलाकों में छापे, 13 गांजा विक्रेता गिरफ्तार",
+   "summary": "किदवईनगर, पनकी और चकेरी में एक साथ हुई कार्रवाई में करीब 17 किलो गांजा बरामद हुआ, जिसकी कीमत 10 लाख रुपये से ज्यादा बताई गई।",
+   "body": [
+    "कानपुर पुलिस ने रविवार देर रात ड्रोन से निगरानी के बाद तीन थाना क्षेत्रों में एक साथ छापे मारकर 13 लोगों को गांजा बेचने के आरोप में गिरफ्तार किया है। पुलिस के मुताबिक इनके पास से करीब 17 किलो गांजा बरामद हुआ, जिसकी कीमत करीब 10.2 लाख रुपये आंकी गई है। पकड़े गए लोगों में कुछ महिलाएं भी शामिल हैं।",
+    "डीसीपी मुख्यालय एसएम कासिम आबिदी ने बताया कि क्राइम ब्रांच की स्वाट और सर्विलांस टीमों ने किदवईनगर, पनकी और चकेरी में कार्रवाई की। छापे से पहले ड्रोन उड़ाकर इलाकों पर नजर रखी गई, ताकि आरोपी भाग न सकें। कंजड़नपुरवा, पनकी के पास रेलवे क्रॉसिंग और लाल बंगला इलाके में ठिकानों पर दबिश दी गई। गोविंदनगर, किदवईनगर और चकेरी थानों की पुलिस भी टीम के साथ रही।",
+    "पुलिस के मुताबिक आरोपी थोक और फुटकर दोनों तरह से गांजा बेचते थे। तीनों थानों में एनडीपीएस एक्ट की धारा 8/20 के तहत मुकदमे दर्ज किए गए हैं और सभी आरोपियों को जेल भेजा जा रहा है। पुलिस यह भी पता लगा रही है कि गांजा कहां से लाया जाता था और इसकी सप्लाई किन लोगों तक होती थी।",
+    "कानपुर में पिछले कुछ हफ्तों से नशे के कारोबार के खिलाफ अभियान चल रहा है। नवंबर में भी कंजड़पुरवा इलाके में ड्रोन की मदद से बड़ा सर्च ऑपरेशन किया गया था। पुलिस ने लोगों से अपील की है कि नशे की बिक्री की जानकारी हो तो तुरंत नजदीकी थाने या 112 पर सूचना दें, सूचना देने वाले का नाम गुप्त रखा जाएगा।"
+   ]
+  },
+  "en": {
+   "headline": "Drone-guided raids in three Kanpur areas net 13 alleged ganja sellers",
+   "summary": "Simultaneous raids in Kidwainagar, Panki and Chakeri recovered about 17 kg of cannabis worth over Rs 10 lakh, police said.",
+   "body": [
+    "Kanpur police arrested 13 people on charges of selling cannabis after carrying out simultaneous raids in three police station areas late on Sunday night, using drones to watch the targets beforehand. About 17 kg of ganja, valued by police at roughly Rs 10.2 lakh, was recovered. Some women are among those arrested.",
+    "Deputy Commissioner of Police (Headquarters) S.M. Kasim Abidi said SWAT and surveillance teams of the Crime Branch carried out the raids in Kidwainagar, Panki and Chakeri. Drones were flown over the localities before the teams moved in so that suspects could not slip away. Hideouts in Kanjadanpurwa, near a railway crossing in Panki and in Lal Bangla were searched, with police from the Govindnagar, Kidwainagar and Chakeri stations taking part.",
+    "According to police, the accused sold ganja both wholesale and in small packets. Cases have been registered at the three police stations under Sections 8 and 20 of the Narcotic Drugs and Psychotropic Substances Act, and the accused are being sent to jail. Investigators are now trying to trace where the drug came from and who it was being supplied to.",
+    "Kanpur police have been running a drive against the drug trade for several weeks, and a large drone-assisted search was carried out in the Kanjarpurwa area in November. Police have urged residents to report drug sales to their local station or on 112, and say informers' identities will be kept secret."
+   ]
+  },
+  "district": "Kanpur Nagar",
+  "division": "Kanpur",
+  "category": "Crime",
+  "importance": 2,
+  "sources": [
+   {
+    "name": "Amar Ujala: 13 cannabis sellers caught after drone surveillance in Kanpur",
+    "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-13-cannabis-sellers-apprehended-following-drone-surveillance-2026-12-21"
+   },
+   {
+    "name": "Amar Ujala: Kanjarpurwa search operation with drone surveillance",
+    "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-search-operation-in-kanjarpurwa-surveillance-via-drone-135-police-personnel-involved-three-arrested-2026-11-01"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.295Z",
+  "id": "drone-guided-raids-in-three-kanpur-areas-net-13-d81700",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/21/gaja-ka-satha-pakaugdha-gae-aarapa_e8eaf8a24136bb5fe9e78cfbd4f45d43.jpeg?w=1200&dpr=1.0",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "निकोलस पूरन बने लखनऊ सुपर जायंट्स के कप्तान, आईपीएल 2027 में करेंगे अगुवाई",
+   "summary": "ऋषभ पंत के दिल्ली कैपिटल्स जाने के बाद फ्रेंचाइजी ने अपने सबसे ज्यादा रन बनाने वाले बल्लेबाज को कमान दी।",
+   "body": [
+    "आईपीएल टीम लखनऊ सुपर जायंट्स ने वेस्टइंडीज के विकेटकीपर बल्लेबाज निकोलस पूरन को 2027 सीजन के लिए कप्तान बनाया है। सोमवार को इसका ऐलान हुआ। टीम के मालिक संजीव गोयनका ने कहा कि पूरन को कप्तान के रूप में पाकर अच्छा लग रहा है। आईपीएल में यह पूरन की पहली पूर्णकालिक कप्तानी होगी।",
+    "पिछले दो सीजन, 2025 और 2026 में टीम की कप्तानी ऋषभ पंत के पास थी। 2026 में टीम दसवें स्थान पर रही थी और पंत ने टूर्नामेंट खत्म होने से पहले ही कप्तानी छोड़ दी थी। बाद में लखनऊ ने उन्हें दिल्ली कैपिटल्स को ट्रेड कर दिया। कप्तानी के लिए पहले मिचेल मार्श का नाम आगे था, लेकिन उन्होंने पीएसएल खेलने के लिए आईपीएल से हटने का फैसला किया। एडेन मार्करम के नाम पर भी विचार हुआ था।",
+    "पूरन 2023 से लखनऊ टीम के साथ हैं। वह टीम के लिए सबसे ज्यादा रन बनाने वाले बल्लेबाज हैं और सबसे ज्यादा मैच खेलने वालों में दूसरे नंबर पर हैं। 2024 में पंजाब किंग्स के खिलाफ एक मैच में उन्होंने टीम की कप्तानी की थी, जब केएल राहुल इम्पैक्ट प्लेयर के तौर पर खेले थे।",
+    "पूरन के पास टी20 क्रिकेट में कप्तानी का अच्छा अनुभव है। वह 104 टी20 मैचों में कप्तानी कर चुके हैं, जिनमें 51 में जीत मिली है। लखनऊ के इकाना स्टेडियम में टीम के घरेलू मैच होते हैं, इसलिए शहर के क्रिकेट प्रेमियों को उम्मीद है कि नए कप्तान के साथ टीम पिछले सीजन की निराशा को पीछे छोड़ेगी।"
+   ]
+  },
+  "en": {
+   "headline": "Nicholas Pooran named Lucknow Super Giants captain for IPL 2027",
+   "summary": "With Rishabh Pant traded to Delhi Capitals, the franchise has handed the job to its leading run-scorer.",
+   "body": [
+    "Lucknow Super Giants on Monday named West Indies wicketkeeper-batter Nicholas Pooran as captain for the 2027 Indian Premier League season. Team owner Sanjeev Goenka said it was great to have Pooran as captain. It will be Pooran's first full-time captaincy in the IPL.",
+    "Rishabh Pant led the side in 2025 and 2026. He stepped down before the end of the 2026 tournament, in which Lucknow finished tenth, and was later traded to Delhi Capitals. Mitchell Marsh had been seen as the early favourite for the job, but he left the IPL to play in the Pakistan Super League. Aiden Markram was also considered.",
+    "Pooran joined Lucknow in 2023. He is the franchise's leading run-scorer and its second most-capped player. He captained the team once before, against Punjab Kings in 2024, when K.L. Rahul played as an Impact Player.",
+    "Pooran brings plenty of leadership experience in the shortest format, having captained sides in 104 T20 matches and won 51 of them. Lucknow play their home games at the Ekana Stadium, and fans in the city will hope a new captain helps the team put last season's disappointment behind it."
+   ]
+  },
+  "district": "Lucknow",
+  "division": "Lucknow",
+  "category": "Sports",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "ESPNcricinfo: IPL 2027, Nicholas Pooran named Lucknow Super Giants captain",
+    "url": "https://www.espn.in/cricket/story/_/id/50847687/ipl-2027-nicholas-pooran-named-lucknow-super-giants-captain"
+   },
+   {
+    "name": "Cricinfo: Nicholas Pooran named LSG captain",
+    "url": "https://www.cricinfo.com/story/ipl-2027-nicholas-pooran-named-lucknow-super-giants-captain-1567915"
+   },
+   {
+    "name": "ANI: Pooran appointed LSG captain for IPL 2027",
+    "url": "https://www.aninews.in/news/sports/cricket/nicholas-pooran-appointed-lucknow-super-giants-captain-for-ipl-2027-set-to-begin-first-full-time-leadership-stint20261221190655/"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.294Z",
+  "id": "nicholas-pooran-named-lucknow-super-giants-captain-for-ipl-c3649a",
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "धीरेंद्र शास्त्री की कथा में पहली बार पहुंचे योगी, बोले- एकजुट हुए तो बना राम मंदिर",
+   "summary": "लखनऊ के डिफेंस एक्सपो मैदान में 21 से 23 दिसंबर तक बागेश्वर धाम पीठाधीश्वर की हनुमंत कथा हो रही है।",
+   "body": [
+    "मुख्यमंत्री योगी आदित्यनाथ सोमवार को लखनऊ के डिफेंस एक्सपो मैदान में बागेश्वर धाम के पीठाधीश्वर धीरेंद्र कृष्ण शास्त्री की कथा में पहुंचे। यह पहला मौका था जब मुख्यमंत्री उनकी कथा के मंच पर आए। तीन दिन की यह हनुमंत कथा 21 से 23 दिसंबर तक चल रही है और पहले दिन हजारों श्रद्धालु पहुंचे।",
+    "मुख्यमंत्री ने अपने संबोधन में कहा कि जब समाज बंटा हुआ था, तब बाहरी हमलावरों ने इसका फायदा उठाया और अयोध्या में राम मंदिर तोड़ा गया। उन्होंने कहा कि समाज एकजुट हुआ और संतों ने लंबा संघर्ष किया, तभी भव्य मंदिर बन सका। योगी ने कहा कि इतिहास बताता है कि आपसी फूट समाज और देश दोनों को नुकसान पहुंचाती है, इसलिए लोगों को अपनी संस्कृति और विरासत के लिए एकजुट रहना चाहिए।",
+    "धीरेंद्र शास्त्री ने परिवार और समाज के स्तर पर एकता की अपील की। उन्होंने कहा कि 500 साल बाद रामलला विराजमान हुए हैं और उन्हें उम्मीद है कि मथुरा में भी जल्द श्यामलला विराजेंगे। कथा स्थल पर पहुंचने पर विधायक डॉ. राजेश्वर सिंह ने उनका स्वागत किया।",
+    "कथा को लेकर पुलिस ने आसपास के इलाकों में सुरक्षा और यातायात के खास इंतजाम किए हैं। आयोजकों के मुताबिक अगले दो दिन भी बड़ी संख्या में श्रद्धालुओं के पहुंचने की उम्मीद है। लोगों से अपील की गई है कि वे पार्किंग के तय स्थानों का इस्तेमाल करें और पुलिस के निर्देशों का पालन करें।"
+   ]
+  },
+  "en": {
+   "headline": "Yogi attends Dhirendra Shastri's katha in Lucknow for first time, calls for unity",
+   "summary": "The Bageshwar Dham head's three-day Hanumant Katha runs at Lucknow's Defence Expo ground from December 21 to 23.",
+   "body": [
+    "Chief Minister Yogi Adityanath on Monday attended the religious discourse of Bageshwar Dham head Dhirendra Krishna Shastri at the Defence Expo ground in Lucknow. It was the first time the chief minister had appeared at one of Shastri's kathas. The three-day Hanumant Katha runs from December 21 to 23, and thousands of devotees turned up on the opening day.",
+    "In his address, the chief minister said that when society was divided, invaders took advantage and the Ram temple in Ayodhya was destroyed. The grand temple became possible only after society came together and saints waged a long struggle, he said. History shows that internal division harms both society and the nation, Yogi said, urging people to stay united to protect their culture and heritage.",
+    "Shastri appealed for unity within families and in society. He said Ramlala had been installed after 500 years and expressed hope that \"Shyamlala\" would soon be enshrined in Mathura too. Local MLA Rajeshwar Singh received him on arrival at the venue.",
+    "Police have made special security and traffic arrangements around the ground for the event. Organisers expect large crowds on the next two days as well, and visitors have been asked to use the designated parking areas and follow police directions."
+   ]
+  },
+  "district": "Lucknow",
+  "division": "Lucknow",
+  "category": "Religion",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Navbharat Live: CM Yogi attends Dhirendra Krishna's katha in Lucknow",
+    "url": "https://navbharatlive.com/uttar-pradesh/lucknow/cm-yogi-attends-dhirendra-krishnas-katha-in-lucknow-ssp12"
+   },
+   {
+    "name": "Royal Bulletin: CM Yogi at Dhirendra Shastri's katha for the first time",
+    "url": "https://royalbulletin.in/uttar-pradesh/lucknow/cm-yogi-who-arrived-for-the-first-time-in-the/article-271985"
+   },
+   {
+    "name": "Bharat Samachar: CM Yogi on Dhirendra Shastri's stage",
+    "url": "https://bharatsamachartv.in/lucknow-cm-yogi-appears-on-dhirendra-shastris-stage-for-the-first-time-says-bid-farewell-to-casteism-we-are-all-sanatani-brothers/"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.293Z",
+  "id": "yogi-attends-dhirendra-shastri-s-katha-in-lucknow-for-4e291d",
+  "photo": {
+   "url": "https://media.assettype.com/navbharatlive%2F2026-12-21%2Fy3r3pwx0%2FDHIRENDRA-KRISHNA-1.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "2027 के लिए बसपा का युवा दांव, आकाश और ईशान आनंद को चुनाव की अहम जिम्मेदारी",
+   "summary": "मायावती ने 26 से 40 साल के नेताओं को प्रचार, संगठन और सोशल मीडिया की कमान सौंपी है।",
+   "body": [
+    "बहुजन समाज पार्टी ने 2027 के विधानसभा चुनाव की तैयारी में युवा नेताओं को आगे कर दिया है। पार्टी प्रमुख मायावती ने 26 से 40 साल के नेताओं को संगठन, चुनाव प्रबंधन, प्रचार और जनसंपर्क की जिम्मेदारियां दी हैं। जिला और विधानसभा स्तर पर भी युवा पदाधिकारियों को सक्रिय किया जा रहा है।",
+    "राष्ट्रीय समन्वयक आकाश आनंद युवाओं से जुड़ने और प्रचार की कमान संभालेंगे। पिछले दो महीनों में वह बुलंदशहर, सहारनपुर, अयोध्या, आगरा और कानपुर नगर में नुक्कड़ सभाएं कर चुके हैं। राष्ट्रीय समन्वयक ईशान आनंद केंद्रीय कार्यालय से यूपी चुनाव की तैयारियों, निगरानी और तालमेल का काम देखेंगे।",
+    "कपिल मिश्रा आकाश आनंद के साथ सुरक्षित सीटों और ब्राह्मण बहुल इलाकों में प्रचार करेंगे। उनका जोर शिक्षा, रोजगार, साइबर सुरक्षा और एआई जैसे मुद्दों पर रहेगा। पूर्व विधायक उमाशंकर सिंह के बेटे प्रिंस उकेश सिंह पूर्वांचल में पार्टी का आधार मजबूत करेंगे। अरविंदर पाल मीडिया और सोशल मीडिया देखेंगे, जबकि जितेंद्र पाल पिछड़े वर्ग के मतदाताओं से संपर्क का जिम्मा संभालेंगे।",
+    "बसपा पहले ही कई सीटों पर उम्मीदवारों की सूचियां जारी कर चुकी है। पार्टी का मानना है कि युवा चेहरों से वह नए मतदाताओं तक पहुंच बना सकेगी। विपक्षी दलों में सपा और कांग्रेस के बीच सीट बंटवारे की बातचीत चल रही है, जबकि भाजपा 25 दिसंबर से जनसंपर्क अभियान शुरू करने जा रही है। ऐसे में बसपा का यह कदम चुनावी मुकाबले को और दिलचस्प बना सकता है।"
+   ]
+  },
+  "en": {
+   "headline": "BSP bets on young leaders for 2027, hands Akash and Ishan Anand key roles",
+   "summary": "Mayawati has given leaders aged 26 to 40 charge of campaigning, organisation and social media.",
+   "body": [
+    "The Bahujan Samaj Party is putting young leaders at the front of its campaign for the 2027 Uttar Pradesh assembly election. Party chief Mayawati has given leaders aged between 26 and 40 responsibility for organisation, election management, publicity and outreach, and young office-bearers are being activated at the district and assembly levels.",
+    "National coordinator Akash Anand will lead the campaign and the party's outreach to young voters. Over the past two months he has addressed street-corner meetings in Bulandshahr, Saharanpur, Ayodhya, Agra and Kanpur. Fellow national coordinator Ishan Anand will run the UP election logistics from the central office, including preparation, monitoring and coordination.",
+    "Kapil Mishra will campaign alongside Akash Anand in reserved constituencies and Brahmin-majority areas, focusing on education, jobs, cyber security and artificial intelligence. Prince Ukesh Singh, son of former MLA Umashankar Singh, has been asked to strengthen the party in Purvanchal. Arvinder Pal will handle media and social media, while Jitendra Pal will reach out to backward-class voters in assembly constituencies.",
+    "The BSP has already released several lists of candidates. The party hopes younger faces will help it connect with first-time voters. The move comes as the Samajwadi Party and the Congress negotiate seat sharing and the BJP prepares to launch a statewide outreach campaign on December 25, adding another layer to an already crowded contest."
+   ]
+  },
+  "district": "Uttar Pradesh",
+  "division": "State",
+  "category": "Politics",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Dynamite News: BSP youth team for UP Election 2027",
+    "url": "https://hindi.dynamitenews.com/uncategorized/up-election-2027-mayawati-bsp-youth-team-election-strategy"
+   },
+   {
+    "name": "UNI: BSP bets on young leaders for 2027 UP polls",
+    "url": "https://www.uniindia.com/north-india/politics-mayawati-up-21dr48/284692"
+   },
+   {
+    "name": "Royal Bulletin: Mayawati hands campaign command to Akash",
+    "url": "https://royalbulletin.in/headlines/mayawati-handed-over-the-command-of-election-campaign-to-akash/article-265237"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.292Z",
+  "id": "bsp-bets-on-young-leaders-for-2027-hands-akash-6ab878",
+  "photo": {
+   "url": "https://s3.ap-south-1.amazonaws.com/static.dynamitenews.com/wp-content/uploads/sites/2/2026/12/Mayavati-2-2.jpg",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "सपा-कांग्रेस सीट बंटवारा: दिल्ली में अखिलेश-प्रियंका की बैठक, कांग्रेस ने करीब 100 सीटें मांगीं",
+   "summary": "सूत्रों के मुताबिक कांग्रेस 70 सीटें अपनी पसंद की चाहती है; अखिलेश ने इन सीटों की पूरी सूची मांगी है।",
+   "body": [
+    "2027 के विधानसभा चुनाव के लिए समाजवादी पार्टी और कांग्रेस के बीच सीट बंटवारे पर सोमवार को दिल्ली में अहम बैठक हुई। संसद परिसर में हुई इस बातचीत में सपा अध्यक्ष अखिलेश यादव, राजीव राय और इकरा हसन शामिल रहे। कांग्रेस की ओर से अध्यक्ष मल्लिकार्जुन खरगे, महासचिव प्रियंका गांधी और प्रमोद तिवारी मौजूद रहे।",
+    "सपा सूत्रों के मुताबिक कांग्रेस ने करीब 100 सीटों की मांग रखी है। बताया जा रहा है कि इनमें से 70 सीटें ऐसी हैं जहां कांग्रेस अपने उम्मीदवार खुद तय करना चाहती है, जबकि 30 सीटों पर आपसी सहमति से फैसला हो। जानकारी के मुताबिक अखिलेश यादव ने कांग्रेस से इन 70 सीटों की पूरी सूची मांगी है। दोनों दलों की ओर से अभी सीटों की संख्या पर कोई आधिकारिक बयान नहीं आया है।",
+    "बैठक के बाद अखिलेश यादव ने सोशल मीडिया पर खरगे, प्रियंका गांधी और केसी वेणुगोपाल के साथ तस्वीर साझा की और लिखा, 'एक है मकसद, एक है पथ'। बताया जा रहा है कि अखिलेश ने कांग्रेस के कुछ नेताओं के सार्वजनिक बयानों पर नाराजगी भी जताई और बेहतर तालमेल की बात कही।",
+    "इससे पहले नवंबर में दोनों दलों की टीमों के बीच दिल्ली में बातचीत हुई थी। तब सपा ने कांग्रेस को कम सीटें देने की पेशकश की थी, जिस पर सहमति नहीं बनी थी। रविवार को लखनऊ में अखिलेश ने कहा था कि उम्मीदवार आपसी सहमति से जिताऊ आधार पर तय होंगे। अब कांग्रेस की सूची मिलने के बाद अगले दौर की बातचीत होगी। राहुल गांधी, प्रियंका गांधी और अखिलेश यादव की संभावित मुलाकात को गठबंधन के फॉर्मूले के लिए अहम माना जा रहा है।"
+   ]
+  },
+  "en": {
+   "headline": "SP-Congress seat talks: Congress seeks about 100 UP seats at Delhi meeting",
+   "summary": "Sources say Congress wants a free hand on 70 seats; Akhilesh Yadav has asked for the full list before the next round.",
+   "body": [
+    "The Samajwadi Party and the Congress held a key round of seat-sharing talks for the 2027 Uttar Pradesh assembly election in Delhi on Monday. Samajwadi Party chief Akhilesh Yadav, Rajeev Rai and Iqra Hasan met Congress president Mallikarjun Kharge, general secretary Priyanka Gandhi and Pramod Tiwari in the Parliament complex.",
+    "According to SP sources, the Congress asked for about 100 seats. Of these, it reportedly wants to choose its own candidates on 70, with the remaining 30 to be settled by agreement. Akhilesh Yadav is said to have asked the Congress for a detailed list of the 70 seats it wants. Neither party has officially confirmed any seat figure.",
+    "After the meeting, Akhilesh posted a photograph with Kharge, Priyanka Gandhi and K.C. Venugopal with the line \"One goal, one path\". He is also reported to have raised concern over public remarks by some Congress leaders and asked for better coordination between the allies.",
+    "The two parties' teams had first met in Delhi in November, when the SP's offer of far fewer seats did not lead to an agreement. Speaking in Lucknow on Sunday, Akhilesh said candidates would be picked jointly on the basis of who can win. The next round of talks is expected once the Congress hands over its list, and a possible meeting between Rahul Gandhi, Priyanka Gandhi and Akhilesh Yadav is being seen as the step that could seal a formula."
+   ]
+  },
+  "district": "Uttar Pradesh",
+  "division": "State",
+  "category": "Politics",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "Times Now Hindi: Akhilesh-Priyanka meeting on seat sharing",
+    "url": "https://www.timesnowhindi.com/cities/akhilesh-yadav-and-priyanka-gandhi-meeting-regarding-seat-sharing-for-congress-samajwadi-party-alliance-updates-article-156708973"
+   },
+   {
+    "name": "People's Update: Congress demands 100 seats from SP",
+    "url": "https://peoplesupdate.com/up-assembly-election-congress-demands-100-seats-from-sp-173810"
+   },
+   {
+    "name": "Punjab Kesari UP: Akhilesh on seat sharing formula",
+    "url": "https://up.punjabkesari.in/national/news/seat-sharing-formula-finalized-between-sp-and-congress-for-the-2027-elections-a-2411209"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.291Z",
+  "id": "sp-congress-seat-talks-congress-seeks-about-100-up-443fc4",
+  "photo": {
+   "url": "https://images.timesnowhindi.com/thumb/msid-156708967,thumbsize-1657887,width-1280,height-720,resizemode-75/156708967.jpg",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "बांदा में 2007 में छह एसटीएफ जवानों की हत्या: हाईकोर्ट ने उम्रकैद पाए सभी 13 आरोपी बरी किए",
+   "summary": "हाईकोर्ट ने कहा कि ठोकिया गिरोह से जुड़ा होना मौके पर मौजूदगी का सबूत नहीं है और पहचान संदेह से परे साबित नहीं हुई।",
+   "body": [
+    "इलाहाबाद हाईकोर्ट ने बांदा में 2007 में हुए उस हमले के सभी 13 आरोपियों को बरी कर दिया है, जिसमें एसटीएफ के छह जवानों और एक मुखबिर की जान गई थी। बांदा की विशेष अदालत ने 30 जून 2022 को इन सभी को उम्रकैद और 20-20 हजार रुपये जुर्माने की सजा सुनाई थी। न्यायमूर्ति जेजे मुनीर और न्यायमूर्ति विनय कुमार द्विवेदी की पीठ ने अपील मंजूर करते हुए आरोपियों को संदेह का लाभ दिया।",
+    "मामला 22 जुलाई 2007 की रात का है। उस समय डकैत ददुआ के मारे जाने के बाद एसटीएफ की टीम कार्रवाई से लौट रही थी। फतेहगंज थाना क्षेत्र में बघोलन तिराहे के पास ठोकिया गिरोह ने गाड़ियों पर घात लगाकर हमला किया था। हमले में हेड कांस्टेबल राजेश सिंह चौहान, सिपाही लक्ष्मण प्रसाद शर्मा, गिरीश चंद्र नागर, उमाशंकर यादव, बृजेश कुमार यादव, चालक ईश्वरदेव सिंह और मुखबिर राजकरण मारे गए थे। कई पुलिसकर्मी घायल भी हुए थे।",
+    "हाईकोर्ट ने फैसले में कहा कि किसी गिरोह का सदस्य होना यह साबित नहीं करता कि आरोपी घटना के समय मौके पर था। अदालत के मुताबिक अभियोजन हर आरोपी की पहचान और भूमिका संदेह से परे साबित नहीं कर सका। एफआईआर में नाम एक दरोगा और मुखबिर के बताए आधार पर लिखे गए थे, जबकि रिपोर्ट दर्ज कराने वाले अफसर ने अदालत में आरोपियों को पहचानने से इनकार कर दिया।",
+    "पीठ ने यह भी माना कि रात का अंधेरा, सड़क के दोनों ओर छिपे हमलावर और अचानक हुई गोलीबारी के बीच किसी की पहचान करना भरोसेमंद नहीं था। विशेष अदालत में अभियोजन ने फांसी की सजा मांगी थी। अब इस फैसले के खिलाफ सरकार सुप्रीम कोर्ट जाती है या नहीं, इस पर सबकी नजर रहेगी।"
+   ]
+  },
+  "en": {
+   "headline": "High Court acquits all 13 convicted over 2007 killing of six STF men in Banda",
+   "summary": "The court said links to the Thokiya gang did not prove anyone was at the scene, and identification was never proved beyond doubt.",
+   "body": [
+    "The Allahabad High Court has acquitted all 13 people who were serving life sentences for the 2007 ambush in Banda that killed six Special Task Force personnel and a police informer. A special court in Banda had convicted them on June 30, 2022, and fined each Rs 20,000. A bench of Justices J.J. Munir and Vinay Kumar Dwivedi allowed their appeals and gave them the benefit of the doubt.",
+    "The attack took place on the night of July 22, 2007, as an STF team returned from an operation following the killing of dacoit Dadua. Near Bagholan crossing in the Fatehganj police station area, members of the Thokiya gang opened fire on the vehicles from both sides of the road. Head Constable Rajesh Singh Chauhan, Constables Laxman Prasad Sharma, Girish Chandra Nagar, Umashankar Yadav and Brijesh Kumar Yadav, driver Ishwardev Singh and informer Rajkaran were killed, and several others were wounded.",
+    "In its judgment the bench held that membership of a gang does not by itself show that a person was present at the crime. The prosecution, it said, failed to prove the identity and role of each accused beyond reasonable doubt. The names in the FIR came from a sub-inspector and an informer rather than from identification at the spot, and the officer who lodged the report declined to identify the accused in court.",
+    "The court also noted that darkness, attackers hidden on both sides of the road and the confusion of a sudden ambush made any identification unsafe. The prosecution had sought the death penalty at the trial. It is not yet known whether the state will challenge the acquittal in the Supreme Court."
+   ]
+  },
+  "district": "Banda",
+  "division": "Chitrakoot",
+  "category": "Courts",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "Amar Ujala: 13 accused acquitted in 2007 Banda case",
+    "url": "https://www.amarujala.com/uttar-pradesh/kanpur/up-13-accused-acquitted-in-2007-banda-case-involving-six-stf-personnel-and-an-informer-2026-12-21"
+   },
+   {
+    "name": "Navbharat Live: Banda STF case, 13 Thokiya gang accused acquitted",
+    "url": "https://navbharatlive.com/uttar-pradesh/prayagraj/banda-stf-6-personnel-killing-case-13-thokiya-gang-accused-acquitted-npp09"
+   },
+   {
+    "name": "Pooja News: Allahabad High Court acquits 13 in Banda STF attack case",
+    "url": "https://www.poojanews.com/allahabad-high-court-acquits-13-accused-banda-stf-attack-case/"
+   }
+  ],
+  "time": "2026-12-21T18:08:04.289Z",
+  "id": "high-court-acquits-all-13-convicted-over-2007-killing-d63d3b",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/21/banda-stf-case_bdf775c990889110b5dbabf98814c8fb.jpeg?w=1200&dpr=1.0",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
   "section": "up",
   "positive": true,
   "hi": {

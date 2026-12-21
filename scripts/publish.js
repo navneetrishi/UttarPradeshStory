@@ -11,7 +11,8 @@
 //     "importance": 1-5,
 //     "hi": {"headline": "...", "summary": "one sentence", "body": ["paragraph", ...]},   // 200-300 words
 //     "en": {"headline": "...", "summary": "one sentence", "body": ["paragraph", ...]},   // 200-300 words
-//     "photo": {"url": "https://upload.wikimedia.org/...", "credit": "Author, CC BY-SA 4.0", "caption": "..."},  // optional
+//     "photo": {"url": "https://...jpg", "credit": "", "caption": "..."},  // optional: the main photo of a source article
+//                                             // (left out: the publisher takes it from the sources, scripts/photos.js)
 //     "sources": [{"name": "Outlet: title", "url": "https://..."}],   // kept for fact-checking, never shown
 //     "byline": "Editor name"                 // optional; default "Uttar Pradesh Story news desk"
 //   }
@@ -24,6 +25,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const { DIVISIONS, hiName, hiDivision } = require('../lib/districts');
+const { addPhotos } = require('./photos');
 
 const ROOT = path.join(__dirname, '..');
 const INBOX = path.join(ROOT, 'inbox');
@@ -72,7 +74,7 @@ function check(d, existing) {
   out.category = String(d.category || '').slice(0, 30);
   out.importance = Math.max(1, Math.min(5, Number(d.importance) || 3));
   const p = d.photo || {};
-  if (p.url && /^https:\/\/upload\.wikimedia\.org\//.test(p.url) && p.credit) out.photo = { url: p.url, credit: String(p.credit), caption: String(p.caption || '') };
+  if (/^https:\/\/[^\s"'<>]+$/.test(p.url || '')) out.photo = { url: p.url, credit: String(p.credit || '').slice(0, 80), caption: String(p.caption || '').slice(0, 200) };
   out.sources = (Array.isArray(d.sources) ? d.sources : []).filter((s) => s && /^https?:\/\//.test(s.url || '')).slice(0, 8);
   if (d.byline) out.byline = String(d.byline).slice(0, 60);
   out.time = d.time && !isNaN(new Date(d.time)) && new Date(d.time) <= new Date() ? new Date(d.time).toISOString() : new Date().toISOString();
@@ -201,7 +203,8 @@ function readJson(file, fallback) {
   try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; }
 }
 
-function run({ rebuild = false } = {}) {
+// photos: look up the main photo of the source articles for every article that has none (network).
+async function run({ rebuild = false, photos = false, fetchImpl } = {}) {
   const all = readJson(DATA, []);
   const files = fs.existsSync(INBOX) ? fs.readdirSync(INBOX).filter((f) => f.endsWith('.json')).sort() : [];
   const written = [];
@@ -218,16 +221,18 @@ function run({ rebuild = false } = {}) {
     fs.unlinkSync(full);
   }
   all.sort((x, y) => new Date(y.time) - new Date(x.time));
+  const pictured = photos ? await addPhotos(all, fetchImpl ? { fetchImpl } : {}) : [];
+  const touched = new Map([...written, ...pictured].map((a) => [a.id, a]));
   fs.mkdirSync(path.dirname(DATA), { recursive: true });
   fs.writeFileSync(DATA, JSON.stringify(all, null, 1) + '\n');
   fs.mkdirSync(path.join(PUB, 'news'), { recursive: true });
-  for (const a of rebuild ? all : written) fs.writeFileSync(path.join(PUB, 'news', `${a.id}.html`), page(a));
+  for (const a of rebuild ? all : touched.values()) fs.writeFileSync(path.join(PUB, 'news', `${a.id}.html`), page(a));
   fs.writeFileSync(path.join(PUB, 'articles.json'), JSON.stringify({ updated: new Date().toISOString(), articles: all.slice(0, ON_HOME).map(card) }));
   fs.writeFileSync(path.join(PUB, 'sitemap.xml'), sitemap(all));
   const log = readJson(LOG, []);
-  log.push({ at: new Date().toISOString(), written: written.map((a) => a.id), errors });
+  log.push({ at: new Date().toISOString(), written: written.map((a) => a.id), errors, photos: pictured.length });
   fs.writeFileSync(LOG, JSON.stringify(log.slice(-60), null, 1) + '\n');
-  return { written, errors };
+  return { written, errors, pictured };
 }
 
 // node scripts/publish.js --check : validate the drafts in inbox/ without publishing anything.
@@ -249,9 +254,10 @@ function dryCheck() {
 
 if (require.main === module && process.argv.includes('--check')) process.exit(dryCheck() ? 1 : 0);
 else if (require.main === module) {
-  const r = run({ rebuild: process.argv.includes('--rebuild') });
-  console.log(`Published ${r.written.length} article(s), ${r.errors.length} rejected.`);
-  for (const e of r.errors) console.log(`  rejected ${e.file}: ${e.headline} (${e.error})`);
+  run({ rebuild: process.argv.includes('--rebuild'), photos: !process.argv.includes('--no-photos') }).then((r) => {
+    console.log(`Published ${r.written.length} article(s), ${r.errors.length} rejected, ${r.pictured.length} photo(s) found.`);
+    for (const e of r.errors) console.log(`  rejected ${e.file}: ${e.headline} (${e.error})`);
+  });
 }
 
 module.exports = { run, check, card, page, words };

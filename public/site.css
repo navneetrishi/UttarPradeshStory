@@ -126,11 +126,11 @@ aside{display:flex;flex-direction:column;gap:clamp(28px,3vw,40px)}
 /* picture band */
 .pics{background:var(--jam2);padding-block:clamp(28px,4vw,52px)}
 .pic-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,2vw,24px)}
-.pic-grid a{position:relative;display:block;border-radius:6px;overflow:hidden;background:#1a0822;color:#fff;min-height:220px}
+.pic-grid a{position:relative;display:flex;flex-direction:column;justify-content:flex-end;border-radius:6px;overflow:hidden;background:#1a0822;color:#fff;min-height:220px}
 .pic-grid a:first-child{grid-row:span 2;min-height:440px}
 .pic-grid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.pic-grid .cap{position:absolute;inset:auto 0 0 0;padding:clamp(14px,2vw,22px);background:linear-gradient(180deg,#1a082200,#1a0822e6 45%)}
-.pic-grid h3{font-size:clamp(19px,1.8vw,23px);color:#fff}
+.pic-grid .cap{position:relative;padding:48px clamp(14px,2vw,22px) clamp(14px,2vw,22px);background:linear-gradient(180deg,#1a082200,#1a0822e6 45%)}
+.pic-grid h3{font-size:clamp(19px,1.8vw,23px);color:#fff;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;line-height:1.4}
 .pic-grid a:first-child h3{font-size:clamp(26px,3vw,38px)}
 .pic-grid .kick{margin-bottom:4px}
 /* three photos: one large, two stacked */
@@ -190,3 +190,9 @@ html[lang=hi] .lv[data-l=en],html[lang=en] .lv[data-l=hi]{display:none}
 @media(min-width:901px){.lead img{aspect-ratio:2/1}}
 /* phones: search and language on one row so the news starts higher */
 @media(max-width:600px){.mast{padding-block:12px 6px;gap:10px}.tools{width:100%;flex-wrap:nowrap}.search{flex:1;width:auto}.lang{flex:none;padding:0 14px}}
+/* smaller picture cards: photo on top, headline below it, so a long headline never hides the photo */
+.pic-grid a:not(:first-child){justify-content:flex-start}
+.pic-grid a:not(:first-child) img{position:static;height:auto;aspect-ratio:16/9;flex:none}
+.pic-grid a:not(:first-child) .cap{padding:12px clamp(14px,1.6vw,18px) 16px;background:none}
+.pic-grid a:not(:first-child) h3{-webkit-line-clamp:3}
+@media(max-width:760px){.pic-grid a:first-child{min-height:340px}}

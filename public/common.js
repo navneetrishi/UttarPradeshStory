@@ -39,7 +39,8 @@ const stockFor=s=>{
  if(k)return LIB[k];
  let h=0;for(const c of s.title)h=(h*31+c.charCodeAt(0))>>>0;return GENERIC[h%GENERIC.length];
 };
-const img=(u,alt,lazy=true)=>/^https:\/\//.test(u||'')?`<img src="${esc(u)}" alt="${esc(alt)}" referrerpolicy="no-referrer" ${lazy?'loading="lazy"':''} decoding="async">`:'';
+// Photos from other sites over https, or our own (/api/image for editors' photos).
+const img=(u,alt,lazy=true)=>/^(https:\/\/|\/(?!\/))/.test(u||'')?`<img src="${esc(u)}" alt="${esc(alt)}" referrerpolicy="no-referrer" ${lazy?'loading="lazy"':''} decoding="async">`:'';
 const stockImg=s=>`<img src="${stockFor(s)}" alt="" data-stock="1" referrerpolicy="no-referrer" loading="lazy">`;
 // A story's own photo, or a representative one with a label.
 const photo=s=>s.image&&!s.imageRep?(s.imageCredit?`<figure class="th">${img(s.image,s.title).replace('<img',`<img data-div="${esc(s.division||'')}"`)}<figcaption>${esc(s.imageCredit)}</figcaption></figure>`:img(s.image,s.title).replace('<img',`<img data-div="${esc(s.division||'')}"`)):`<figure class="th">${s.image?img(s.image,s.title).replace('<img','<img data-stock="1"'):stockImg(s)}<figcaption>${esc(t('rep'))}${s.imageCredit?' · '+esc(s.imageCredit):''}</figcaption></figure>`;

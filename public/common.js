@@ -43,9 +43,9 @@ const img=(u,alt,lazy=true)=>/^https:\/\//.test(u||'')?`<img src="${esc(u)}" alt
 const stockImg=s=>`<img src="${stockFor(s)}" alt="" data-stock="1" referrerpolicy="no-referrer" loading="lazy">`;
 // A story's own photo, or a representative one with a label.
 const photo=s=>s.image&&!s.imageRep?(s.imageCredit?`<figure class="th">${img(s.image,s.title).replace('<img',`<img data-div="${esc(s.division||'')}"`)}<figcaption>${esc(s.imageCredit)}</figcaption></figure>`:img(s.image,s.title).replace('<img',`<img data-div="${esc(s.division||'')}"`)):`<figure class="th">${s.image?img(s.image,s.title).replace('<img','<img data-stock="1"'):stockImg(s)}<figcaption>${esc(t('rep'))}${s.imageCredit?' · '+esc(s.imageCredit):''}</figcaption></figure>`;
-// A photo that fails to load: the hero falls back to the cover photo, own photos swap to a representative one.
+// A photo that fails to load: own photos swap to a representative one.
 // Only story photos (not the logo or other page images) are swapped or removed.
-const isStory=el=>el.tagName==='IMG'&&!!el.closest('.feed,.pc,.big,.pic-grid,.hero-ph,.hero,.rel-grid');
+const isStory=el=>el.tagName==='IMG'&&!!el.closest('.feed,.pc,.big,.pic-grid,.hero-ph,.rel-grid');
 document.addEventListener('error',e=>{const el=e.target;if(!isStory(el))return;
  if(el.classList.contains('ph')||el.classList.contains('bg')){el.remove();return}
  const g=el.closest('.pic-grid a');if(g){g.remove();return}

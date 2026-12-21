@@ -37,9 +37,11 @@
   </nav></div>
 </header>
 
-<section class="hero" aria-label="Lead story">
-  <img class="bg" src="/hero.jpg" alt="The ghats of Varanasi on the Ganga" fetchpriority="high">
-  <div class="lead"><div class="wrap"><a href="#up" id="lead"><div class="kick">Uttar Pradesh</div><h1 data-t="loadingLead">Loading today's top story…</h1></a></div></div>
+<section class="front" aria-label="Lead story">
+  <div class="wrap front-g">
+    <a class="lead" href="#up" id="lead"><div class="kick">Uttar Pradesh</div><h1 data-t="loadingLead">Loading today's top story…</h1></a>
+    <div class="tops"><h2 data-t="top">Top stories</h2><ol id="tops"></ol></div>
+  </div>
 </section>
 
 <section class="pics" id="pics" aria-labelledby="pich" hidden>
@@ -88,7 +90,7 @@
 <script src="contrib-text.js"></script>
 <script>
 {
-let up=[],data=null,filter='All',query='',shown=12,leadKey='';
+let up=[],data=null,filter='All',query='',shown=12,leadKey='',topKeys=new Set();
 const chips=$('chips');
 function setF(v){filter=v;shown=12;for(const b of chips.children)b.setAttribute('aria-pressed',b.dataset.d===v);render();}
 chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setF(b.dataset.d)});
@@ -99,7 +101,7 @@ $('q').addEventListener('input',e=>{query=e.target.value.trim();render()});
 
 function render(){
  const q=query.toLowerCase();
- const list=up.filter(s=>!(s.id===leadKey&&filter==='All'&&!q)&&(filter==='All'||s.division===filter)&&(!q||(s.district+' '+(s.districtHi||'')+' '+s.title+' '+s.summary).toLowerCase().includes(q)));
+ const list=up.filter(s=>!((s.id===leadKey||topKeys.has(s.id))&&filter==='All'&&!q)&&(filter==='All'||s.division===filter)&&(!q||(s.district+' '+(s.districtHi||'')+' '+s.title+' '+s.summary).toLowerCase().includes(q)));
  $('feed').innerHTML=list.length?list.slice(0,shown).map((s,i)=>`<li class="${i===0&&filter==='All'&&!q?'top':''}"><a class="ph" href="${href(s)}"><div class="d">${esc(dn(s))}<small>${esc(ago(s.time))}</small></div><div><h3>${s.positive?`<span class="tag g">${esc(t('good'))}</span>`:''}${esc(s.title)}</h3>${s.summary?`<p>${esc(s.summary)}</p>`:''}</div>${photo(s)}</a></li>`).join(''):`<li class="empty">${esc(up.length?t('noMatch'):data?t('noMatch'):t('loading'))}</li>`;
  $('more').hidden=list.length<=shown;
 }
@@ -114,19 +116,22 @@ function build(){
 }
 function show(d){
  data=d;up=d.up||[];
- const hero=document.querySelector('.hero');hero.querySelector('img.ph')?.remove();
  // Lead: the most important of the newest UP articles, with a photo of its own when one is close behind.
  const fresh=up.slice(0,12);
  const L=[...fresh].sort((x,y)=>(y.importance+(y.image?0.5:0))-(x.importance+(x.image?0.5:0)))[0];
  const a=$('lead');
  if(L){leadKey=L.id;a.href=href(L);
-  a.innerHTML=`<div class="kick">${esc(dn(L))} · ${esc(ago(L.time))}</div><h1>${esc(L.title)}</h1>${L.summary?`<p>${esc(L.summary)}</p>`:''}`;}
- let pics=up.filter(s=>s.image&&s.id!==leadKey).slice(0,5);
+  a.innerHTML=`<div class="kick">${esc(dn(L))} · ${esc(ago(L.time))}</div><h1>${esc(L.title)}</h1>${L.summary?`<p>${esc(L.summary)}</p>`:''}<span class="go">${esc(t('readFullNoSrc'))} →</span>`;}
+ // Beside the lead: the next most important UP articles, as headlines only.
+ const T4=fresh.filter(s=>s.id!==leadKey).sort((x,y)=>y.importance-x.importance).slice(0,4);
+ topKeys=new Set(T4.map(s=>s.id));
+ $('tops').innerHTML=T4.map(s=>`<li><a href="${href(s)}"><div class="kick">${esc(dn(s))} · ${esc(ago(s.time))}</div><h3>${esc(s.title)}</h3></a></li>`).join('');
+ let pics=up.filter(s=>s.image&&s.id!==leadKey&&!topKeys.has(s.id)).slice(0,5);
  if(pics.length<5)pics=pics.slice(0,3);
  $('pics').hidden=pics.length<3;
  $('picgrid').classList.toggle('n3',pics.length===3);
  $('picgrid').innerHTML=pics.map(s=>`<a href="${href(s)}">${img(s.image,s.title)}<div class="cap"><div class="kick">${esc(dn(s))} · ${esc(ago(s.time))}</div><h3>${esc(s.title)}</h3></div></a>`).join('');
- const tk=up.slice(1,9).map(s=>`${dn(s)}: ${s.title}`).join('   ·   ');
+ const tk=up.slice(0,8).map(s=>`${dn(s)}: ${s.title}`).join('   ·   ');
  $('tick').textContent=tk?tk+'   ·   '+tk:'';
  const divs={},names={};for(const s of up){if(!s.division)continue;divs[s.division]=(divs[s.division]||0)+1;names[s.division]=lang==='hi'?(s.divisionHi||s.division):s.division}
  const order=Object.keys(divs).sort((x,y)=>divs[y]-divs[x]);

@@ -45,7 +45,7 @@ const stockImg=s=>`<img src="${stockFor(s)}" alt="" data-stock="1" referrerpolic
 const photo=s=>s.image&&!s.imageRep?(s.imageCredit?`<figure class="th">${img(s.image,s.title).replace('<img',`<img data-div="${esc(s.division||'')}"`)}<figcaption>${esc(s.imageCredit)}</figcaption></figure>`:img(s.image,s.title).replace('<img',`<img data-div="${esc(s.division||'')}"`)):`<figure class="th">${s.image?img(s.image,s.title).replace('<img','<img data-stock="1"'):stockImg(s)}<figcaption>${esc(t('rep'))}${s.imageCredit?' · '+esc(s.imageCredit):''}</figcaption></figure>`;
 // A photo that fails to load: own photos swap to a representative one.
 // Only story photos (not the logo or other page images) are swapped or removed.
-const isStory=el=>el.tagName==='IMG'&&!!el.closest('.feed,.pc,.big,.pic-grid,.hero-ph,.rel-grid');
+const isStory=el=>el.tagName==='IMG'&&!!el.closest('.feed,.pc,.big,.pic-grid,.hero-ph,.rel-grid,.front');
 document.addEventListener('error',e=>{const el=e.target;if(!isStory(el))return;
  if(el.classList.contains('ph')||el.classList.contains('bg')){el.remove();return}
  const g=el.closest('.pic-grid a');if(g){g.remove();return}
@@ -60,6 +60,13 @@ function applyText(){
  $('lang').textContent=t('toggle');$('lang').lang=lang==='hi'?'en':'hi';
  $('today').textContent=new Date().toLocaleDateString(t('locale'),{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 }
+// Article categories: a name in the reader's language and a colour group.
+const CAT={Politics:['राजनीति','pol'],Governance:['प्रशासन','pol'],Crime:['अपराध','red'],Courts:['अदालत','red'],Accident:['हादसा','red'],Disaster:['आपदा','red'],
+ Sports:['खेल','grn'],Achievers:['उपलब्धि','grn'],Education:['शिक्षा','blu'],Jobs:['नौकरी','blu'],Technology:['तकनीक','blu'],Business:['कारोबार','blu'],Energy:['ऊर्जा','blu'],
+ Transport:['परिवहन','tea'],Civic:['शहर','tea'],Weather:['मौसम','tea'],Environment:['पर्यावरण','grn'],Wildlife:['वन्यजीव','grn'],Farming:['खेती','grn'],
+ Health:['सेहत','tea'],Religion:['आस्था','mar'],Culture:['संस्कृति','mar'],Defence:['रक्षा','pol'],World:['दुनिया','pol']};
+const catName=c=>lang==='hi'?(CAT[c]?.[0]||c):c;
+const catGroup=c=>CAT[c]?.[1]||'pol';
 // A link to an article's page on this site (an editor's article from the editor desk carries its own).
 const href=s=>s.href||`/news/${encodeURIComponent(s.id||'')}`;
 // One of our articles (public/articles.json) in the reader's language, in the shape the pages draw.

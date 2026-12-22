@@ -3,6 +3,1185 @@
   "section": "national",
   "positive": false,
   "hi": {
+   "headline": "कश्मीर में बर्फबारी के साथ चिल्लई कलां शुरू, सोनमर्ग में हिमस्खलन",
+   "summary": "कई पहाड़ी रास्ते बंद हुए, 25 से 27 दिसंबर के बीच फिर बर्फ और बारिश के आसार हैं।",
+   "body": [
+    "कश्मीर में सर्दी का सबसे सख्त दौर माने जाने वाला चिल्लई कलां सोमवार को ऊंचे इलाकों में ताजा बर्फबारी के साथ शुरू हो गया। इसी दिन सुबह गांदरबल जिले में सोनमर्ग के सरबल इलाके में हिमस्खलन हुआ। शुरुआती जानकारी में किसी के घायल होने या फंसने की खबर नहीं है और बड़ा नुकसान भी नहीं हुआ।",
+    "हिमस्खलन की खबर मिलते ही आपदा राहत बल, पुलिस और सेना की टीमें मौके पर पहुंचीं। श्रीनगर-लेह राजमार्ग पर इसके असर का जायजा लिया गया। बर्फ की वजह से मुगल रोड, बांदीपोरा-गुरेज और कुपवाड़ा के साधना टॉप वाले रास्ते समेत ज्यादातर पहाड़ी सड़कें बंद करनी पड़ीं। गुलमर्ग में करीब दो फुट बर्फ जमी और वहां रात का तापमान शून्य से पांच डिग्री नीचे चला गया।",
+    "श्रीनगर में तीन जोड़ी उड़ानें रद्द हुईं, हालांकि बाद में सेवा सामान्य हो गई। जम्मू में कोहरे से तीन उड़ानें रद्द हुईं और कई ट्रेनें देर से पहुंचीं। चिल्लई कलां 40 दिन का होता है और 29 जनवरी तक चलेगा। प्रशासन ने लोगों को हिमस्खलन के खतरे वाले इलाकों में बेवजह न जाने की सलाह दी है।",
+    "मौसम विभाग के मुताबिक 22 और 23 दिसंबर को कुछ राहत रहेगी। इसके बाद 25 से 27 दिसंबर के बीच फिर बारिश और बर्फबारी हो सकती है। यूपी से बड़ी संख्या में लोग क्रिसमस और नए साल पर कश्मीर घूमने जाते हैं। ऐसे लोग निकलने से पहले सड़क, उड़ान और ट्रेन की ताजा जानकारी जरूर ले लें और गर्म कपड़े साथ रखें।"
+   ]
+  },
+  "en": {
+   "headline": "Avalanche hits Sonamarg as Kashmir's harshest winter spell begins with snow",
+   "summary": "Several mountain roads are closed and more snow and rain are likely between December 25 and 27.",
+   "body": [
+    "Chillai Kalan, the harshest phase of winter in Kashmir, began on Monday with fresh snowfall in the higher reaches. The same morning an avalanche struck the Sarbal area of Sonamarg in Ganderbal district. Initial reports said that no one had been injured or trapped and that there was no major damage.",
+    "Teams of the disaster response forces, police and the Army rushed to the area, and officials checked its effect on the Srinagar-Leh highway. Most mountain roads had to be closed because of the snow, including the Mughal Road, the Bandipora-Gurez road and the Sadhna Top road in Kupwara. Gulmarg received about two feet of snow, and the night temperature there fell to minus 5 degrees Celsius.",
+    "Three pairs of flights were cancelled at Srinagar, though services later returned to normal. In Jammu, fog led to the cancellation of three flights and delayed several trains. Chillai Kalan lasts 40 days and will continue until January 29. The administration has advised people not to travel unnecessarily to places at risk of avalanches.",
+    "The weather is expected to ease a little on December 22 and 23, but more rain and snow are likely between December 25 and 27. Many families from Uttar Pradesh travel to Kashmir for Christmas and the New Year. They should check the latest position on roads, flights and trains before setting out, carry enough warm clothing and follow the instructions of the local administration once they are there."
+   ]
+  },
+  "category": "Weather",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "WION: avalanche hits Sonamarg",
+    "url": "https://www.wionews.com/india-news/avalanche-hits-sonamarg-as-chillai-kalan-begins-with-fresh-snowfall-across-kashmir-s-higher-reaches-1797850945374"
+   },
+   {
+    "name": "Daily Excelsior: heavy snowfall",
+    "url": "https://www.dailyexcelsior.com/heavy-snowfall-on-higher-reaches-chillai-kalan-begins/"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.508Z",
+  "id": "avalanche-hits-sonamarg-as-kashmir-s-harshest-winter-spell-f697a3",
+  "photo": {
+   "url": "https://cdn3.wionews.com/prod/wion/images/2026/20261221/image-1797851003820.jpg?imwidth=1200&imheight=900",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
+   "headline": "आंध्र प्रदेश में देश में बनी पहली 10 क्यूबिट क्वांटम चिप पेश",
+   "summary": "विजयवाड़ा में मुख्यमंत्री चंद्रबाबू नायडू ने दिखाई चिप, डिजाइन से जांच तक का काम भारत में हुआ।",
+   "body": [
+    "भारत में डिजाइन की गई 10 क्यूबिट वाली क्वांटम चिप सोमवार को आंध्र प्रदेश के विजयवाड़ा में पेश की गई। मुख्यमंत्री एन चंद्रबाबू नायडू ने क्वांटम लीप डे कार्यक्रम में इसे दुनिया के सामने रखा। राज्य सरकार इसे देश की पहली स्वदेशी 10 क्यूबिट चिप बता रही है। इसका आकार सिर्फ 10 मिलीमीटर लंबा और इतना ही चौड़ा है।",
+    "इस चिप को सृष्टि क्वांटम कंपनी और एसआरएम इंस्टीट्यूट ऑफ साइंस एंड टेक्नोलॉजी ने मिलकर तैयार किया है। इसकी डिजाइन, पैकेजिंग और बेहद कम तापमान पर होने वाली जांच भारत में ही की गई। अभी यह प्रयोग के स्तर पर है और बाजार में बिकने वाला ताकतवर कंप्यूटर नहीं है।",
+    "आम कंप्यूटर हर जानकारी को शून्य या एक के रूप में समझता है। क्वांटम कंप्यूटर की इकाई क्यूबिट होती है, जो एक साथ दोनों हालत में रह सकती है। इसी वजह से आगे चलकर ऐसी मशीनें कुछ बेहद कठिन सवाल बहुत तेजी से हल कर सकती हैं। नई दवाओं की खोज, मौसम का अनुमान और डेटा की सुरक्षा जैसे कामों में इनसे मदद मिलने की उम्मीद है।",
+    "कार्यक्रम में अमरावती में एक खुली क्वांटम फाउंड्री बनाने की योजना भी बताई गई, जहां शोध करने वाले और स्टार्टअप अपनी चिप बनवा और जांच सकेंगे। अमरावती में बने कुछ उपकरण अमेरिका और यूरोप भेजे जाने का एलान भी हुआ। केंद्र सरकार ने 2023 में 6,003 करोड़ रुपये से ज्यादा का राष्ट्रीय क्वांटम मिशन मंजूर किया था। इसका लक्ष्य आठ साल में 50 से 1,000 क्यूबिट तक के कंप्यूटर बनाना है।"
+   ]
+  },
+  "en": {
+   "headline": "India's first home-designed 10-qubit quantum chip unveiled in Andhra Pradesh",
+   "summary": "Chief Minister Chandrababu Naidu presented the chip in Vijayawada; it was designed, packaged and tested in India.",
+   "body": [
+    "A 10-qubit quantum chip designed in India was unveiled on Monday at Vijayawada in Andhra Pradesh. Chief Minister N Chandrababu Naidu presented it at an event called Quantum Leap Day. The state is describing it as the country's first indigenous 10-qubit superconducting quantum processor. The chip measures only about 10 mm by 10 mm.",
+    "It has been developed by the company Srsti Quantum together with the SRM Institute of Science and Technology. Its design, packaging and testing at extremely low temperatures were all carried out in India. The processor is still experimental and is not a commercially powerful computer.",
+    "An ordinary computer handles information as zeros or ones. The basic unit of a quantum computer is the qubit, which can hold a combination of both states at once. This could one day allow such machines to solve certain very hard problems much faster. They are expected to help in areas such as the search for new medicines, weather forecasting and data security.",
+    "Plans were also announced for an open quantum foundry in Amaravati, where researchers and start-ups would be able to have chips made and tested. Some equipment built in Amaravati is to be exported to the United States and Europe. The Centre approved the National Quantum Mission in 2023 with an outlay of more than Rs 6,003 crore. Its goal is to develop quantum computers with 50 to 1,000 physical qubits within eight years, which shows how much further the work still has to go."
+   ]
+  },
+  "category": "Technology",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Indian Defence News: AP unveils chip",
+    "url": "https://www.indiandefensenews.in/2026/12/andhra-pradesh-unveils-indias-first.html"
+   },
+   {
+    "name": "Particle: 10-qubit processor",
+    "url": "https://particle.news/story/andhra-pradesh-unveils-indias-first-homegrown-10qubit-quantum-processor"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.507Z",
+  "id": "india-s-first-home-designed-10-qubit-quantum-chip-c23a4e",
+  "photo": {
+   "url": "https://storage.googleapis.com/uploads.mongoosehq.com/url/media/212797330/dcf3f2857997a9fa792d1580c1a1b50a78a3e92679e1a52c9e6cf740391daf60",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
+   "headline": "दिल्ली बस हादसे में मरने वालों की संख्या आठ हुई, चालक गिरफ्तार",
+   "summary": "संगम विहार में लाल बत्ती पर खड़ी गाड़ियों को रौंदने वाली डीटीसी बस की मजिस्ट्रेट जांच के आदेश दिए गए हैं।",
+   "body": [
+    "दिल्ली के संगम विहार में सोमवार को हुए डीटीसी बस हादसे में मरने वालों की संख्या बढ़कर आठ हो गई है। इनमें पांच महिलाएं और तीन पुरुष हैं। 30 से ज्यादा लोग घायल हुए, जिनका एम्स और दूसरे अस्पतालों में इलाज चल रहा है। पुलिस ने बस चालक को गिरफ्तार कर लिया है। पहले छह लोगों की मौत की जानकारी दी गई थी।",
+    "पुलिस के मुताबिक हादसा दोपहर करीब सवा एक बजे महरौली-बदरपुर रोड पर हमदर्द की लाल बत्ती के पास हुआ। इलेक्ट्रिक बस पीछे से आई और सिग्नल पर रुकी गाड़ियों से जा टकराई। उसने एक ऑटो, एक ई-रिक्शा और एक मोटरसाइकिल को टक्कर मारी और सड़क पार करने के बाद जाकर रुकी।",
+    "संयुक्त पुलिस आयुक्त विजय कुमार ने कहा कि बस तेज रफ्तार में थी और चालक उस पर काबू नहीं रख सका। ब्रेक फेल होने की बात भी कही गई है, जिसकी जांच हो रही है। चालक के खिलाफ संगम विहार थाने में भारतीय न्याय संहिता की धाराओं में मुकदमा दर्ज हुआ है। इनमें गैर इरादतन हत्या की धारा भी शामिल है।",
+    "दिल्ली की मुख्यमंत्री रेखा गुप्ता ने मजिस्ट्रेट जांच के आदेश दिए हैं। प्रधानमंत्री नरेंद्र मोदी ने भी हादसे पर दुख जताया है। दिल्ली में यूपी के लाखों लोग रहते और काम करते हैं और रोज डीटीसी बसों से सफर करते हैं। ऐसे में बसों की देखरेख और चालकों की निगरानी को लेकर उठे सवालों का जवाब जांच से मिलने की उम्मीद है।"
+   ]
+  },
+  "en": {
+   "headline": "Delhi bus crash toll rises to eight, DTC driver arrested",
+   "summary": "A magisterial inquiry has been ordered after the bus ran into vehicles waiting at a red light in Sangam Vihar.",
+   "body": [
+    "The number of people killed in Monday's bus crash at Sangam Vihar in south Delhi has risen to eight. Five of the dead are women and three are men. More than 30 people were injured and were taken to AIIMS and other hospitals. Police have arrested the driver of the Delhi Transport Corporation bus. The toll had earlier been given as six.",
+    "According to police, the crash took place at about 1.15 pm near the Hamdard red light on the Mehrauli-Badarpur Road. The electric bus came from behind and rammed into vehicles that had stopped at the signal. It hit an auto-rickshaw, an e-rickshaw and a motorcycle and crossed the road before it finally came to a halt.",
+    "Joint Commissioner of Police Vijay Kumar said the bus was travelling at high speed when the driver lost control. Brake failure has also been alleged, and this is being examined. A case has been registered against the driver at Sangam Vihar police station under the Bharatiya Nyaya Sanhita, including the section on culpable homicide not amounting to murder.",
+    "Delhi Chief Minister Rekha Gupta has ordered a magisterial inquiry, and Prime Minister Narendra Modi has expressed grief over the deaths. Lakhs of people from Uttar Pradesh live and work in Delhi, and many of them travel by DTC buses every day. The inquiry is expected to answer the questions now being asked about how the buses are maintained and how drivers are supervised."
+   ]
+  },
+  "category": "Accident",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "Tribune: 8 dead as DTC bus rams vehicles",
+    "url": "https://www.tribuneindia.com/news/delhi/8-dead-as-dtc-bus-rams-vehicles-at-delhis-sangam-vihar-red-light-driver-arrested/"
+   },
+   {
+    "name": "Oneindia: DTC bus Sangam Vihar",
+    "url": "https://www.oneindia.com/new-delhi/caught-on-camera-dtc-bus-mows-down-vehicles-in-delhis-sangam-vihar-8-killed-and-30-injured-8296079.html"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.506Z",
+  "id": "delhi-bus-crash-toll-rises-to-eight-dtc-driver-51298e",
+  "photo": {
+   "url": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTdlODk0Y2MwLWZkNTktMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
+   "headline": "सुप्रीम कोर्ट को मिले दो नए जज, इलाहाबाद से निकले जस्टिस मिश्र ने ली शपथ",
+   "summary": "जस्टिस अश्वनी कुमार मिश्र और केएम नटराज के आने से अदालत में जजों की तय संख्या 38 पूरी हो गई।",
+   "body": [
+    "सुप्रीम कोर्ट को मंगलवार को दो नए जज मिल गए। जस्टिस अश्वनी कुमार मिश्र और वरिष्ठ वकील केएम नटराज ने जज पद की शपथ ली। मुख्य न्यायाधीश सूर्यकांत ने सुप्रीम कोर्ट परिसर में हुए समारोह में दोनों को शपथ दिलाई। इसके साथ ही अदालत में मुख्य न्यायाधीश समेत जजों की तय संख्या 38 पूरी हो गई है।",
+    "जस्टिस मिश्र का उत्तर प्रदेश से गहरा नाता है। उन्होंने 1993 में वकालत शुरू की और लंबे समय तक इलाहाबाद हाईकोर्ट में प्रैक्टिस की। वह वहां यूपी सरकार की ओर से भी पेश होते रहे। 2014 में वह इलाहाबाद हाईकोर्ट के जज बने। पिछले साल उनका तबादला पंजाब और हरियाणा हाईकोर्ट हुआ और इस साल सितंबर में वह वहां के मुख्य न्यायाधीश बने।",
+    "केएम नटराज कर्नाटक के दक्षिण कन्नड़ जिले के रहने वाले हैं। वह केंद्र सरकार के अतिरिक्त सॉलिसिटर जनरल थे और सीधे वकालत से सुप्रीम कोर्ट के जज बने हैं। ऐसा कम ही होता है। 1950 में अदालत बनने के बाद से वह इस तरह जज बनने वाले 12वें वकील हैं।",
+    "कॉलेजियम ने जस्टिस मिश्र के नाम की सिफारिश 16 दिसंबर को और नटराज के नाम की 18 दिसंबर को की थी। केंद्र सरकार ने सोमवार को दोनों को मंजूरी दी। वरिष्ठता के हिसाब से दोनों 2033 में मुख्य न्यायाधीश बनने की कतार में हैं। इसी साल सुप्रीम कोर्ट में जजों की संख्या 34 से बढ़ाकर 38 की गई थी। सभी पद भरने से लंबित मामलों की सुनवाई में तेजी आने की उम्मीद है।"
+   ]
+  },
+  "en": {
+   "headline": "Two new Supreme Court judges sworn in, including former Allahabad HC judge Mishra",
+   "summary": "With Justice Ashwani Kumar Mishra and K M Nataraj taking oath, the court has reached its full strength of 38.",
+   "body": [
+    "Two new judges joined the Supreme Court on Tuesday. Justice Ashwani Kumar Mishra and senior advocate K M Nataraj were sworn in by Chief Justice of India Surya Kant at a ceremony on the court premises. With their arrival, the court has reached its full sanctioned strength of 38 judges, including the Chief Justice.",
+    "Justice Mishra has close ties with Uttar Pradesh. He enrolled as an advocate in 1993 and practised for many years at the Allahabad High Court, where he also appeared for the state government. He became a judge of that court in 2014. He was transferred to the Punjab and Haryana High Court last year and took over as its Chief Justice in September this year.",
+    "Nataraj comes from Dakshina Kannada district in Karnataka. He was serving as an Additional Solicitor General for the central government and has been elevated directly from the Bar, which is uncommon. He is the 12th lawyer to become a Supreme Court judge in this way since the court was set up in 1950.",
+    "The Collegium had recommended Justice Mishra on December 16 and Nataraj on December 18, and the Centre cleared both names on Monday. By the seniority convention, both are in line to become Chief Justice of India in 2033. The number of judges in the court was raised from 34 to 38 earlier this year. Having every post filled is expected to help the court hear its large backlog of pending cases faster."
+   ]
+  },
+  "category": "Courts",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "Bar and Bench: judges take oath",
+    "url": "https://barandbench.com/news/litigation/justices-ashwani-kumar-mishra-km-nataraj-take-oath-as-supreme-court-judges-apex-court-at-full-strength"
+   },
+   {
+    "name": "ETV Bharat: SC to get 2 new judges",
+    "url": "https://www.etvbharat.com/en/bharat/sc-to-get-2-new-judges-centre-clears-appointment-of-km-nataraj-justice-ashwani-kumar-mishra-enn26122106075"
+   },
+   {
+    "name": "Deccan Herald: Centre clears appointment",
+    "url": "https://www.deccanherald.com/india/centre-clears-appointment-of-justice-ashwani-kumar-mishra-k-m-nataraj-as-supreme-court-judges-4262504"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.506Z",
+  "id": "two-new-supreme-court-judges-sworn-in-including-former-860a45",
+  "photo": {
+   "url": "https://media.assettype.com/barandbench%2F2026-12-22%2F65jy5gvp%2F11122.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": true,
+  "hi": {
+   "headline": "लखनऊ एयरपोर्ट पर यात्रियों को मुफ्त पानी, टर्मिनल 3 में लगीं 15 मशीनें",
+   "summary": "बोर्डिंग पास ऐप पर अपलोड करने पर पिन मिलेगा, जिससे मशीन से 200 मिली की बोतल निकलेगी।",
+   "body": [
+    "लखनऊ के चौधरी चरण सिंह अंतरराष्ट्रीय हवाई अड्डे पर अब यात्रियों को पीने का पानी मुफ्त मिलेगा। इसके लिए टर्मिनल 3 में 15 वेंडिंग मशीनें लगाई गई हैं। हर मशीन से 200 मिलीलीटर पानी की बोतल ली जा सकती है। इस सुविधा की शुरुआत सोमवार को यात्रियों के हाथों ही कराई गई।",
+    "पानी लेने का तरीका आसान है। यात्री को सबसे पहले मशीन या एयरपोर्ट पर लगा क्यूआर कोड अपने मोबाइल से स्कैन करना होगा। इसके बाद अडानी वनऐप पर अपना बोर्डिंग पास अपलोड करना होगा। ऐप पर एक पिन नंबर आएगा। यही पिन मशीन में डालते ही पानी की बोतल बाहर आ जाएगी।",
+    "एयरपोर्ट प्रशासन ने अपने सोशल मीडिया खाते पर भी इसकी जानकारी दी है। उसका कहना है कि मकसद यात्रा के दौरान लोगों को आसानी से पीने का पानी देना है। यह सुविधा बोर्डिंग पास वाले हवाई यात्रियों के लिए है, यानी छोड़ने आए लोग इसका फायदा नहीं ले सकेंगे।",
+    "हवाई अड्डों पर पानी और खाने की चीजें महंगी होने की शिकायत अक्सर रहती है। सुरक्षा जांच में घर से लाई गई पानी की भरी बोतल भी कई बार छोड़नी पड़ती है। इन दिनों कोहरे से उड़ानें देर से चल रही हैं और यात्रियों को टर्मिनल पर ज्यादा समय बिताना पड़ रहा है। ऐसे में मुफ्त पानी से राहत मिलेगी। जिन बुजुर्गों को ऐप चलाने में दिक्कत हो, वे साथ के यात्री या एयरपोर्ट कर्मचारियों की मदद ले सकते हैं।"
+   ]
+  },
+  "en": {
+   "headline": "Free drinking water for flyers at Lucknow airport from 15 vending machines",
+   "summary": "Passengers at Terminal 3 can upload their boarding pass on an app to get a PIN for a 200 ml bottle.",
+   "body": [
+    "Passengers at Lucknow's Chaudhary Charan Singh International Airport can now get drinking water free of charge. Fifteen vending machines have been installed in Terminal 3, each giving out 200 ml bottles. The facility was opened on Monday, with passengers themselves invited to inaugurate it.",
+    "The process is simple. A passenger first scans a QR code with a mobile phone and then uploads the boarding pass on the Adani OneApp. The app generates a PIN, and once this is entered into one of the machines, the bottle is released.",
+    "The airport has also shared the information on its social media account. It says the aim is to make drinking water easily available to people during their journey. As a boarding pass is needed, the service is meant for air passengers and not for those who come to see them off.",
+    "Travellers often complain that food and water are expensive at airports, and a full bottle brought from home may have to be given up at the security check. Dense fog has also been delaying flights in recent days, leaving passengers waiting longer in the terminal, so free water should come as a relief. Elderly passengers who are not comfortable using an app can ask a fellow traveller or airport staff for help with the scan and the PIN. The airport had earlier opened a low-cost cafe where tea and snacks are sold at affordable prices, and the new machines add one more passenger-friendly service to the terminal."
+   ]
+  },
+  "district": "Lucknow",
+  "division": "Lucknow",
+  "category": "Transport",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amrit Vichar: Lucknow airport free water",
+    "url": "https://www.amritvichar.com/uttar-pradesh/lucknow/lucknow-airport-free-water-bottle-adani-oneapp-terminal-3/article-602950"
+   },
+   {
+    "name": "Amar Ujala: 15 vending machines",
+    "url": "https://www.amarujala.com/lucknow/lko-airport-lucknow-news-c-13-1-lko1068-2061019-2026-12-21"
+   },
+   {
+    "name": "Prabhat Khabar: free water",
+    "url": "https://www.prabhatkhabar.com/state/uttar-pradesh/lucknow-airport-free-water-bottle-adani-oneapp-passengers-facility"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.505Z",
+  "id": "free-drinking-water-for-flyers-at-lucknow-airport-from-f8a420",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2021/10/21/lucknow_1634823856.jpeg",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": true,
+  "hi": {
+   "headline": "गोरखपुर नक्षत्रशाला में रोज पांच शो, 2डी और 3डी में दिखेगा अंतरिक्ष",
+   "summary": "शो का समय और प्रस्तावित टिकट दरें जारी, पांच साल तक के बच्चों का प्रवेश मुफ्त रहेगा।",
+   "body": [
+    "गोरखपुर की वीर बहादुर सिंह नक्षत्रशाला में अब रोज पांच शो होंगे। गोरखपुर विकास प्राधिकरण ने शो का समय और प्रस्तावित टिकट दरें जारी कर दी हैं। इनके साथ महंत अवेद्यनाथ ज्ञान-विज्ञान वाटिका का कार्यक्रम भी तय किया गया है। मकसद बच्चों और आम लोगों को आसान तरीके से अंतरिक्ष और नई तकनीक से जोड़ना है।",
+    "पहला शो दोपहर 12 बजे 3डी में होगा। इसके बाद एक बजे, ढाई बजे और साढ़े तीन बजे 2डी शो चलेंगे। दिन का आखिरी शो शाम साढ़े चार बजे 3डी में होगा। शनिवार और रविवार को पहले दो शो अंग्रेजी में होंगे, बाकी सभी शो हिंदी में दिखाए जाएंगे। सोमवार को नक्षत्रशाला और वाटिका दोनों बंद रहेंगी।",
+    "प्रस्तावित दरों के मुताबिक आम लोगों के लिए 2डी शो का टिकट 100 रुपये और 3डी का 200 रुपये होगा। 18 साल तक के छात्रों और दिव्यांगों को 2डी के लिए 50 और 3डी के लिए 100 रुपये देने होंगे। पांच साल तक के बच्चे मुफ्त में जा सकेंगे, लेकिन उन्हें अलग सीट नहीं मिलेगी।",
+    "स्कूलों के लिए खास छूट रखी गई है। 100 या उससे ज्यादा छात्रों का समूह विशेष शो देख सकेगा, जिसमें हर छात्र को 2डी के लिए सिर्फ 30 और 3डी के लिए 60 रुपये देने होंगे। आम लोगों के इतने ही बड़े समूह के लिए यह दर 60 और 120 रुपये होगी। गोरखपुर और आसपास के जिलों के स्कूल इसका फायदा उठाकर बच्चों को किताबों से आगे तारों और ग्रहों की दुनिया दिखा सकते हैं।"
+   ]
+  },
+  "en": {
+   "headline": "Gorakhpur planetarium to run five shows a day in 2D and 3D",
+   "summary": "Show timings and proposed ticket rates are out, with free entry for children up to five and discounts for schools.",
+   "body": [
+    "The Veer Bahadur Singh Planetarium in Gorakhpur will run five shows a day. The Gorakhpur Development Authority has released the show timings and proposed ticket prices, along with the arrangements for the Mahant Avaidyanath Gyan-Vigyan Vatika, a science park. The aim is to introduce students and the general public to space and modern technology in an easy way.",
+    "The first show will be at 12 noon in 3D. It will be followed by 2D shows at 1 pm, 2.30 pm and 3.30 pm, and the last show of the day, in 3D, at 4.30 pm. On Saturdays and Sundays the first two shows will be in English, while all the others will be in Hindi. Both the planetarium and the park will remain closed on Mondays.",
+    "Under the proposed rates, the general public will pay Rs 100 for a 2D show and Rs 200 for a 3D show. Students up to the age of 18 and people with disabilities will pay Rs 50 and Rs 100. Children up to five can enter free but will not be given a separate seat.",
+    "There is a special concession for schools. A group of 100 or more students can book a special show at just Rs 30 each for 2D and Rs 60 for 3D. For general groups of the same size, the rates will be Rs 60 and Rs 120. Schools in Gorakhpur and nearby districts can use the offer to take children beyond their textbooks and show them the world of stars and planets."
+   ]
+  },
+  "district": "Gorakhpur",
+  "division": "Gorakhpur",
+  "category": "Education",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amar Ujala: planetarium schedule and tickets",
+    "url": "https://www.amarujala.com/gorakhpur/schedule-for-planetarium-shows-and-ticket-prices-released-gorakhpur-news-c-7-gkp1038-1554840-2026-12-21"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.505Z",
+  "id": "gorakhpur-planetarium-to-run-five-shows-a-day-in-e70187",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2021/12/02/gorakhpur_1638430283.jpeg?w=1200",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": true,
+  "hi": {
+   "headline": "वाराणसी में यूपी की नीलम ने जीता राष्ट्रीय कुश्ती का सोना, फाइनल 10-0 से",
+   "summary": "50 किलो वर्ग में अंकुश को हराकर नीलम सिरोही ने घरेलू दर्शकों के सामने खिताब अपने नाम किया।",
+   "body": [
+    "वाराणसी में चल रही सीनियर राष्ट्रीय कुश्ती चैंपियनशिप में उत्तर प्रदेश की नीलम सिरोही ने स्वर्ण पदक जीत लिया। बीएचयू के इनडोर स्टेडियम में सोमवार को हुए 50 किलो वर्ग के फाइनल में उन्होंने रेलवे की अंकुश को 10-0 से हराया। मुकाबला पूरी तरह एकतरफा रहा और नीलम ने विरोधी को एक भी अंक नहीं लेने दिया।",
+    "नीलम विश्व चैंपियनशिप में रजत पदक जीत चुकी हैं। हालांकि फाइनल तक का उनका सफर आसान नहीं था। क्वार्टर फाइनल में परवीन ने उन्हें कड़ी टक्कर दी और वह मुकाबला 8-5 से जीत पाईं। परवीन और गौरी पटेल को इस वर्ग में कांस्य पदक मिला। महिला वर्ग के नतीजों की सूची में यूपी के खाते में यही एक स्वर्ण दर्ज है।",
+    "50 किलो ओलंपिक में शामिल वजन वर्ग है। भारतीय कुश्ती संघ ने कहा है कि ओलंपिक वर्गों में राष्ट्रीय स्वर्ण जीतने वाली पहलवानों को जगरेब रैंकिंग सीरीज में भेजने पर विचार किया जाएगा। इस हिसाब से नीलम के लिए बड़े अंतरराष्ट्रीय मुकाबले का रास्ता खुल सकता है।",
+    "इसी प्रतियोगिता में अंतिम पंघाल ने 55 किलो और मनीषा भानवाला ने 57 किलो वर्ग में सोना जीता। देशभर से 1,100 से ज्यादा पहलवान इस चैंपियनशिप के लिए काशी पहुंचे हैं। काशी में कुश्ती और अखाड़ों की पुरानी परंपरा रही है। ऐसे में अपने ही प्रदेश में नीलम की जीत से गांव-कस्बों में अभ्यास कर रही लड़कियों का हौसला बढ़ेगा।"
+   ]
+  },
+  "en": {
+   "headline": "UP's Neelam wins national wrestling gold in Varanasi with 10-0 final",
+   "summary": "Neelam Sirohi beat Ankush in the 50 kg category to take the title in front of a home-state crowd.",
+   "body": [
+    "Neelam Sirohi of Uttar Pradesh has won gold at the Senior National Wrestling Championship in Varanasi. In the 50 kg final, held on Monday at the BHU indoor stadium, she beat Ankush of the Railways 10-0. It was a one-sided contest in which Neelam did not allow her opponent a single point.",
+    "Neelam is already a World Championships silver medallist, but her path to the final was not simple. Parveen gave her a tough fight in the quarter-final before Neelam came through 8-5. Parveen and Gauri Patel took the bronze medals in the category. Neelam's is the only gold for Uttar Pradesh in the published list of women's champions.",
+    "The 50 kg class is an Olympic weight category. The Wrestling Federation of India has said that national gold medallists in Olympic categories will be considered for the Zagreb Ranking Series, so the win could open the door to a major international event for her.",
+    "In the same championship, Antim Panghal won gold in the 55 kg class and Manisha Bhanwala in the 57 kg class. More than 1,100 wrestlers from across the country have come to Varanasi for the event. The city has a long tradition of wrestling and akharas, and a gold won in her own state should encourage many girls who are training in villages and small towns across Uttar Pradesh."
+   ]
+  },
+  "district": "Varanasi",
+  "division": "Varanasi",
+  "category": "Sports",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "India Sports Hub: women's nationals",
+    "url": "https://www.indiasportshub.com/articles/antim-leads-rspb-s-charge-as-haryana-maharashtra-share-honours-at-senior-national-women-s-wrestling-championships"
+   },
+   {
+    "name": "KhanList/The Hindu: Neelam, Antim clinch gold",
+    "url": "https://khanlist.com/story/national-wrestling-neelam-antim-clinch-gold-298e1d6f"
+   },
+   {
+    "name": "Daijiworld: Antim 55kg gold",
+    "url": "https://daijiworld.com/news/newsDisplay?newsID=1338620"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.504Z",
+  "id": "up-s-neelam-wins-national-wrestling-gold-in-varanasi-eea69e",
+  "photo": {
+   "url": "https://khanlist.com/api/share-card/story/national-wrestling-neelam-antim-clinch-gold-298e1d6f.png",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "बस्ती के बसथनवा गन्ना केंद्र पर तौल बंद, किसान 10 किमी दूर जाने को मजबूर",
+   "summary": "मजदूर और गाड़ियों की कमी से काम रुका, चीनी मिल ने जल्द तौल शुरू कराने का भरोसा दिया।",
+   "body": [
+    "बस्ती जिले के बसथनवा गन्ना खरीद केंद्र पर तौल बंद होने से किसान परेशान हैं। यह केंद्र रौजागांव चीनी मिल का है। यहां काम रुकने से किसानों को अपना गन्ना लेकर करीब 10 किलोमीटर दूर दूसरे केंद्र पर जाना पड़ रहा है। इससे उनका समय और ढुलाई का खर्च दोनों बढ़ रहे हैं।",
+    "किसानों का कहना है कि केंद्र पर मजदूर और गाड़ियां पूरी नहीं हैं। गन्ना उतारने और उसे मिल तक पहुंचाने का इंतजाम ठीक न होने से काम बार-बार रुकता है। किसानों का यह भी आरोप है कि कुछ लोग अपना गन्ना पहले तुलवाने के लिए दबाव बनाते हैं और दूसरों से गाली-गलौज करते हैं।",
+    "किसानों की मांग है कि केंद्र पर जल्द तौल शुरू हो, मजदूर और गाड़ियां बढ़ाई जाएं और सबका गन्ना बारी से तौला जाए। चीनी मिल के गन्ना प्रबंधक संदीप सिंह ने माना कि मजदूरों और ढुलाई की दिक्कत से काम पर असर पड़ा है। उन्होंने कहा कि व्यवस्था ठीक कर जल्द तौल शुरू कराई जाएगी और दबाव बनाने के आरोपों की जांच होगी।",
+    "यह समय गन्ना किसानों के लिए बहुत अहम है। खेत से कटने के बाद गन्ना जितनी देर पड़ा रहता है, उतना सूखता है और उसका वजन घटता है। इसका सीधा नुकसान किसान को होता है। कई किसान गन्ने का खेत खाली होने के बाद उसमें दूसरी फसल भी लेते हैं, इसलिए तौल में देरी से उनकी आगे की खेती भी पिछड़ सकती है। किसानों को अब मिल के भरोसे पर अमल का इंतजार है।"
+   ]
+  },
+  "en": {
+   "headline": "Weighing halts at Basti sugarcane centre, farmers forced to travel 10 km",
+   "summary": "The sugar mill blames a shortage of labour and transport and has promised to restart the Basthanwa centre soon.",
+   "body": [
+    "Sugarcane farmers in Basti district are in difficulty after weighing stopped at the Basthanwa purchase centre. The centre is run by the Raujagaon sugar mill. With work there at a halt, farmers have to take their cane to another centre about 10 km away, which costs them extra time and money on transport.",
+    "Farmers say the centre does not have enough labourers or vehicles. Poor arrangements for unloading the cane and carrying it to the mill have disrupted work. They also allege that some people put pressure on staff to have their own cane weighed first and use abusive language towards others.",
+    "The farmers want weighing to begin again quickly, with more workers and vehicles and with everyone's cane weighed in turn. Sandeep Singh, the mill's cane manager, accepted that labour and transport problems had affected operations. He said the arrangements would be set right and weighing restarted soon, and that the complaints of intimidation would be looked into.",
+    "This is a crucial time of year for cane growers. Once cut, sugarcane dries and loses weight the longer it lies waiting, and the loss falls directly on the farmer. Many growers also sow another crop once the cane has been cleared from the field, so delays at the weighing centre can push back the rest of their farm work. For now, they are waiting to see how soon the mill acts on its promise."
+   ]
+  },
+  "district": "Basti",
+  "division": "Basti",
+  "category": "Farming",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amar Ujala: Basthanwa cane centre",
+    "url": "https://www.amarujala.com/uttar-pradesh/basti/weighing-operations-halted-at-basthanwa-sugarcane-purchase-center-farmers-distressed-basti-news-c-207-1-bst1005-174815-2026-12-22"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.503Z",
+  "id": "weighing-halts-at-basti-sugarcane-centre-farmers-forced-to-e48c2b",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2021/10/12/basti_1634020970.jpeg?w=1200",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": true,
+  "hi": {
+   "headline": "नोएडा पुलिस ने 14 साल से बिछड़ी महिला को पिता से मिलाया",
+   "summary": "26 साल की उम्र में लापता हुई महिला अब 40 की है, काउंसलिंग में पिता के बारे में बताया तो रास्ता खुला।",
+   "body": [
+    "नोएडा पुलिस की मानव तस्करी रोधी टीम ने करीब 14 साल पहले परिवार से बिछड़ी एक महिला को उसके पिता से मिला दिया। लापता होने के समय महिला की उम्र करीब 26 साल थी और अब वह 40 साल की हैं। 19 दिसंबर को कानूनी प्रक्रिया पूरी करने के बाद उन्हें पिता को सौंप दिया गया।",
+    "महिला जब घर से बिछड़ी थीं, तब उनकी मानसिक हालत ठीक नहीं थी और वह अपने घर का पता नहीं बता सकी थीं। पहले वह लखनऊ के एक मानसिक स्वास्थ्य गृह में रहीं। फरवरी 2021 में लखनऊ के जिला प्रोबेशन अधिकारी के आदेश पर उन्हें नोएडा के सेक्टर 34 में बने अपना घर आश्रम भेजा गया। यहां देखभाल और इलाज से उनकी हालत धीरे-धीरे सुधरती गई।",
+    "16 दिसंबर को पुलिस टीम आश्रम में रहने वाली महिलाओं और बच्चों से बातचीत करने पहुंची थी। इसी दौरान महिला ने अपने पिता के बारे में कुछ जानकारी दी। टीम ने उसी के सहारे पिता का पता लगाया और उनसे संपर्क किया। इसके तीन दिन बाद ही पिता और बेटी आमने-सामने थे।",
+    "बेटी को वापस पाकर पिता ने पुलिस का आभार जताया। आश्रम के कर्मचारियों ने भी टीम की मेहनत की तारीफ की। पुलिस कमिश्नरेट के मुताबिक आश्रय गृहों में रहने वाले लोगों से समय-समय पर इस तरह बातचीत की जाती है, ताकि बिछड़े लोगों को उनके परिवार तक पहुंचाया जा सके। यह मामला उन परिवारों के लिए भी उम्मीद जगाता है, जो बरसों से अपनों की राह देख रहे हैं।"
+   ]
+  },
+  "en": {
+   "headline": "Noida police reunite woman with her father after 14 years apart",
+   "summary": "She went missing at about 26 and is now 40; details she shared during counselling at a shelter led officers to her family.",
+   "body": [
+    "The anti-human trafficking unit of the Noida police has reunited a woman with her father about 14 years after she was separated from her family. She was around 26 when she went missing and is now about 40. She was handed over to her father on December 19 after the legal formalities had been completed.",
+    "The woman was not in a stable mental condition when she was lost. She first stayed at a mental health home in Lucknow. In February 2021, on the orders of the district probation officer there, she was moved to the Apna Ghar Ashram in Sector 34, Noida. With care and time, her condition gradually improved.",
+    "On December 16, a police team visited the ashram to speak with the women and children living there. During the conversation the woman was able to share some information about her father. The team used it to trace and contact him, and only three days later father and daughter were together again.",
+    "Her father thanked the police for bringing his daughter back, and the staff of the ashram also praised the team's effort. The police commissionerate says it regularly holds such counselling sessions at shelter homes so that people who have been separated from their families can be helped to return. The case offers hope to other families who have been waiting for years for news of someone they lost, and shows how much patient conversation can achieve."
+   ]
+  },
+  "district": "Gautam Buddh Nagar",
+  "division": "Meerut",
+  "category": "Good News",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Aaj Tak: Noida police reunite woman",
+    "url": "https://www.aajtak.in/uttar-pradesh/story/noida-police-reunite-missing-woman-family-14-years-gautam-buddh-nagar-ntc-amkr-strc-2727698-2026-12-21"
+   },
+   {
+    "name": "Royal Bulletin: AHT team",
+    "url": "https://royalbulletin.in/delhi-ncr/noida/noida-woman-separated-from-family-for-14-years-reunited-with-father-by-aht-team/article-271314"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.503Z",
+  "id": "noida-police-reunite-woman-with-her-father-after-14-4f0213",
+  "photo": {
+   "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2965605607b-gautam-buddh-nagar-police-214358879-16x9.jpg",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "राम मंदिर के 146 काम पूरे, 23 जनवरी को ट्रस्ट को सौंपे जाएंगे",
+   "summary": "निर्माण समिति के अध्यक्ष नृपेंद्र मिश्र ने अयोध्या में बताया, अब तक करीब 1,800 करोड़ रुपये खर्च का अनुमान है।",
+   "body": [
+    "अयोध्या में राम मंदिर का निर्माण लगभग पूरा हो चुका है और इससे जुड़े 146 काम खत्म कर लिए गए हैं। मंदिर निर्माण समिति के अध्यक्ष नृपेंद्र मिश्र ने मंगलवार को सर्किट हाउस में पत्रकारों को यह जानकारी दी। उन्होंने कहा कि ये सभी काम 23 जनवरी को श्रीराम जन्मभूमि तीर्थ क्षेत्र ट्रस्ट को सौंप दिए जाएंगे।",
+    "नृपेंद्र मिश्र दो दिन के दौरे पर अयोध्या में हैं। उनके मुताबिक मंदिर निर्माण पर अब तक करीब 1,800 करोड़ रुपये खर्च होने का अनुमान है। जो थोड़े-बहुत काम बचे हैं, उन्हें अंतिम रूप दिया जा रहा है। सौंपने के बाद इन हिस्सों की देखभाल की जिम्मेदारी ट्रस्ट की होगी।",
+    "यह जानकारी ऐसे समय आई है, जब गृह मंत्री अमित शाह बुधवार 23 दिसंबर को अयोध्या आने वाले हैं। वह रामलला के दर्शन करेंगे और राम मंदिर आंदोलन में जान गंवाने वालों की याद में बने स्मारक का अनावरण करेंगे। 25 दिसंबर को भी उनका अयोध्या आने का कार्यक्रम है, इसलिए शहर में सुरक्षा और यातायात की तैयारी चल रही है।",
+    "राम मंदिर में रामलला की प्राण प्रतिष्ठा 22 जनवरी 2024 को हुई थी। उसके बाद भी परिसर में दूसरे मंदिरों, रास्तों और श्रद्धालुओं की सुविधाओं से जुड़ा काम चलता रहा। हर दिन बड़ी संख्या में लोग दर्शन के लिए पहुंचते हैं। निर्माण का काम सौंपे जाने के बाद परिसर की रोज की व्यवस्था और रखरखाव पर ज्यादा ध्यान दिया जा सकेगा, जिससे आने वाले लोगों को सुविधा मिलने की उम्मीद है।"
+   ]
+  },
+  "en": {
+   "headline": "146 Ram temple works complete, to be handed to trust on January 23",
+   "summary": "Construction committee chairman Nripendra Misra said in Ayodhya that about Rs 1,800 crore is estimated to have been spent so far.",
+   "body": [
+    "Construction of the Ram temple in Ayodhya is almost complete, and 146 works connected with it have been finished, temple construction committee chairman Nripendra Misra said on Tuesday. Speaking to reporters at the Circuit House, he said all of these works would be handed over to the Shri Ram Janmabhoomi Teerth Kshetra Trust on January 23.",
+    "Misra is in Ayodhya on a two-day visit. He put the estimated spending on the project so far at about Rs 1,800 crore. The small number of tasks that remain are being finalised. Once the handover takes place, looking after these parts of the complex will be the responsibility of the trust.",
+    "The update comes a day before Home Minister Amit Shah's visit to Ayodhya on December 23. He is due to offer prayers at the temple and unveil a memorial to those who lost their lives in the temple movement. He is scheduled to return to the city on December 25 as well, and Ayodhya is preparing its security and traffic arrangements accordingly.",
+    "The consecration of the Ram Lalla idol took place on January 22, 2024. Work continued after that on other shrines in the complex, pathways and facilities for devotees, who come in large numbers every day. With construction formally handed over, more attention can be given to the daily running and upkeep of the complex, which is expected to make visits easier for pilgrims."
+   ]
+  },
+  "district": "Ayodhya",
+  "division": "Ayodhya",
+  "category": "Religion",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "Amar Ujala: Nripendra Mishra 146 works",
+    "url": "https://www.amarujala.com/video/uttar-pradesh/ayodhya/video-nripendra-mishra-said-146-tasks-related-to-ram-mandir-construction-have-been-completed-2026-12-22"
+   },
+   {
+    "name": "ThePrint Hindi/Bhasha: Shah visit",
+    "url": "https://hindi.theprint.in/india/bjp-to-step-up-election-preparations-in-uttar-pradesh-modi-and-shah-to-visit-this-week/1098635/"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.502Z",
+  "id": "146-ram-temple-works-complete-to-be-handed-to-2f5d09",
+  "photo": {
+   "url": "https://posterimage.amarujala.com/1XFS2S10.0000000.jpg?w=1200&dpr=1.0",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "आगरा में बैंक अधिकारी बनकर बुजुर्ग पेंशनर से 18.60 लाख की ठगी",
+   "summary": "पेंशनर कार्ड का झांसा देकर डेबिट कार्ड की जानकारी ली गई, तीन खातों से निकले रुपये।",
+   "body": [
+    "आगरा में साइबर ठगों ने एक बुजुर्ग पेंशनर को झांसा देकर उनके बैंक खातों से 18.60 लाख रुपये निकाल लिए। पीड़ित सुधीर रंजन कुलश्रेष्ठ शाहगंज इलाके की पीटी कॉलोनी में रहते हैं और नौकरी से रिटायर हो चुके हैं। साइबर क्राइम थाने में अज्ञात लोगों के खिलाफ मुकदमा दर्ज किया गया है।",
+    "शिकायत के मुताबिक 15 जुलाई की सुबह करीब साढ़े 11 बजे उनके वॉट्सऐप पर एक अनजान नंबर से कॉल आई। फोन करने वाले ने खुद को पंजाब नेशनल बैंक के मुख्यालय का अधिकारी बताया। उसने कहा कि रिटायर लोगों के लिए खास पेंशनर कार्ड बनाया जा रहा है और एक अच्छी पॉलिसी का फायदा भी मिलेगा। बातों में आकर बुजुर्ग ने डेबिट कार्ड का नंबर और उसकी आखिरी तारीख बता दी।",
+    "इसके बाद तीन खातों से अलग-अलग बार में रुपये निकाल लिए गए। इनमें उनकी मां के साथ खुला साझा खाता भी शामिल है। पता चलने पर उन्होंने बैंक से संपर्क किया, साइबर क्राइम पोर्टल पर शिकायत की और पुलिस को खाते का ब्योरा दिया। अपर पुलिस उपायुक्त (साइबर क्राइम) शिवा सिंह ने बताया कि मामले की जांच चल रही है।",
+    "बैंक कभी फोन या वॉट्सऐप पर कार्ड का नंबर, पिन या ओटीपी नहीं मांगते। ऐसी कॉल आए तो तुरंत फोन काट दें और अपने बैंक की शाखा में जाकर पूछें। ठगी हो जाए तो बिना देर किए राष्ट्रीय साइबर हेल्पलाइन 1930 पर फोन करें। जितनी जल्दी शिकायत होगी, रुपये रुकवाने की उम्मीद उतनी ज्यादा रहेगी। घर के बुजुर्गों को भी इस बारे में जरूर बताएं।"
+   ]
+  },
+  "en": {
+   "headline": "Agra pensioner loses Rs 18.60 lakh to fraudster posing as bank official",
+   "summary": "The caller promised a special pensioner card, took debit card details, and money was withdrawn from three accounts.",
+   "body": [
+    "Cyber fraudsters tricked an elderly pensioner in Agra and withdrew Rs 18.60 lakh from his bank accounts. The victim, Sudhir Ranjan Kulshreshtha, is a retired man who lives in PT Colony in the Shahganj area. A case has been registered against unknown persons at the cyber crime police station.",
+    "According to the complaint, he received a WhatsApp call from an unknown number at about 11.30 am on July 15. The caller introduced himself as an officer from the head office of Punjab National Bank. He said a special card was being made for retired pensioners and that a good policy would also be available. Convinced by this, the pensioner shared his debit card number and its expiry date.",
+    "Money was then withdrawn in several transactions from three accounts, one of them held jointly with his mother. When he realised what had happened, he contacted the bank, filed a complaint on the cyber crime portal and gave his account statement to the police. Additional DCP (cyber crime) Shiva Singh said an investigation is under way.",
+    "Banks do not ask for card numbers, PINs or OTPs over the phone or on WhatsApp. Anyone who gets such a call should hang up at once and check with their own branch. If money has been lost, the national cyber helpline 1930 should be called without delay, since a quick complaint improves the chances of stopping the transfer. Families should also talk to elderly relatives about such calls, as pensioners are often targeted."
+   ]
+  },
+  "district": "Agra",
+  "division": "Agra",
+  "category": "Crime",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amar Ujala: Agra cyber fraud",
+    "url": "https://www.amarujala.com/uttar-pradesh/agra/agra-cyber-fraud-retired-man-duped-of-18-60-lakh-by-impersonator-posing-as-pnb-head-office-official-2026-12-22"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.501Z",
+  "id": "agra-pensioner-loses-rs-18-60-lakh-to-fraudster-3648fc",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2024/09/07/bjaraga-sakataka-catara_643fbfa85396888e980dd333b2cd482d.jpeg?w=1200&dpr=1.0",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "मिर्जापुर में रिश्तेदार बनकर मंदिर की जमीन अपने नाम कराई, प्रशासन ने वापस ली",
+   "summary": "विंध्याचल के रामेश्वर महादेव मंदिर की करीब चार बीघा जमीन पर अब ट्रस्ट बनेगा और पर्यटन का विकास होगा।",
+   "body": [
+    "मिर्जापुर के विंध्याचल में रामेश्वर महादेव मंदिर की करीब चार बीघा चार बिस्वा जमीन कागजों में हेराफेरी कर निजी लोगों के नाम दर्ज करा ली गई थी। जांच में यह बात सामने आने के बाद जिला प्रशासन ने जमीन को सरकारी खाते में दर्ज कर लिया है। प्रशासन के मुताबिक कुछ स्थानीय लोगों ने मंदिर के सेवक का रिश्तेदार बनकर यह जमीन अपने नाम कराई थी।",
+    "मामला करीब एक साल पहले खुला, जब मंदिर परिसर में निर्माण की बात चली। राजस्व कर्मचारियों ने जमीन के कागज देखे तो उन्हें शक हुआ। इसके बाद पुरानी खतौनी निकाली गई, जिसमें 1359 फसली से दर्ज रिकॉर्ड जांचे गए। इनसे पता चला कि जमीन मंदिर की ही थी। करीब एक महीने पहले इसे सरकारी खाते में लिया गया।",
+    "जिलाधिकारी पवन कुमार गंगवार ने कहा कि यह मंदिर ऐतिहासिक और धार्मिक रूप से अहम है। जमीन को सुरक्षित रखने के लिए ट्रस्ट बनाया जाएगा और आध्यात्मिक पर्यटन को ध्यान में रखकर यहां विकास होगा। उन्होंने पर्यटन विभाग को इसके लिए निर्देश दिए हैं।",
+    "स्थानीय मान्यता है कि भगवान राम ने राम गया घाट के पास अपने पिता दशरथ का श्राद्ध किया था और फिर यहां शिवलिंग स्थापित किया था। इसी इलाके में अष्टभुजा मंदिर के पास करीब साढ़े 14 बीघा जमीन पर भी वारिस होने का दावा फर्जी पाया गया और उसे भी वापस सरकारी रिकॉर्ड में दर्ज किया गया है। टोल प्लाजा के पास तालाब किनारे की एक जमीन से भी निजी नाम हटाया गया है।"
+   ]
+  },
+  "en": {
+   "headline": "Mirzapur temple land grabbed by men posing as relatives is taken back",
+   "summary": "The administration will form a trust and develop tourism on about four bighas belonging to Vindhyachal's Rameshwar Mahadev temple.",
+   "body": [
+    "About four bighas and four biswas of land belonging to the Rameshwar Mahadev temple at Vindhyachal in Mirzapur had been put in the names of private individuals through manipulated papers, an inquiry has found. The district administration has now recorded the land in the government's name. According to officials, some local men had got it transferred by posing as relatives of a temple servant.",
+    "The matter came to light about a year ago, when construction inside the temple premises was being discussed. Revenue staff looked at the land papers and grew suspicious. Old land records going back to the Fasli year 1359 were then checked, and these showed that the land belonged to the temple. It was moved to the government account about a month ago.",
+    "District Magistrate Pawan Kumar Gangwar said the temple is important both historically and spiritually. A trust will be set up to protect the land, and the site will be developed with spiritual tourism in mind. He has issued directions to the tourism department.",
+    "Local belief holds that Lord Ram performed the last rites of his father Dasharath near Ram Gaya Ghat and then installed a Shivling here. In the same area, an inheritance claim over about 14.5 bighas near the Ashtabhuja temple was also found to be false, and that land has been restored in the official records. A private name has similarly been struck off the papers of a plot beside a pond near the toll plaza."
+   ]
+  },
+  "district": "Mirzapur",
+  "division": "Mirzapur",
+  "category": "Religion",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amar Ujala: Mirzapur temple land",
+    "url": "https://www.amarujala.com/uttar-pradesh/varanasi/mirzapur-individuals-posed-as-relatives-to-seize-four-bighas-and-four-biswas-of-land-belonging-to-bhole-baba-2026-12-22"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.501Z",
+  "id": "mirzapur-temple-land-grabbed-by-men-posing-as-relatives-d0e7e1",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/22/ramashavara-mahathava-mathara_d8dfbc54832a7987763fd831e8ba186e.jpeg?w=1200&dpr=1.0",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "कानपुर लॉयर्स एसोसिएशन चुनाव में मतदान, 15 पदों पर 55 उम्मीदवार",
+   "summary": "डीएवी कॉलेज में 7,610 वकील वोटर हैं, 500 से ज्यादा पुलिसकर्मी सुरक्षा में लगाए गए।",
+   "body": [
+    "कानपुर लॉयर्स एसोसिएशन के चुनाव के लिए मंगलवार को डीएवी डिग्री कॉलेज में मतदान हो रहा है। वोट सुबह नौ बजे से शाम पांच बजे तक डाले जाने हैं। कुल 7,610 वकील मतदाता हैं और उनके लिए 14 बूथ बनाए गए हैं। वोटों की गिनती मतदान के अगले दिन शुरू होगी।",
+    "एसोसिएशन की कार्यकारिणी में 20 पद हैं। इनमें से पांच पदों पर पहले ही निर्विरोध चुनाव हो चुका है। बाकी 15 पदों के लिए 55 उम्मीदवार मैदान में हैं। वोट डालने के लिए वकीलों को अपना प्रैक्टिस प्रमाणपत्र कार्ड और क्यूआर कोड वाली पर्ची साथ लानी है। पर्ची की जांच के लिए अलग टीम लगाई गई है।",
+    "मतदान केंद्र के अंदर मोबाइल फोन और हथियार ले जाने पर पूरी रोक है। केंद्र से 500 मीटर के दायरे में उम्मीदवारों के तंबू, पोस्टर और बैनर भी नहीं लगाए जा सकते। सुरक्षा के लिए 500 से ज्यादा पुलिसकर्मी तैनात किए गए हैं और सीसीटीवी कैमरों से नजर रखी जा रही है। पुलिस अधिकारियों ने मतदान से पहले बूथों, गिनती की जगह और मतपेटियां रखने वाले स्ट्रांग रूम का जायजा लिया था।",
+    "मतदान की वजह से वीआईपी रोड पर यातायात में बदलाव किया गया है और यूको बैंक चौराहे पर बैरिकेडिंग की योजना है। इस रास्ते से गुजरने वाले लोगों को दूसरे मार्ग से जाना बेहतर रहेगा। लॉयर्स एसोसिएशन कानपुर के वकीलों की बड़ी संस्था है। अदालतों में सुविधाओं और वकीलों से जुड़े मुद्दों पर उसकी भूमिका अहम रहती है, इसलिए इस चुनाव पर शहर के कानूनी जगत की नजर है।"
+   ]
+  },
+  "en": {
+   "headline": "Kanpur lawyers vote to fill 15 association posts, 55 candidates in the race",
+   "summary": "As many as 7,610 advocates are eligible to vote at DAV College, where over 500 police personnel are on duty.",
+   "body": [
+    "Voting for the Kanpur Lawyers' Association election is being held on Tuesday at DAV Degree College. Polling hours are from 9 am to 5 pm. A total of 7,610 advocates are eligible to vote, and 14 booths have been set up for them. Counting will begin on the day after polling.",
+    "The association's executive has 20 posts. Five of these have already been filled without a contest, leaving 55 candidates in the race for the remaining 15. Voters must bring their certificate of practice card along with a slip carrying a QR code, and a separate team has been assigned to scan the slips.",
+    "Mobile phones and weapons are completely banned inside the polling venue. Candidates are also not allowed to put up tents, posters or banners within 500 metres of it. More than 500 police personnel have been deployed and CCTV cameras are being used to monitor the site. Before polling day, police officers inspected the booths, the counting venue and the strong room meant for the ballot boxes.",
+    "Traffic has been diverted on VIP Road because of the election, with barricading planned at the UCO Bank crossing, so people who normally use the route would do well to take another road. The association is a major body of lawyers in Kanpur and has an important voice on court facilities and matters affecting advocates, which is why the result is being closely watched in the city's legal circles."
+   ]
+  },
+  "district": "Kanpur Nagar",
+  "division": "Kanpur",
+  "category": "Civic",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amar Ujala: polling venue inspection",
+    "url": "https://www.amarujala.com/uttar-pradesh/kanpur/lawyers-association-elections-police-officers-inspected-the-polling-and-vote-counting-venue-kanpur-news-c-12-1-knp1012-1746228-2026-12-20"
+   },
+   {
+    "name": "Amar Ujala: polling 9am to 5pm",
+    "url": "https://www.amarujala.com/video/uttar-pradesh/kanpur/video-kanpur-lawyers-association-election-voting-to-take-place-at-dav-degree-college-from-9-am-to-5-pm-2026-12-22"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.500Z",
+  "id": "kanpur-lawyers-vote-to-fill-15-association-posts-55-e0cf11",
+  "photo": {
+   "url": "https://posterimage.amarujala.com/1XFRLQm.0000000.jpg?w=1200&dpr=1.0",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "बहराइच अलाव हादसे में दो बच्चों की मौत, परिवार के बाकी लोगों का इलाज जारी",
+   "summary": "रविवार शाम मोतीपुर के गांव में भड़की आग में झुलसे तीन और आठ साल के बच्चों ने दम तोड़ा।",
+   "body": [
+    "बहराइच के मोतीपुर थाना क्षेत्र में अलाव के पास भड़की आग में झुलसे दो बच्चों की मौत हो गई है। रविवार शाम हुए इस हादसे में एक ही परिवार के लोग आग की चपेट में आए थे। तीन साल की बच्ची ने रविवार देर रात बहराइच मेडिकल कॉलेज में दम तोड़ दिया। वह करीब 70 फीसदी झुलस गई थी।",
+    "दूसरे बच्चे की उम्र आठ साल बताई गई है, जबकि कुछ खबरों में सात साल लिखी गई है। वह करीब 50 फीसदी झुलसा था और उसे बेहतर इलाज के लिए लखनऊ भेजा गया था, पर उसे भी बचाया नहीं जा सका। परिवार के बाकी पांच सदस्यों का इलाज चल रहा है। इनमें दंपती, उनका 24 साल का बेटा और दो बेटियां शामिल हैं।",
+    "हादसे की वजह को लेकर दो बातें सामने आई हैं। पुलिस सूत्रों का कहना है कि परिवार प्लास्टिक की चादर वाली छत के नीचे आग ताप रहा था और पास में पेंटिंग में काम आने वाले तारपीन के तेल का डिब्बा रखा था। गर्मी से डिब्बा फट गया और जलता तेल लोगों पर जा गिरा। फिर प्लास्टिक की छत भी जलकर ऊपर गिरने लगी। दूसरी ओर, पहले यह बताया गया था कि आग तेज करने के लिए अलाव में थिनर डाला गया था।",
+    "पुलिस पूरे मामले की जांच कर रही है। कड़ाके की ठंड में गांवों में अलाव ही बड़ा सहारा होता है, लेकिन इसके पास पेंट, थिनर, तारपीन या मिट्टी का तेल रखना बेहद खतरनाक है। अलाव हमेशा खुली जगह में जलाएं, छप्पर या प्लास्टिक से दूर रखें और बच्चों पर नजर रखें।"
+   ]
+  },
+  "en": {
+   "headline": "Two children die after Bahraich bonfire blaze, five relatives still in treatment",
+   "summary": "The children, aged three and eight, had been burnt when a fire flared up at a village home in Motipur on Sunday evening.",
+   "body": [
+    "Two children who were burnt when a bonfire flared up at a village home in Bahraich's Motipur police station area have died. Several members of one family were caught in the fire on Sunday evening. A three-year-old girl, who had suffered about 70 per cent burns, died late the same night at the Bahraich medical college.",
+    "The second child was eight, though some reports give his age as seven. He had about 50 per cent burns and was sent to Lucknow for better treatment but could not be saved. Five other members of the family are being treated. They are a couple, their 24-year-old son and two daughters.",
+    "Two accounts of the cause have emerged. Police sources say the family was sitting by the fire under a roof made of plastic sheets, with a tin of turpentine used in painting lying close by. The heat is believed to have made the tin burst, throwing burning oil on those around it, after which the plastic roof caught fire and fell on them. Earlier reports had said that thinner was poured on the bonfire to make it burn higher.",
+    "Police are investigating. Bonfires are a common way to keep warm in villages during the severe cold, but keeping paint, thinner, turpentine or kerosene near them is extremely dangerous. A bonfire should be lit in the open, away from thatch and plastic sheets, and children should never be left near it without an adult watching over them."
+   ]
+  },
+  "district": "Bahraich",
+  "division": "Devipatan",
+  "category": "Accident",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "IBC24/Bhasha: Bahraich bonfire",
+    "url": "https://www.ibc24.in/uttar-pradesh/bahraich/seven-members-of-a-family-warming-themselves-by-a-bonfire-in-bahraich-burned-two-children-die-3867705.html"
+   },
+   {
+    "name": "Newstrack: two children die",
+    "url": "https://newstrack.com/uttar-pradesh/bahraich/alaav-thinner-fire-six-injured-two-children-die-656758"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.499Z",
+  "id": "two-children-die-after-bahraich-bonfire-blaze-five-relatives-4c8234",
+  "photo": {
+   "url": "https://static.newstrack.com/h-upload/2026/12/21/2075215-bahraich-10.jpg",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "सहारनपुर में युवक को गाड़ी में बैठाकर 50 हजार मांगने का आरोप, पुलिसकर्मी गिरफ्तार",
+   "summary": "डायल 112 की गाड़ी के हेड कांस्टेबल और होमगार्ड चालक पर रंगदारी समेत गंभीर धाराओं में मुकदमा दर्ज हुआ।",
+   "body": [
+    "सहारनपुर के बेहट इलाके में पुलिस की डायल 112 सेवा से जुड़े दो कर्मियों को गिरफ्तार किया गया है। आरोप है कि उन्होंने एक युवक को जबरन पुलिस गाड़ी में बैठाया और छोड़ने के बदले 50 हजार रुपये मांगे। पकड़े गए लोगों में हेड कांस्टेबल विनोद और गाड़ी पर तैनात होमगार्ड गुलशन शामिल हैं।",
+    "आरोप के मुताबिक युवक को धमकाया गया कि रुपये नहीं दिए तो उसे स्मैक की तस्करी के झूठे मामले में फंसाकर जेल भेज दिया जाएगा। उसे कई घंटे तक गाड़ी में इधर-उधर घुमाया गया और रुपये देने का दबाव बनाया जाता रहा। बताया गया कि इसी बीच पुलिस की जीप नजर आई तो युवक ने शोर मचा दिया और मामला खुल गया।",
+    "शिकायत सामने आने के बाद जांच एक वरिष्ठ उपनिरीक्षक को दी गई। इसके बाद दोनों आरोपियों को गिरफ्तार कर लिया गया। उनके खिलाफ रंगदारी और दूसरी गंभीर धाराओं में मुकदमा दर्ज हुआ है और आगे की कानूनी कार्रवाई चल रही है। अभी ये आरोप हैं और इन पर फैसला अदालत को करना है।",
+    "डायल 112 प्रदेश की वह सेवा है, जिस पर फोन करके लोग मुसीबत के समय पुलिस की मदद मांगते हैं। इसकी गाड़ियां लगातार गश्त पर रहती हैं। ऐसे में इसी सेवा के कर्मियों पर रंगदारी का आरोप लगना गंभीर बात है। अगर कोई पुलिसकर्मी रुपये मांगे या झूठे मुकदमे की धमकी दे, तो इसकी शिकायत जिले के बड़े पुलिस अधिकारियों से की जा सकती है।"
+   ]
+  },
+  "en": {
+   "headline": "Saharanpur head constable, home guard held for allegedly demanding Rs 50,000 from youth",
+   "summary": "The two, posted on a Dial 112 vehicle, are accused of threatening to frame him in a drugs case.",
+   "body": [
+    "Two men attached to the police's Dial 112 emergency service have been arrested in the Behat area of Saharanpur. They are accused of forcing a young man into a police vehicle and demanding Rs 50,000 to let him go. Those held are head constable Vinod and Gulshan, a home guard posted on the vehicle.",
+    "According to the allegations, the young man was told that he would be falsely implicated in a smack smuggling case and sent to jail if he did not pay. He was allegedly driven around for several hours while the pressure on him continued. The matter is said to have come to light when he saw a police jeep and began shouting for help.",
+    "A senior sub-inspector was asked to investigate after the complaint surfaced, and both men were then arrested. A case has been registered against them for extortion and under other serious sections, and further legal action is under way. The charges are allegations at this stage and will have to be tested in court.",
+    "Dial 112 is the number people across the state call when they need urgent help from the police, and its vehicles are on patrol round the clock. That makes an extortion charge against its own personnel especially serious. Anyone who is asked for money by a police employee, or threatened with a false case, can take the complaint to senior police officers in the district."
+   ]
+  },
+  "district": "Saharanpur",
+  "division": "Saharanpur",
+  "category": "Crime",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "Bharat Samachar: Saharanpur PRV arrests",
+    "url": "https://bharatsamachartv.in/saharanpur-dial-112-prv-constable-homeguard-arrested-extortion-case/"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.499Z",
+  "id": "saharanpur-head-constable-home-guard-held-for-allegedly-demanding-07c8c3",
+  "photo": {
+   "url": "https://bharatsamachartv.in/wp-content/uploads/2026/12/123-22-11.jpg",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "लखनऊ के क्वीन मेरी अस्पताल में प्रसूता की मौत, गलत खून चढ़ाने का आरोप",
+   "summary": "बहन ने मुख्यमंत्री से शिकायत की, केजीएमयू ने सात सदस्यों की जांच समिति बनाई।",
+   "body": [
+    "लखनऊ के क्वीन मेरी अस्पताल में एक महिला की मौत के बाद उसके परिवार ने गलत ग्रुप का खून चढ़ाने का आरोप लगाया है। परिवार ने मुख्यमंत्री से शिकायत कर निष्पक्ष जांच की मांग की है। किंग जॉर्ज मेडिकल यूनिवर्सिटी (केजीएमयू) ने मामले की जांच के लिए सात सदस्यों की समिति बना दी है। यह अस्पताल केजीएमयू का ही हिस्सा है।",
+    "मलिहाबाद के पाठकगंज के रहने वाले मनोज वर्मा की 29 साल की पत्नी अंजलि को 14 दिसंबर को अस्पताल लाया गया था। इससे पहले उनका इलाज एक निजी अस्पताल में चल रहा था। बहन शालिनी का कहना है कि शुरू में एक नर्स ने भर्ती करने में आनाकानी की और काफी मिन्नत के बाद डॉक्टरों ने उन्हें भर्ती किया। जांच में उनका हीमोग्लोबिन 4.7 ग्राम निकला था।",
+    "परिवार का आरोप है कि अंजलि का ब्लड ग्रुप ओ पॉजिटिव था, लेकिन प्रसव के दौरान उन्हें एबी पॉजिटिव खून चढ़ा दिया गया। इसके बाद हालत बिगड़ती गई और 15 दिसंबर की सुबह उनकी मौत हो गई। परिवार ने ब्लड बैंक की रिपोर्ट, खून चढ़ाने का रजिस्टर और इलाज की पूरी फाइल जांचने और दोषियों पर कानूनी कार्रवाई की मांग की है।",
+    "केजीएमयू के प्रवक्ता डॉ. केके सिंह ने कहा कि समिति की रिपोर्ट आने के बाद जो भी डॉक्टर, कर्मचारी या ब्लड बैंक से जुड़ा व्यक्ति जिम्मेदार मिलेगा, उस पर सख्त कार्रवाई होगी। अभी गलत खून चढ़ाए जाने की पुष्टि नहीं हुई है और यह परिवार का आरोप है। खून चढ़ाने से पहले मरीज और खून की थैली का मिलान करना इलाज का जरूरी नियम है।"
+   ]
+  },
+  "en": {
+   "headline": "Family alleges wrong blood given after woman dies at Lucknow's Queen Mary Hospital",
+   "summary": "Her sister has written to the Chief Minister, and KGMU has formed a seven-member committee to investigate.",
+   "body": [
+    "The family of a woman who died at Queen Mary Hospital in Lucknow has alleged that she was given blood of the wrong group. They have complained to the Chief Minister and asked for a fair inquiry. King George's Medical University (KGMU), which runs the hospital, has formed a seven-member committee to look into the case.",
+    "Anjali, 29, wife of Manoj Verma of Pathakganj in Malihabad, was brought to the hospital on December 14 after being treated at a private facility. Her sister Shalini says a nurse was at first unwilling to admit her and that doctors took her in only after the family pleaded. Tests showed her haemoglobin at just 4.7 grams.",
+    "The family alleges that Anjali's blood group was O positive but that she was given AB positive blood during delivery. Her condition then grew worse and she died on the morning of December 15. The family wants the blood bank report, the transfusion register and the full treatment file to be examined, and legal action against anyone found at fault.",
+    "KGMU spokesperson Dr K K Singh said strict action would be taken against any doctor, staff member or blood bank worker found responsible once the committee submits its report. The allegation of a wrong transfusion has not been confirmed so far. Matching the patient's details with the label on the blood bag before a transfusion is a basic safety step in any hospital, and the committee's findings on the records will be central to the case."
+   ]
+  },
+  "district": "Lucknow",
+  "division": "Lucknow",
+  "category": "Health",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "Amar Ujala: Queen Mary allegation",
+    "url": "https://www.amarujala.com/lucknow/allegation-of-maternal-death-due-to-transfusion-of-incompatible-blood-at-queen-mary-hospital-complaint-lodged-with-chief-minister-lucknow-news-c-13-lko1096-2061139-2026-12-22"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.498Z",
+  "id": "family-alleges-wrong-blood-given-after-woman-dies-at-7d27d4",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/4cplus/2026/12/22/kavana-mara-asapatal_7cec0663867b8f947e7685142d501a5b.jpeg?w=1200&dpr=1.0",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "पूर्व डीजीपी सुलखान सिंह बांदा की तिंदवारी सीट से लड़ेंगे विधानसभा चुनाव",
+   "summary": "उनकी पार्टी बुंदेलखंड की सभी 19 सीटों पर उम्मीदवार उतारेगी, अलग राज्य होगा मुख्य मुद्दा।",
+   "body": [
+    "उत्तर प्रदेश के पूर्व पुलिस महानिदेशक सुलखान सिंह ने 2027 का विधानसभा चुनाव लड़ने का एलान किया है। वह बांदा जिले की तिंदवारी सीट से मैदान में उतरेंगे। उन्होंने 2023 में बुंदेलखंड लोकतांत्रिक पार्टी बनाई थी। अब उनकी योजना बुंदेलखंड के सात जिलों की सभी 19 सीटों पर उम्मीदवार खड़े करने की है।",
+    "सुलखान सिंह का सबसे बड़ा मुद्दा अलग बुंदेलखंड राज्य है। उनकी मांग है कि यूपी के बांदा, चित्रकूट, हमीरपुर, महोबा, झांसी, ललितपुर और जालौन के साथ मध्य प्रदेश के बुंदेलखंड वाले जिलों को मिलाकर नया राज्य बनाया जाए। उन्होंने कहा है कि नए साल में बांदा से प्रचार शुरू होगा और वह गांव-गांव जाकर लोगों से मिलेंगे।",
+    "पार्टी का चुनाव आयोग में पंजीकरण और चुनाव चिह्न मिलना अभी बाकी है। अगर यह काम समय पर पूरा नहीं हुआ तो पार्टी के लोग निर्दलीय के रूप में भी चुनाव लड़ सकते हैं। सुलखान सिंह ने आगे चलकर 2028 में मध्य प्रदेश विधानसभा और 2029 में लोकसभा चुनाव में भी उम्मीदवार उतारने की बात कही है।",
+    "सुलखान सिंह का जन्म 1957 में बांदा जिले के जौहरपुर गांव में हुआ था। वह 1980 में भारतीय पुलिस सेवा में आए और 2017 में योगी आदित्यनाथ की सरकार बनने के बाद प्रदेश के डीजीपी बने। बुंदेलखंड की 19 सीटों पर 2017 में भाजपा ने सभी सीटें जीती थीं। 2022 में भाजपा और उसके सहयोगी अपना दल (एस) को 16 और सपा को तीन सीटें मिली थीं। ऐसे में नई पार्टी के लिए मुकाबला आसान नहीं माना जा रहा।"
+   ]
+  },
+  "en": {
+   "headline": "Former UP DGP Sulkhan Singh to contest 2027 election from Tindwari in Banda",
+   "summary": "His party plans to field candidates in all 19 Bundelkhand seats with a separate state as its main demand.",
+   "body": [
+    "Former Uttar Pradesh police chief Sulkhan Singh has announced that he will contest the 2027 Assembly election from the Tindwari seat in Banda district. He set up the Bundelkhand Loktantrik Party in 2023 and now plans to field candidates in all 19 constituencies spread over the seven districts of Bundelkhand in the state.",
+    "His central demand is a separate Bundelkhand state. He wants it to be formed by joining Banda, Chitrakoot, Hamirpur, Mahoba, Jhansi, Lalitpur and Jalaun with the Bundelkhand districts of neighbouring Madhya Pradesh. He has said that his campaign will begin from Banda in the new year and that he will go from village to village to meet voters.",
+    "The party is still waiting for its registration and election symbol from the Election Commission. If these do not come through in time, its members may contest as independents. Singh has also spoken of putting up candidates in the Madhya Pradesh Assembly election in 2028 and the Lok Sabha election in 2029.",
+    "Born in 1957 in Jauharpur village in Banda district, Singh joined the Indian Police Service in 1980. He became director general of police in 2017 after the Yogi Adityanath government took office. The BJP won all 19 Bundelkhand seats that year. In 2022 the BJP and its ally Apna Dal (S) took 16 of them, while the Samajwadi Party won three, which shows how strong the established parties are in the region that the new party hopes to enter."
+   ]
+  },
+  "district": "Banda",
+  "division": "Chitrakoot",
+  "category": "Politics",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Royal Bulletin: Sulkhan Singh",
+    "url": "https://royalbulletin.in/uttar-pradesh/former-up-dgp-sulkhan-singh-enters-politics-to-contest-assembly-elections-from-tindwari-seat/article-272229"
+   },
+   {
+    "name": "Aaj Tak: Sulkhan Singh Tindwari",
+    "url": "https://www.aajtak.in/elections/assembly-chunav/story/up-dgp-sulkhan-singh-to-contest-2027-election-from-tindwari-bundelkhand-19-seats-up-assembly-ntcpkb-dskc-2727366-2026-12-21"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.497Z",
+  "id": "former-up-dgp-sulkhan-singh-to-contest-2027-election-fcbecd",
+  "photo": {
+   "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b28db347ee26-ex-dgp-sulkhan-singh-up-2027-election-contest-215427195-16x9.jpg",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "हापुड़ में कल पीएम मोदी, चौधरी चरण सिंह की 125वीं जयंती पर जनसभा",
+   "summary": "प्रधानमंत्री के पहले नूरपुर गांव जाकर पूर्व प्रधानमंत्री को श्रद्धांजलि देने का कार्यक्रम है।",
+   "body": [
+    "प्रधानमंत्री नरेंद्र मोदी बुधवार 23 दिसंबर को हापुड़ आ रहे हैं। मौका पूर्व प्रधानमंत्री चौधरी चरण सिंह की 125वीं जयंती का है। कार्यक्रम के मुताबिक प्रधानमंत्री पहले चरण सिंह के पैतृक गांव नूरपुर जाएंगे और उन्हें श्रद्धांजलि देंगे। इसके बाद हापुड़ में बड़ी जनसभा होगी। यह उनका लगातार दूसरे दिन उत्तर प्रदेश का दौरा होगा, क्योंकि मंगलवार को वह वाराणसी में हैं।",
+    "इस कार्यक्रम का न्योता चरण सिंह के पोते और केंद्रीय मंत्री जयंत चौधरी ने दिया है। मंच पर मुख्यमंत्री योगी आदित्यनाथ के भी रहने की उम्मीद है। जनसभा के लिए हापुड़ का आनंद विहार मैदान तैयार किया गया है। आयोजकों को करीब एक लाख लोगों के आने की उम्मीद है। आसपास के जिलों के साथ राजस्थान से भी किसानों के बसों से आने की तैयारी है।",
+    "तैयारियों के तहत बड़ा मंच, एलईडी स्क्रीन, हेलिपैड और अलग-अलग रास्तों पर पार्किंग का इंतजाम किया गया है। मेहमानों के लिए अलग ब्लॉक बनाए गए हैं। महिलाओं और पुरुषों के लिए अस्थायी शौचालय भी लगाए गए हैं। कोहरे के मौसम को देखते हुए आने वाले लोगों को घर से समय लेकर निकलना चाहिए।",
+    "चौधरी चरण सिंह को किसानों का बड़ा नेता माना जाता है। केंद्र सरकार ने उन्हें 2024 में मरणोपरांत भारत रत्न दिया था। पश्चिमी यूपी में उनकी विरासत का असर आज भी है। राष्ट्रीय लोकदल इस रैली को किसानों के सम्मान से जोड़ रहा है, जबकि 2027 के चुनाव से पहले इसे पश्चिमी यूपी में एनडीए के शक्ति प्रदर्शन के तौर पर भी देखा जा रहा है।"
+   ]
+  },
+  "en": {
+   "headline": "PM Modi in Hapur tomorrow for rally on Charan Singh's 125th birth anniversary",
+   "summary": "He is scheduled to pay tribute at the former prime minister's ancestral village of Noorpur before a public meeting.",
+   "body": [
+    "Prime Minister Narendra Modi will be in Hapur on Wednesday, December 23, to mark the 125th birth anniversary of former prime minister Chaudhary Charan Singh. According to the programme, he will first go to Noorpur, Charan Singh's ancestral village, to pay tribute, and will then address a large public meeting in Hapur. It will be his second straight day in Uttar Pradesh, as he is in Varanasi on Tuesday.",
+    "The invitation came from Union minister Jayant Chaudhary, who is Charan Singh's grandson. Chief Minister Yogi Adityanath is also expected on the stage. The Anand Vihar ground in Hapur has been prepared for the meeting, and organisers expect about one lakh people. Apart from nearby districts, farmers from Rajasthan are also due to travel to the event by bus.",
+    "Preparations include a large stage, an LED screen, helipads and parking areas on different approach roads. Separate blocks have been set up for guests, along with temporary toilets for men and women. With dense fog forecast for the region, those attending would do well to leave home with time to spare.",
+    "Charan Singh is remembered as one of the country's most important farmers' leaders. The Centre awarded him the Bharat Ratna posthumously in 2024, and his legacy still carries weight in western Uttar Pradesh. The Rashtriya Lok Dal is presenting the rally as a tribute to farmers. Coming before the 2027 Assembly election, it is also being seen as a show of strength by the NDA in the western part of the state."
+   ]
+  },
+  "district": "Hapur",
+  "division": "Meerut",
+  "category": "Politics",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "ThePrint Hindi/Bhasha: Modi and Shah visits",
+    "url": "https://hindi.theprint.in/india/bjp-to-step-up-election-preparations-in-uttar-pradesh-modi-and-shah-to-visit-this-week/1098635/"
+   },
+   {
+    "name": "Pratahkal: Hapur rally preparations",
+    "url": "https://www.pratahkal.com/uttar-pradesh/pm-modi-hapur-rally-preparations-charan-singh-birth-anniversary-1660634"
+   },
+   {
+    "name": "ETV Bharat: KC Tyagi on Hapur rally",
+    "url": "https://www.etvbharat.com/hi/state/bulandshahr-kc-tyagi-announces-pm-modi-and-cm-yogi-rally-in-hapur-on-chaudhary-charan-singh-birth-anniversary-ups26120807577"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.496Z",
+  "id": "pm-modi-in-hapur-tomorrow-for-rally-on-charan-287cce",
+  "photo": {
+   "url": "https://assets.pratahkal.com/h-upload/2026/12/14/2333773-whatsapp-image-2026-12-14-at-120325-pm.jpg",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "भाजपा की जन आशीर्वाद यात्रा 25 दिसंबर से, अयोध्या-काशी-मथुरा से होगी शुरुआत",
+   "summary": "26 दिसंबर को सहारनपुर, गोरखपुर और झांसी से भी यात्राएं निकलेंगी, समापन लखनऊ में होगा।",
+   "body": [
+    "भारतीय जनता पार्टी 2027 के विधानसभा चुनाव से पहले पूरे उत्तर प्रदेश में जन आशीर्वाद यात्रा निकालने जा रही है। इसकी शुरुआत 25 दिसंबर को पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की जयंती पर होगी। पार्टी के प्रदेश अध्यक्ष पंकज चौधरी ने इसका कार्यक्रम बताया है। पहले दिन अयोध्या, काशी और मथुरा से एक साथ यात्राएं रवाना होंगी।",
+    "अगले दिन यानी 26 दिसंबर को सहारनपुर, गोरखपुर और झांसी से भी यात्राएं शुरू होंगी। इस तरह पार्टी के सभी छह संगठनात्मक क्षेत्र इसमें शामिल हो जाएंगे। पार्टी का कहना है कि यात्रा प्रदेश की सभी 403 विधानसभा सीटों से होकर गुजरेगी। कार्यकर्ता लोगों को केंद्र और राज्य सरकार की योजनाओं के बारे में बताएंगे और नुक्कड़ सभाएं, जनसभाएं व रोड शो करेंगे।",
+    "गृह मंत्री अमित शाह के 25 दिसंबर को अयोध्या से यात्रा को रवाना करने का कार्यक्रम है। वह इससे पहले 23 दिसंबर को भी अयोध्या आएंगे। समापन लखनऊ में होगा, लेकिन तारीख को लेकर अलग-अलग जानकारी है। कुछ खबरों में 7 जनवरी और कुछ में 12 जनवरी बताई गई है। समापन पर प्रधानमंत्री नरेंद्र मोदी की बड़ी रैली कराने की भी तैयारी है, जिस पर पक्की मुहर अभी बाकी है।",
+    "भाजपा 2017 और 2022 का चुनाव जीत चुकी है और तीसरी बार सरकार बनाने की कोशिश में है। पार्टी उन सीटों पर खास जोर देना चाहती है जहां पिछले चुनावों में उसका प्रदर्शन कमजोर रहा। दूसरी ओर सपा और कांग्रेस भी सीटों के बंटवारे पर बातचीत कर रही हैं और विपक्ष का दावा है कि लोग मौजूदा सरकार से खुश नहीं हैं।"
+   ]
+  },
+  "en": {
+   "headline": "BJP's Jan Ashirwad Yatra to start on December 25 from Ayodhya, Kashi and Mathura",
+   "summary": "Yatras will also set out from Saharanpur, Gorakhpur and Jhansi on December 26, with the finale planned in Lucknow.",
+   "body": [
+    "The Bharatiya Janata Party will take out a statewide Jan Ashirwad Yatra in Uttar Pradesh ahead of the 2027 Assembly election. It begins on December 25, the birth anniversary of former prime minister Atal Bihari Vajpayee. State party president Pankaj Chaudhary has announced the programme. On the first day yatras will set out together from Ayodhya, Kashi and Mathura.",
+    "On December 26 more yatras will start from Saharanpur, Gorakhpur and Jhansi, bringing in all six of the party's organisational regions. The party says the campaign will pass through all 403 Assembly constituencies. Workers will tell people about the schemes of the central and state governments and hold street-corner meetings, public rallies and roadshows.",
+    "Home Minister Amit Shah is scheduled to flag off the yatra from Ayodhya on December 25, two days after another visit to the temple town. The campaign will end in Lucknow, though reports differ on the date, with some giving January 7 and others January 12. A large rally by Prime Minister Narendra Modi is being planned for the close but has not been officially confirmed.",
+    "The BJP won the 2017 and 2022 state elections and is seeking a third straight term. It wants to focus on seats where it did poorly in the past. The Samajwadi Party and the Congress, meanwhile, are in talks over sharing seats, and opposition leaders claim that voters are unhappy with the present government."
+   ]
+  },
+  "district": "Uttar Pradesh",
+  "division": "State",
+  "category": "Politics",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "Aaj Tak: Jan Ashirwad Yatra",
+    "url": "https://www.aajtak.in/elections/assembly-chunav/story/up-bjp-jan-ashirwad-yatra-ayodhya-kashi-mathura-25-december-mission-2027-ntcpkb-rpti-2727550-2026-12-21"
+   },
+   {
+    "name": "News Nation: yatra 403 seats",
+    "url": "https://www.newsnationtv.com/states/uttar-pradesh/bjp-will-launch-jan-ashirvad-yatra-ahead-up-assembly-polls-2027-12933330"
+   },
+   {
+    "name": "ThePrint Hindi/Bhasha: Modi Shah visits",
+    "url": "https://hindi.theprint.in/india/bjp-to-step-up-election-preparations-in-uttar-pradesh-modi-and-shah-to-visit-this-week/1098635/"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.495Z",
+  "id": "bjp-s-jan-ashirwad-yatra-to-start-on-december-eb3f8b",
+  "photo": {
+   "url": "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b290e80f23e7-cm-yogi-adityanath-and-up-bjp-president-pankaj-chaudhary-213319928-16x9.jpg",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "सपा-कांग्रेस में सीटों पर दूसरे दिन भी बैठक, अखिलेश और प्रियंका शामिल",
+   "summary": "सूत्रों के मुताबिक सपा 50 से 55 सीटें देने को तैयार हो सकती है, अंतिम समझौते का एलान अभी नहीं हुआ है।",
+   "body": [
+    "उत्तर प्रदेश विधानसभा चुनाव 2027 के लिए समाजवादी पार्टी और कांग्रेस के बीच सीटों के बंटवारे पर मंगलवार को फिर बातचीत शुरू हुई। दिल्ली में हो रही इस बैठक में सपा अध्यक्ष अखिलेश यादव, कांग्रेस महासचिव प्रियंका गांधी वाड्रा और केसी वेणुगोपाल शामिल हुए। एक दिन पहले सोमवार को भी दोनों दलों के बड़े नेता संसद परिसर में मिले थे।",
+    "सूत्रों के हवाले से आई खबरों के अनुसार सपा अब कांग्रेस को 50 से 55 सीटें देने की पेशकश कर सकती है। कांग्रेस ने शुरू में 181 सीटें मांगी थीं और फिर धीरे-धीरे अपनी मांग कम की। दोनों दलों ने अभी किसी संख्या पर आधिकारिक मुहर नहीं लगाई है। सपा सांसद रामगोपाल यादव ने कहा कि उनकी पार्टी की ओर से 26 सीटों की बात रखी गई थी और आखिरी फैसला अखिलेश यादव व पार्टी नेतृत्व करेगा।",
+    "पेच इस बात पर है कि बंटवारे का आधार क्या हो। कांग्रेस 2024 के लोकसभा चुनाव के नतीजों को आधार बनाना चाहती है, जबकि सपा 2022 के विधानसभा नतीजों पर जोर दे रही है। 2022 में सपा को 111 और कांग्रेस को दो सीटें मिली थीं, जबकि भाजपा ने 255 सीटें जीती थीं।",
+    "सोमवार की बैठक के बाद अखिलेश ने बातचीत को सकारात्मक बताया था। सूत्रों का कहना है कि उन्होंने कांग्रेस से उन सीटों की सूची मांगी है जहां उसके पास जीतने लायक उम्मीदवार हैं। समझौता पक्का हुआ या नहीं, इस सवाल पर अखिलेश ने मंगलवार को कहा कि सब कुछ फाइल में बंद है। कांग्रेस सांसद इमरान मसूद ने कहा कि पार्टी का हित सबसे पहले है।"
+   ]
+  },
+  "en": {
+   "headline": "SP and Congress hold second day of seat talks with Akhilesh and Priyanka",
+   "summary": "Sources say the SP may offer 50 to 55 seats, but no final deal for the 2027 Assembly election has been announced.",
+   "body": [
+    "The Samajwadi Party and the Congress resumed talks on Tuesday on sharing seats for the 2027 Uttar Pradesh Assembly election. SP president Akhilesh Yadav, Congress general secretary Priyanka Gandhi Vadra and Congress leader K C Venugopal are taking part in the meeting in Delhi. Senior leaders of the two parties had also met in the Parliament complex on Monday.",
+    "Reports quoting sources say the SP could now offer the Congress 50 to 55 seats. The Congress had begun by asking for 181 and has since lowered its demand in stages. Neither party has officially confirmed any figure. SP MP Ram Gopal Yadav said his party had put forward 26 seats and that the final decision rests with Akhilesh Yadav and the leadership.",
+    "The main disagreement is over the basis for dividing seats. The Congress wants the results of the 2024 Lok Sabha election to be used, while the SP prefers the 2022 Assembly results. In 2022 the SP won 111 seats and the Congress two, while the BJP won 255.",
+    "After Monday's meeting Akhilesh had described the talks as positive. According to sources, he asked the Congress for a list of seats where it has candidates capable of winning. Asked on Tuesday whether the deal was final, he said everything was closed in the file. Congress MP Imran Masood said the party's interest came first and declined to comment on how the talks were going. An agreement would settle which party contests where in the state's 403 constituencies and allow both to begin naming candidates."
+   ]
+  },
+  "district": "Uttar Pradesh",
+  "division": "State",
+  "category": "Politics",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "The News Mill: Priyanka joins talks",
+    "url": "https://thenewsmill.com/2026/12/priyanka-gandhi-joins-up-seat-sharing-talks-with-akhilesh-yadav/"
+   },
+   {
+    "name": "Aaj Tak: Akhilesh Priyanka meeting",
+    "url": "https://www.aajtak.in/elections/assembly-chunav/story/sp-congress-meeting-akhilesh-priyanka-seat-sharing-up-ntc-amkr-rpti-2727713-2026-12-22"
+   },
+   {
+    "name": "The Reader: 50-55 seats",
+    "url": "https://thereader.ai/news/politics/up-politics-akhilesh-yadav-may-offer-congress-50-55-seats-in-crucial-seat-sharing-meeting-today-6b2a0aec9140c0259856e109"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.494Z",
+  "id": "sp-and-congress-hold-second-day-of-seat-talks-2fecc6",
+  "photo": {
+   "url": "https://thenewsmill.com/tnm-og/639437.jpg",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "ग्रेटर नोएडा के ईकोटेक-12 में प्रिंटिंग प्रेस में भीषण आग, आठ दमकल पहुंचीं",
+   "summary": "कर्मचारियों को समय रहते बाहर निकाल लिया गया, शॉर्ट सर्किट से आग लगने का शक है।",
+   "body": [
+    "ग्रेटर नोएडा के ईकोटेक-12 औद्योगिक इलाके में मंगलवार सुबह एक प्रिंटिंग प्रेस कंपनी में आग लग गई। यह इलाका बिसरख थाना क्षेत्र में आता है। पहले इमारत से हल्का धुआं उठता दिखा, लेकिन कुछ ही मिनटों में लपटें तेज हो गईं और कंपनी का बड़ा हिस्सा आग की चपेट में आ गया। काला धुआं दूर-दूर से दिखाई दे रहा था।",
+    "खबर मिलते ही पुलिस और दमकल की टीमें पहुंचीं। आग बुझाने के लिए आठ दमकल गाड़ियां लगाई गईं। दमकल कर्मियों के सामने आग पर काबू पाने के साथ यह चुनौती भी थी कि लपटें पास की दूसरी फैक्टरियों तक न पहुंचें।",
+    "शुरुआती जानकारी के मुताबिक उस समय कंपनी में मौजूद कर्मचारियों को सुरक्षित बाहर निकाल लिया गया। किसी के अंदर फंसे होने या घायल होने की खबर नहीं है।",
+    "पहली नजर में आग की वजह शॉर्ट सर्किट मानी जा रही है, लेकिन अधिकारियों ने अभी इसकी पुष्टि नहीं की है। असली कारण जांच के बाद ही पता चलेगा। लाखों रुपये के नुकसान की आशंका जताई गई है, हालांकि इसका सही हिसाब आग पूरी तरह बुझने के बाद लगाया जाएगा। प्रिंटिंग प्रेस में कागज और स्याही जैसी चीजें बड़ी मात्रा में रहती हैं, जिनसे आग तेजी से फैलती है। ऐसे कारखानों में बिजली के तारों की समय-समय पर जांच और आग बुझाने के उपकरण तैयार रखना बहुत जरूरी है।"
+   ]
+  },
+  "en": {
+   "headline": "Major fire at printing press in Greater Noida's Ecotech-12, eight fire engines sent",
+   "summary": "Workers were brought out safely, and a short circuit is suspected though not confirmed.",
+   "body": [
+    "A major fire broke out on Tuesday morning at a printing press company in the Ecotech-12 industrial area of Greater Noida, which falls under the Bisrakh police station. Smoke was first seen rising slowly from the building, but within minutes the flames had grown and taken hold of a large part of the unit. Thick black smoke could be seen from far away.",
+    "Police and fire service teams rushed to the site after being alerted, and eight fire engines were deployed. Apart from fighting the blaze itself, firefighters had to stop the flames from reaching the other factories located close by.",
+    "According to initial information, the employees who were inside at the time were moved out safely. There were no reports of anyone being trapped or injured.",
+    "A short circuit is suspected to have started the fire, but officials have not confirmed this and say the actual cause will be known only after an investigation. The loss is feared to run into lakhs of rupees. A proper assessment will be made once the fire has been completely put out and the building is safe to enter. Printing units store large amounts of paper, ink and other material that burns easily, which allows a fire to spread very quickly. Regular checks of electrical wiring and working fire-fighting equipment are therefore especially important in such factories, not only for the unit itself but also for the neighbouring ones in crowded industrial areas."
+   ]
+  },
+  "district": "Gautam Buddh Nagar",
+  "division": "Meerut",
+  "category": "Accident",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Amar Ujala: printing press fire",
+    "url": "https://www.amarujala.com/delhi-ncr/noida/major-fire-at-printing-press-company-located-in-ecotech-12-within-bisrakh-police-station-2026-12-22"
+   },
+   {
+    "name": "Patrika: printing press fire",
+    "url": "https://www.patrika.com/greater-noida-news/greater-noida-printing-press-fire-ecotech-12-eight-fire-engines-21275237"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.493Z",
+  "id": "major-fire-at-printing-press-in-greater-noida-s-c17ad1",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/22/parataga-parasa-ma-lga-aaga_5bd9df1107d25240fc0491af9cec8a69.png?w=1200&dpr=1.0",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "ग्रेटर नोएडा के दादरी बाईपास पर कोहरे में आपस में भिड़े कई वाहन",
+   "summary": "रोडवेज बस समेत छह से ज्यादा गाड़ियां टकराईं, प्रदेश के 66 जिलों में घने कोहरे की चेतावनी है।",
+   "body": [
+    "ग्रेटर नोएडा के दादरी बाईपास पर मंगलवार सुबह घने कोहरे की वजह से एक के बाद एक कई गाड़ियां टकरा गईं। छह से ज्यादा वाहन इसकी चपेट में आए, जिनमें एक रोडवेज बस भी थी। आगे कुछ साफ नजर नहीं आ रहा था, इसलिए पीछे से आ रहे चालक समय पर ब्रेक नहीं लगा सके। कई गाड़ियों को काफी नुकसान पहुंचा।",
+    "घायलों को लेकर अलग-अलग जानकारी मिली है। कुछ खबरों में कई लोगों के घायल होने और अस्पताल भेजे जाने की बात कही गई है, जबकि स्थानीय पुलिस का कहना है कि किसी को चोट नहीं आई और सभी चालक सुरक्षित निकल आए। हादसे के बाद बाईपास पर दोनों तरफ गाड़ियों की लंबी कतार लग गई।",
+    "दादरी पुलिस ने क्रेन मंगाकर टूटी गाड़ियां हटवाईं और आवाजाही शुरू कराई। पुलिस ने लोगों से कहा है कि कोहरे में रफ्तार कम रखें, फॉग लाइट जलाएं, बेवजह आगे निकलने की कोशिश न करें और बहुत कम दिखे तो सुरक्षित जगह पर रुक जाएं। राष्ट्रीय राजमार्ग प्राधिकरण ने ऐसे समय 30 किलोमीटर प्रति घंटे से ज्यादा तेज न चलने की सलाह दी है।",
+    "मौसम विभाग ने मंगलवार को प्रदेश के 66 जिलों में घने कोहरे की चेतावनी दी। इनमें नोएडा, मेरठ, बरेली और गोरखपुर समेत 37 जिलों के लिए ऑरेंज अलर्ट है। विभाग के मुताबिक 24-25 दिसंबर तक कोहरे से खास राहत की उम्मीद नहीं है। 25 दिसंबर को पश्चिमी यूपी में और 26 दिसंबर को पूर्वी यूपी के कुछ हिस्सों में भी बारिश हो सकती है।"
+   ]
+  },
+  "en": {
+   "headline": "Vehicles pile up in dense fog on Greater Noida's Dadri bypass",
+   "summary": "More than six vehicles including a roadways bus collided, as a dense fog warning covered 66 districts of the state.",
+   "body": [
+    "Several vehicles ran into one another on the Dadri bypass in Greater Noida on Tuesday morning as dense fog cut visibility. More than six vehicles were involved, among them a roadways bus. Drivers could not see the traffic ahead in time to brake, and one collision led to the next. A number of the vehicles were badly damaged.",
+    "Accounts of injuries differ. Some reports said several people were hurt and taken to hospital, while local police said nobody was injured and that all the drivers got out safely. Long queues built up in both directions after the pile-up.",
+    "Dadri police brought in a crane to clear the wrecks and get traffic moving. They have asked motorists to drive slowly in fog, use fog lights, avoid needless overtaking and pull over at a safe place when visibility drops sharply. The National Highways Authority of India has advised drivers to stay within 30 km per hour in such conditions.",
+    "The weather office issued a dense fog warning for 66 districts on Tuesday, with an orange alert for 37 of them, including Noida, Meerut, Bareilly and Gorakhpur. It does not expect much relief from the fog until around December 24 or 25. Rain is possible in parts of western Uttar Pradesh on December 25 and in some eastern areas as well on December 26, as a new western disturbance is expected to become active from the night of December 23."
+   ]
+  },
+  "district": "Gautam Buddh Nagar",
+  "division": "Meerut",
+  "category": "Weather",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "Amar Ujala: Dadri bypass",
+    "url": "https://www.amarujala.com/delhi-ncr/noida/severe-road-accident-occurred-this-morning-on-dadri-bypass-in-greater-noida-2026-12-22"
+   },
+   {
+    "name": "NewsBytes: Dadri pile-up",
+    "url": "https://www.newsbytesapp.com/news/india/heavy-fog-triggers-multi-vehicle-pile-up-on-greater-noidas-dadri-bypass/tldr"
+   },
+   {
+    "name": "The Printlines: UP weather",
+    "url": "https://www.theprintlines.com/weatherupdate/up-weather-update-today-imd-issued-alerts-dense-fog-in-many-districts-up-me-aaj-ka-mausam-till-25th-december-532079"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.492Z",
+  "id": "vehicles-pile-up-in-dense-fog-on-greater-noida-dbd9a4",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/22/thathara-biipasa-para-hathasa_a4eccb3bea0309a4856ba6b26d911cb2.jpeg?w=1200&dpr=1.0",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "मथुरा में हाईवे पर बिनौले से लदा ट्रक पलटा, ऑटो और ई-रिक्शा दबे",
+   "summary": "मंडी समिति चौकी के सामने हुए हादसे में तीन-चार लोग घायल, गुस्साए लोगों ने कुछ देर सड़क जाम की।",
+   "body": [
+    "आगरा-दिल्ली राष्ट्रीय राजमार्ग पर मथुरा में मंगलवार सुबह बिनौले से लदा एक बड़ा ट्रक बेकाबू होकर पलट गया। हादसा मंडी समिति पुलिस चौकी और सब्जी मंडी गेट के सामने हुआ। ट्रक की चपेट में सवारी वाला ऑटो और एक ई-रिक्शा आ गए। सड़क किनारे लगे सब्जी के ठेले भी इसकी मार से नहीं बचे।",
+    "बताया गया कि ट्रक तेज रफ्तार में था और सड़क के किनारे की रेलिंग तोड़ता हुआ पलटा। आवाज सुनकर आसपास के लोग दौड़े और गाड़ियों में फंसे लोगों को निकालने में जुट गए। पुलिस और एंबुलेंस को भी खबर दी गई। घायलों को अस्पताल ले जाया गया।",
+    "अस्पताल के अपर मुख्य चिकित्सा अधीक्षक डॉ. भूदेव ने बताया कि तीन से चार लोग भर्ती कराए गए हैं और सभी की हालत स्थिर है। किसी की मौत नहीं हुई है। इससे पहले शुरुआती खबरों में कई लोगों के गंभीर रूप से घायल होने की बात कही गई थी।",
+    "हादसे से नाराज लोगों ने कुछ देर के लिए सड़क जाम कर दी। नगर पुलिस अधीक्षक पुलिस बल के साथ पहुंचे और लोगों को समझाकर रास्ता खुलवाया। यातायात पुलिस अधीक्षक राजेश तिवारी ने भी मौके का जायजा लिया। ट्रक चालक मौके से भाग गया और उसकी तलाश की जा रही है। पुलिस हादसे की वजह की जांच कर रही है। ट्रक में तय सीमा से ज्यादा माल होने की बात भी सामने आई है।"
+   ]
+  },
+  "en": {
+   "headline": "Truck loaded with cottonseed overturns on Mathura highway, hits auto and e-rickshaw",
+   "summary": "Three to four people were admitted to hospital after the crash near the Mandi Samiti police post, and angry residents briefly blocked the road.",
+   "body": [
+    "A large truck carrying cottonseed went out of control and overturned on the Agra-Delhi national highway in Mathura on Tuesday morning. The accident happened in front of the Mandi Samiti police post, near the gate of the vegetable market. A passenger auto and an e-rickshaw were caught in its path, and vegetable carts standing by the road were also hit.",
+    "The truck is reported to have been moving fast and broke through the roadside railing before it toppled. Bystanders ran to pull out those trapped in the smaller vehicles and alerted the police and ambulance services. The injured were then taken to hospital.",
+    "Dr Bhudev, the hospital's additional chief medical superintendent, said three to four people had been admitted and that all of them were in a stable condition. No one was killed, he said. Early reports had spoken of several people being seriously hurt.",
+    "Angry residents blocked the road for a while after the crash, causing a traffic jam. The city superintendent of police arrived with a team, spoke to the crowd and had the road reopened. Traffic SP Rajesh Tiwari also inspected the site. The truck driver fled and police are searching for him. They are examining what caused the accident and have begun removing the damaged vehicles. The truck is also reported to have been overloaded, which has renewed questions about heavy vehicles on this busy stretch of highway."
+   ]
+  },
+  "district": "Mathura",
+  "division": "Agra",
+  "category": "Accident",
+  "importance": 3,
+  "sources": [
+   {
+    "name": "Navbharat Live: Mathura truck",
+    "url": "https://navbharatlive.com/uttar-pradesh/mathura/truck-accident-agra-delhi-highway-tempo-e-rickshaw-mathura"
+   },
+   {
+    "name": "Newstrack: Mathura 18-wheeler",
+    "url": "https://newstrack.com/uttar-pradesh/mathura/mathura-18-wheeler-truck-accident-mandi-police-chowki-three-injured-656912"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.491Z",
+  "id": "truck-loaded-with-cottonseed-overturns-on-mathura-highway-hits-499b51",
+  "photo": {
+   "url": "https://media.assettype.com/navbharatlive%2F2026-12-22%2Ff0budt9y%2FTruck-Accident.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "रायबरेली में पुलिया से टकराई कार, इलाज को निकले माता-पिता और बेटे की मौत",
+   "summary": "प्रयागराज के झूंसी का परिवार लखनऊ जा रहा था, ऊंचाहार के पास कार बेकाबू हो गई।",
+   "body": [
+    "लखनऊ-प्रयागराज राष्ट्रीय राजमार्ग पर रायबरेली के ऊंचाहार थाना क्षेत्र में मंगलवार सुबह एक कार सड़क किनारे बनी पुलिया से टकरा गई। हादसे में एक ही परिवार के तीन लोगों की जान चली गई। मरने वालों में राम कृपाल, उनकी पत्नी कमलेश और बेटा शुभम शामिल हैं। कार चला रहा युवक भी घायल है और उसे अस्पताल में भर्ती कराया गया है।",
+    "परिवार प्रयागराज के झूंसी इलाके के त्रिवेणीपुरम का रहने वाला था। बताया गया कि कमलेश की तबीयत ठीक नहीं थी और उन्हें इलाज के लिए लखनऊ ले जाया जा रहा था। सभी लोग वैगनआर कार से निकले थे। अरखा गांव के पास लल्लई का पुरवा के नजदीक कार बेकाबू हुई और सीधे पुलिया में जा भिड़ी।",
+    "टक्कर के बाद कार बुरी तरह टूट गई। मौके पर पहुंची पुलिस ने घायल चालक को अस्पताल भेजा और तीनों शव पोस्टमार्टम के लिए भिजवाए। शुरुआती जानकारी में कार की रफ्तार तेज होने की बात सामने आई है। पुलिस का कहना है कि हादसे की सही वजह का पता लगाया जा रहा है।",
+    "मंगलवार की सुबह प्रदेश के बड़े हिस्से में घना कोहरा था और कई जिलों से सड़क हादसों की खबर आई। अधिकारियों ने वाहन चालकों से कहा है कि कम दिखाई देने पर रफ्तार घटाएं, क्योंकि जरा सी लापरवाही भी जानलेवा हो सकती है। लखनऊ-प्रयागराज मार्ग पर इलाज और काम के लिए रोज बड़ी संख्या में लोग आते-जाते हैं, इसलिए यहां खास सावधानी की जरूरत है।"
+   ]
+  },
+  "en": {
+   "headline": "Couple and son die as car hits culvert in Raebareli on way to hospital",
+   "summary": "The family from Jhunsi in Prayagraj was travelling to Lucknow for the mother's treatment when the car went out of control near Unchahar.",
+   "body": [
+    "Three members of a family were killed on Tuesday morning when their car struck a roadside culvert on the Lucknow-Prayagraj national highway in Raebareli district. The dead are Ram Kripal, his wife Kamlesh and their son Shubham. The young man driving the car was injured and has been admitted to hospital. The crash took place in the Unchahar police station area.",
+    "The family lived in Trivenipuram in the Jhunsi area of Prayagraj. They had set out for Lucknow in a WagonR so that Kamlesh could receive medical treatment there. Near Arkha village the driver lost control and the car went straight into the culvert at the edge of the road.",
+    "The vehicle was badly damaged in the collision. Police reached the spot, moved the injured driver to hospital and sent the three bodies for post-mortem examination. Early accounts say the car was moving at high speed. Police said they were still looking into exactly what caused the driver to lose control.",
+    "Much of the state woke up to dense fog on Tuesday, and road accidents were reported from several districts. Officials have asked motorists to slow down whenever visibility is poor, warning that even a brief lapse can be fatal in such conditions. The Lucknow-Prayagraj highway carries a large number of people every day who travel to the state capital for treatment, work and official business, and it calls for extra care during the winter months."
+   ]
+  },
+  "district": "Raebareli",
+  "division": "Lucknow",
+  "category": "Accident",
+  "importance": 4,
+  "sources": [
+   {
+    "name": "Amar Ujala: Raebareli accident",
+    "url": "https://www.amarujala.com/uttar-pradesh/raebareli/tragic-accident-in-raebareli-parents-and-son-died-car-driver-injured-2026-12-22"
+   },
+   {
+    "name": "Khas Khabar/IANS: Raebareli",
+    "url": "https://www.khaskhabar.com/local/uttar-pradesh/rae-bareli-news/news-uttar-pradesh-high-speed-car-crashes-into-a-bridge-in-raebareli-three-members-of-the-same-family-killed-news-hindi-1-869770-KKN.html"
+   },
+   {
+    "name": "The Printlines: Raebareli",
+    "url": "https://www.theprintlines.com/crime-news/accident-in-raebareli-out-of-control-car-hits-a-culvert-husband-wife-and-son-killed-driver-injured-532114"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.490Z",
+  "id": "couple-and-son-die-as-car-hits-culvert-in-38a685",
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/22/hathasa-ma-kashhatagarasata-kara_48acccb47424e72d6989e12f39a5d325.jpeg?w=1200&dpr=1.0",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "उन्नाव में एक्सप्रेसवे पर कोहरे में टैंकर से भिड़ी एसयूवी, तीन की मौत",
+   "summary": "खराब खड़े टैंकर से टकराने के बाद पीछे से आई बस ने भी गाड़ी को टक्कर मारी, चौथा साथी लखनऊ ट्रॉमा सेंटर भेजा गया।",
+   "body": [
+    "आगरा-लखनऊ एक्सप्रेसवे पर उन्नाव के औरास थाना क्षेत्र में मंगलवार तड़के घने कोहरे के बीच बड़ा हादसा हो गया। लखनऊ की ओर जा रही एक एसयूवी सड़क पर खराब खड़े टैंकर में पीछे से जा घुसी। इसके कुछ ही देर बाद पीछे से आ रही एक बस ने एसयूवी को टक्कर मार दी। गाड़ी में सवार चार लोगों में से तीन की मौत हो गई।",
+    "पुलिस के मुताबिक मरने वालों में कानपुर के कशिश गोयल और दिल्ली के नितिन मेहता व मयंक गिरि हैं। कन्नौज के प्रशांत सैनी गंभीर रूप से घायल हैं। उन्हें पहले सामुदायिक स्वास्थ्य केंद्र ले जाया गया, फिर लखनऊ के ट्रॉमा सेंटर भेजा गया। परिवार ने बताया कि चारों दोस्त थे, इत्र के कारोबार से जुड़े थे और एक बैठक के लिए लखनऊ जा रहे थे।",
+    "टक्कर इतनी जोरदार थी कि चारों लोग गाड़ी में ही फंस गए। औरास पुलिस और एक्सप्रेसवे का काम देखने वाली संस्था यूपीडा की टीम ने क्रेन की मदद से उन्हें बाहर निकाला। बस के यात्रियों को दूसरी बस से आगे भेजा गया। बाद में टूटी गाड़ियां हटाकर रास्ता खोल दिया गया। शव पोस्टमार्टम के लिए भेजे गए हैं।",
+    "शुरुआती जानकारी में पुलिस ने घने कोहरे को हादसे की एक वजह माना है। टैंकर बीच रास्ते में खराब हो गया था और उसका चालक मदद के लिए फोन करने उतरा था। मौसम विभाग ने अगले दो-तीन दिन भी प्रदेश में घने कोहरे की चेतावनी दी है। ऐसे में रात और सुबह के समय धीमी रफ्तार से चलना और आगे वाली गाड़ी से दूरी रखना जरूरी है।"
+   ]
+  },
+  "en": {
+   "headline": "Three killed as SUV hits stranded tanker in fog on expressway in Unnao",
+   "summary": "A bus then rammed the SUV from behind on the Agra-Lucknow Expressway; the fourth occupant is in a Lucknow trauma centre.",
+   "body": [
+    "Three men were killed and a fourth was critically injured early on Tuesday when their SUV ran into a broken-down tanker in dense fog on the Agra-Lucknow Expressway in Unnao district. Moments later a bus coming from behind hit the SUV as well. The crash took place in the Auras police station area as the group was heading towards Lucknow.",
+    "Police identified the dead as Kashish Goyal of Kanpur, and Nitin Mehta and Mayank Giri, both from Delhi. The injured man, Prashant Saini of Kannauj, was first taken to a community health centre and then referred to the trauma centre in Lucknow. According to the family, the four were friends in the perfume trade and were on their way to a business meeting.",
+    "The impact left all four trapped inside the vehicle. Auras police and staff of UPEIDA, the agency that runs the expressway, used a crane to separate the wrecks and pull them out. Bus passengers were moved to another bus, and traffic was restored after the damaged vehicles were cleared. The bodies have been sent for post-mortem examination.",
+    "Police said that, going by preliminary information, the fog may have contributed to the crash. The tanker had broken down on the carriageway, and its driver had stepped out to call for help when the SUV struck it. The weather office expects dense fog to continue over the state for the next two to three days, which makes low speed and a safe gap between vehicles essential at night and in the early morning."
+   ]
+  },
+  "district": "Unnao",
+  "division": "Lucknow",
+  "category": "Accident",
+  "importance": 5,
+  "sources": [
+   {
+    "name": "Tribune/PTI: 3 killed as car rams stationary tanker",
+    "url": "https://www.tribuneindia.com/news/uttar-pradesh/3-killed-as-car-rams-into-stationary-tanker-hit-by-bus-on-up-expressway-amid-fog"
+   },
+   {
+    "name": "Amar Ujala: Unnao three vehicles collide",
+    "url": "https://www.amarujala.com/uttar-pradesh/kanpur/unnao-three-vehicles-collide-in-dense-fog-on-agra-lucknow-expressway-three-dead-including-perfume-businessman-2026-12-22"
+   },
+   {
+    "name": "KhanList/HT: three killed Unnao",
+    "url": "https://khanlist.com/story/three-including-two-from-delhi-killed-as-suv-rams-stranded-27d1dc89"
+   }
+  ],
+  "time": "2026-12-22T06:04:48.487Z",
+  "id": "three-killed-as-suv-hits-stranded-tanker-in-fog-1f0c25",
+  "photo": {
+   "url": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWY4MGUyMjIwLWZkYzAtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc=",
+   "credit": "",
+   "caption": "",
+   "auto": true
+  },
+  "photoTried": true
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
    "headline": "रेको दिक हमले पर पाकिस्तान के आरोप भारत ने फिर खारिज किए, कहा- अपनी नाकामी देखे",
    "summary": "विदेश मंत्रालय ने कहा कि विदेशी बंधकों की मौत कैसे हुई, इस पर इस्लामाबाद ने अब तक भरोसेमंद जवाब नहीं दिया।",
    "body": [

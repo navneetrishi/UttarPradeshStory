@@ -1,0 +1,37 @@
+[
+ {
+  "section": "national",
+  "category": "Weather",
+  "importance": 3,
+  "hi": {
+   "headline": "कश्मीर में बर्फबारी के साथ चिल्लई कलां शुरू, सोनमर्ग में हिमस्खलन",
+   "summary": "कई पहाड़ी रास्ते बंद हुए, 25 से 27 दिसंबर के बीच फिर बर्फ और बारिश के आसार हैं।",
+   "body": [
+    "कश्मीर में सर्दी का सबसे सख्त दौर माने जाने वाला चिल्लई कलां सोमवार को ऊंचे इलाकों में ताजा बर्फबारी के साथ शुरू हो गया। इसी दिन सुबह गांदरबल जिले में सोनमर्ग के सरबल इलाके में हिमस्खलन हुआ। शुरुआती जानकारी में किसी के घायल होने या फंसने की खबर नहीं है और बड़ा नुकसान भी नहीं हुआ।",
+    "हिमस्खलन की खबर मिलते ही आपदा राहत बल, पुलिस और सेना की टीमें मौके पर पहुंचीं। श्रीनगर-लेह राजमार्ग पर इसके असर का जायजा लिया गया। बर्फ की वजह से मुगल रोड, बांदीपोरा-गुरेज और कुपवाड़ा के साधना टॉप वाले रास्ते समेत ज्यादातर पहाड़ी सड़कें बंद करनी पड़ीं। गुलमर्ग में करीब दो फुट बर्फ जमी और वहां रात का तापमान शून्य से पांच डिग्री नीचे चला गया।",
+    "श्रीनगर में तीन जोड़ी उड़ानें रद्द हुईं, हालांकि बाद में सेवा सामान्य हो गई। जम्मू में कोहरे से तीन उड़ानें रद्द हुईं और कई ट्रेनें देर से पहुंचीं। चिल्लई कलां 40 दिन का होता है और 29 जनवरी तक चलेगा। प्रशासन ने लोगों को हिमस्खलन के खतरे वाले इलाकों में बेवजह न जाने की सलाह दी है।",
+    "मौसम विभाग के मुताबिक 22 और 23 दिसंबर को कुछ राहत रहेगी। इसके बाद 25 से 27 दिसंबर के बीच फिर बारिश और बर्फबारी हो सकती है। यूपी से बड़ी संख्या में लोग क्रिसमस और नए साल पर कश्मीर घूमने जाते हैं। ऐसे लोग निकलने से पहले सड़क, उड़ान और ट्रेन की ताजा जानकारी जरूर ले लें और गर्म कपड़े साथ रखें।"
+   ]
+  },
+  "en": {
+   "headline": "Avalanche hits Sonamarg as Kashmir's harshest winter spell begins with snow",
+   "summary": "Several mountain roads are closed and more snow and rain are likely between December 25 and 27.",
+   "body": [
+    "Chillai Kalan, the harshest phase of winter in Kashmir, began on Monday with fresh snowfall in the higher reaches. The same morning an avalanche struck the Sarbal area of Sonamarg in Ganderbal district. Initial reports said that no one had been injured or trapped and that there was no major damage.",
+    "Teams of the disaster response forces, police and the Army rushed to the area, and officials checked its effect on the Srinagar-Leh highway. Most mountain roads had to be closed because of the snow, including the Mughal Road, the Bandipora-Gurez road and the Sadhna Top road in Kupwara. Gulmarg received about two feet of snow, and the night temperature there fell to minus 5 degrees Celsius.",
+    "Three pairs of flights were cancelled at Srinagar, though services later returned to normal. In Jammu, fog led to the cancellation of three flights and delayed several trains. Chillai Kalan lasts 40 days and will continue until January 29. The administration has advised people not to travel unnecessarily to places at risk of avalanches.",
+    "The weather is expected to ease a little on December 22 and 23, but more rain and snow are likely between December 25 and 27. Many families from Uttar Pradesh travel to Kashmir for Christmas and the New Year. They should check the latest position on roads, flights and trains before setting out, carry enough warm clothing and follow the instructions of the local administration once they are there."
+   ]
+  },
+  "sources": [
+   {
+    "name": "WION: avalanche hits Sonamarg",
+    "url": "https://www.wionews.com/india-news/avalanche-hits-sonamarg-as-chillai-kalan-begins-with-fresh-snowfall-across-kashmir-s-higher-reaches-1797850945374"
+   },
+   {
+    "name": "Daily Excelsior: heavy snowfall",
+    "url": "https://www.dailyexcelsior.com/heavy-snowfall-on-higher-reaches-chillai-kalan-begins/"
+   }
+  ]
+ }
+]

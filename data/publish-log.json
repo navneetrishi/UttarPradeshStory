@@ -532,5 +532,42 @@
   ],
   "errors": [],
   "photos": 18
+ },
+ {
+  "at": "2026-12-23T06:04:11.247Z",
+  "written": [
+   "amit-shah-reaches-ayodhya-to-unveil-memorial-to-kar-2eda3c",
+   "modi-in-hapur-today-to-unveil-charan-singh-statue-130ef7",
+   "from-varanasi-modi-sends-rs-10-000-each-to-d5eb77",
+   "sleeper-bus-overturns-off-agra-lucknow-expressway-in-etawah-fe45bd",
+   "five-killed-in-three-mainpuri-road-accidents-in-one-0f99e1",
+   "new-sonbhadra-road-peels-off-under-minister-s-foot-cbaf42",
+   "bulandshahr-shopkeeper-allegedly-beaten-to-death-after-refusing-goods-acc383",
+   "two-held-after-encounter-in-mathura-s-kosi-kalan-30a430",
+   "voter-forms-turned-into-snack-plates-in-varanasi-four-a3c782",
+   "maharajganj-man-who-went-to-russia-for-work-seen-928145",
+   "nauchandi-express-to-skip-lucknow-charbagh-from-january-1-566f1e",
+   "tet-candidates-protest-in-lucknow-for-teacher-recruitment-light-86e386",
+   "doctors-strike-again-at-ayodhya-medical-college-patients-stranded-8c38b7",
+   "ex-soldier-held-in-prayagraj-with-152-cartridges-and-94c745",
+   "orange-alert-for-dense-fog-in-44-up-districts-3219d3",
+   "mandore-express-extension-to-give-muzaffarnagar-and-meerut-a-e40c78",
+   "up-tgt-exam-begins-viral-order-declaring-december-23-257538",
+   "farmers-day-gifts-for-1-235-up-farmers-tractors-52a499",
+   "at-121-on-paper-kasganj-s-prema-devi-is-a4285f",
+   "educated-sambhal-youths-leave-jobs-to-grow-strawberries-and-b98c24",
+   "nayara-pumps-cut-petrol-by-rs-5-and-diesel-f22bef",
+   "centre-summons-meta-over-removal-of-lawful-posts-on-ed45ef",
+   "asansol-mine-blast-rahul-gandhi-to-meet-families-but-6b19ee",
+   "india-beat-sri-lanka-by-5-wickets-in-rajkot-50925c"
+  ],
+  "errors": [
+   {
+    "file": "desk-20261223-1133-5.json",
+    "headline": "153 militants lay down arms in Manipur, hand over 122 weapons",
+    "error": "already published"
+   }
+  ],
+  "photos": 24
  }
 ]

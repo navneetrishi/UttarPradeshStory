@@ -3,6 +3,1175 @@
   "section": "national",
   "positive": false,
   "hi": {
+   "headline": "जीएसटी कानून में बड़ा बदलाव, टैक्स अफसर अब गिरफ्तार नहीं कर सकेंगे",
+   "summary": "राज्यसभा से तीनों विधेयक लौटे, मुकदमे की सीमा एक करोड़ से बढ़कर पांच करोड़ रुपये होगी।",
+   "body": [
+    "जीएसटी कानून में बदलाव के तीन विधेयकों को संसद की मंजूरी मिल गई है। राज्यसभा ने सोमवार को इन्हें ध्वनिमत से लोकसभा को लौटा दिया। लोकसभा इन्हें 24 दिसंबर को पास कर चुकी थी। अब राष्ट्रपति की मंजूरी मिलनी बाकी है।",
+    "नए नियमों में टैक्स अफसरों से गिरफ्तार करने का अधिकार हटा दिया जाएगा। तय अपराधों में मुकदमा चलाने की सीमा एक करोड़ से बढ़ाकर पांच करोड़ रुपये की गई है। कुछ मामलों में कम से कम जेल की अनिवार्य सजा भी हटेगी।",
+    "छोटे व्यापारियों के लिए राहत यह है कि 10 हजार रुपये से कम की रकम पर कारण बताओ नोटिस नहीं भेजा जाएगा। अपनी मर्जी से जीएसटी पंजीकरण रद्द कराना आसान होगा। जोखिम देखकर रिफंड का 90 फीसदी तक हिस्सा पहले ही दिया जा सकेगा।",
+    "वित्त मंत्री निर्मला सीतारमण ने कहा कि इससे ग्राहकों और कारोबारियों, खासकर छोटे और मझोले उद्योगों को फायदा होगा। उन्होंने बताया कि हर महीने की औसत जीएसटी वसूली 2017-18 में 89 हजार करोड़ रुपये थी, जो 2025-26 में 1.85 लाख करोड़ हो गई।",
+    "एक मुद्दा अभी बाकी है। अगर माल बेचने वाला टैक्स जमा न करे तो सही खरीदार का इनपुट टैक्स क्रेडिट फंस जाता है। मंत्री के मुताबिक यह इन विधेयकों में शामिल नहीं है। अफसरों की एक समिति इस पर जीएसटी परिषद की अगली बैठक में रिपोर्ट देगी।",
+    "केंद्रीय जीएसटी से जुड़े बदलाव एक अप्रैल 2027 से लागू होंगे। एकीकृत जीएसटी के ज्यादातर बदलाव एक जनवरी 2027 से लागू होने हैं। तब तक पुराने नियम ही चलेंगे।"
+   ]
+  },
+  "en": {
+   "headline": "Tax officers to lose arrest powers as Parliament clears GST bills",
+   "summary": "The limit for prosecution will rise from Rs 1 crore to Rs 5 crore after the Rajya Sabha returned three bills.",
+   "body": [
+    "Parliament has approved three bills to change the GST law. The Rajya Sabha returned them to the Lok Sabha by voice vote on Monday. The Lok Sabha had passed them on December 24. They now need the President's assent.",
+    "Under the new rules, tax officers will no longer have the power to arrest. The threshold for prosecution in specified offences goes up from Rs 1 crore to Rs 5 crore. Mandatory minimum jail terms will be removed for certain offences.",
+    "There is relief for small traders. Show-cause notices will not be issued for amounts below Rs 10,000. It will be easier to cancel a GST registration voluntarily. Up to 90 per cent of a refund claim can be paid provisionally after a check of the risk involved.",
+    "Finance Minister Nirmala Sitharaman said the changes would help consumers and businesses, especially small and medium enterprises. She said average monthly GST collection had risen from Rs 89,000 crore in 2017-18 to Rs 1.85 lakh crore in 2025-26.",
+    "One issue remains open. If a seller does not deposit the tax, a genuine buyer can lose the input tax credit. The minister said this was not covered by the bills. A committee of officers will report on it to the next meeting of the GST Council.",
+    "The changes to the central GST law will apply from April 1, 2027. Most of the changes to the integrated GST law are due to apply from January 1, 2027. The existing rules will continue until then."
+   ]
+  },
+  "category": "Business",
+  "importance": 4,
+  "photo": {
+   "url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/28/thumb/fitandfill/1200X628/1798472808-148.jpeg",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Business Standard: Rajya Sabha returns three GST Bills",
+    "url": "https://www.business-standard.com/finance/news/rajya-sabha-returns-three-gst-bills-paving-way-for-presidential-assent-126122801238_1.html"
+   },
+   {
+    "name": "Free Press Journal (PTI): Parliament approves GST bills",
+    "url": "https://www.freepressjournal.in/business/parliament-approves-three-gst-amendment-bills-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-limit-to-5-crore"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.939Z",
+  "id": "tax-officers-to-lose-arrest-powers-as-parliament-clears-616e3b"
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
+   "headline": "कश्मीर में हिमस्खलन से सेना के चार जवानों की मौत, अब तक 16 की जान गई",
+   "summary": "जम्मू-श्रीनगर हाईवे चार दिन बाद खुला और श्रीनगर से उड़ानें फिर शुरू हो गई हैं।",
+   "body": [
+    "जम्मू-कश्मीर के कुपवाड़ा जिले में बर्फ का पहाड़ खिसकने से सेना के चार जवानों की मौत हो गई। हादसा रविवार को माछिल सेक्टर में नियंत्रण रेखा के पास एक अग्रिम चौकी पर हुआ। चारों के शव सोमवार को बर्फ से निकाले गए।",
+    "मरने वालों में एक सूबेदार, एक नायब सूबेदार और एक हवलदार हैं। चौथे जवान की पहचान सोमवार दोपहर तक सामने नहीं आई थी। इसी जिले के नौगाम सेक्टर में 22 दिसंबर को भी हिमस्खलन में एक जवान की जान गई थी।",
+    "गुरेज इलाके में भी दो लोगों के शव मिले हैं। इसके साथ राज्य में बर्फबारी से जुड़े हादसों में मरने वालों की संख्या 16 हो गई है।",
+    "अच्छी खबर यह है कि रास्ते खुलने लगे हैं। जम्मू-श्रीनगर राष्ट्रीय राजमार्ग चार दिन बाद सोमवार शाम खुल गया। श्रीनगर एयरपोर्ट से भी तीन दिन बाद उड़ानें शुरू हो गईं। माता वैष्णो देवी की यात्रा तीन दिन रुकने के बाद फिर चल पड़ी है।",
+    "सोनमर्ग के पास फंसे 200 से ज्यादा पर्यटकों को सुरक्षित निकाला गया है। हिमाचल प्रदेश और उत्तराखंड में भी बर्फबारी का असर है। उत्तराखंड के पांच जिलों में ऊंचाई वाले इलाकों के लिए 29 दिसंबर की शाम तक हिमस्खलन की चेतावनी है।",
+    "नए साल पर उत्तर प्रदेश से भी बहुत लोग पहाड़ों पर जाते हैं। निकलने से पहले सड़क, ट्रेन और उड़ान की ताजा जानकारी लें। प्रशासन जिन इलाकों को बंद बताए, वहां न जाएं और गाड़ी में गर्म कपड़े, खाना और पानी रखें।"
+   ]
+  },
+  "en": {
+   "headline": "Four soldiers killed in Kashmir avalanche, snow deaths rise to 16",
+   "summary": "The Jammu-Srinagar highway has reopened after four days, and flights from Srinagar have resumed.",
+   "body": [
+    "Four Army personnel have been killed in an avalanche in Jammu and Kashmir's Kupwara district. It struck a forward post near the Line of Control in the Machil sector on Sunday. All four bodies were recovered from the snow on Monday.",
+    "The dead include a subedar, a naib subedar and a havildar. The fourth soldier's identity had not been made known by Monday afternoon. Another soldier was killed in an avalanche in the same district's Nowgam sector on December 22.",
+    "The bodies of two civilians were also found in the Gurez area. This has taken the number of people killed in snow-related incidents in Jammu and Kashmir to 16.",
+    "The good news is that routes are beginning to open. The Jammu-Srinagar national highway reopened on Monday evening after four days. Flights from Srinagar airport have resumed after three days. The Mata Vaishno Devi pilgrimage has also restarted after a three-day halt.",
+    "More than 200 tourists stranded near Sonamarg have been brought to safety. Snowfall has affected Himachal Pradesh and Uttarakhand too. There is an avalanche warning for higher areas in five districts of Uttarakhand until the evening of December 29.",
+    "Many people from Uttar Pradesh travel to the hills for the New Year. Check the latest road, train and flight information before you leave. Do not go to areas the administration has closed, and keep warm clothes, food and water in your vehicle."
+   ]
+  },
+  "category": "Weather",
+  "importance": 4,
+  "photo": {
+   "url": "https://cf-images.assettype.com/nationalherald%2F2026-12-28%2F6i348t1r%2Fsnow.jpg?rect=0%2C147%2C3915%2C2055&w=1200&ar=40%3A21&auto=format%2Ccompress&mode=crop",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "National Herald: J&K avalanche death toll 16",
+    "url": "https://www.nationalheraldindia.com/national/6-more-bodies-recovered-as-avalanches-ravage-jk-death-toll-16"
+   },
+   {
+    "name": "Deccan Herald: four Army personnel killed in Machil avalanche",
+    "url": "https://www.deccanherald.com/india/jammu-and-kashmir/four-army-personnel-killed-in-machil-avalanche-third-deadly-incident-in-kashmir-in-a-week-4269968"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.937Z",
+  "id": "four-soldiers-killed-in-kashmir-avalanche-snow-deaths-rise-101b63"
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
+   "headline": "राज्यसभा से रेलवे विधेयक पास, पत्थरबाजी और ट्रेन का सामान चुराने पर सख्ती",
+   "summary": "विपक्ष इसे स्थायी समिति को भेजना चाहता था, रेल मंत्री ने निजीकरण की बात से इनकार किया।",
+   "body": [
+    "राज्यसभा ने सोमवार को रेलवे संशोधन विधेयक 2026 ध्वनिमत से पास कर दिया। इसमें ट्रेनों पर पत्थर फेंकने और रेलवे की संपत्ति को नुकसान पहुंचाने पर सजा के प्रावधान हैं। चादर जैसे सामान की चोरी भी इसके दायरे में है। रेलवे सुरक्षा बल के अधिकार भी बढ़ाए गए हैं।",
+    "विधेयक का दूसरा हिस्सा तेज रफ्तार ट्रेनों से जुड़ा है। इसमें ऐसी लाइनों को बनाने, चलाने, उनकी सुरक्षा और पैसे के इंतजाम के नियम हैं। झगड़े निपटाने का तरीका भी इसमें तय किया गया है।",
+    "रेल मंत्री अश्विनी वैष्णव ने कहा कि किसानों को उजाड़ा नहीं जाएगा और जहां तक हो सके नई लाइनें रेलवे की जमीन पर बनेंगी। उन्होंने निजीकरण के आरोप को गलत बताया। मंत्री के मुताबिक हाई स्पीड ट्रेन अगले साल चलनी है।",
+    "विपक्ष ने मांग की थी कि विधेयक को पहले स्थायी समिति के पास भेजा जाए। द्रमुक के तिरुचि शिवा ने निजीकरण का डर जताया। आम आदमी पार्टी के संजय सिंह ने कहा कि 1990 में रेलवे में 17 लाख कर्मचारी थे, जो अब 12 लाख रह गए हैं, जबकि ट्रेनें बढ़ी हैं। माकपा के जॉन ब्रिटास ने बुलेट ट्रेन की बढ़ती लागत पर श्वेत पत्र मांगा।",
+    "विपक्षी सांसदों के संशोधन ध्वनिमत से खारिज हो गए। कानून बनने के लिए विधेयक को दोनों सदनों की मंजूरी और राष्ट्रपति के हस्ताक्षर चाहिए। संसद का मौजूदा सत्र 30 दिसंबर तक है।",
+    "उत्तर प्रदेश से हर दिन बड़ी संख्या में ट्रेनें गुजरती हैं। ट्रेन पर पत्थर फेंकने की घटना दिखे तो यात्री रेलवे की हेल्पलाइन 139 पर सूचना दे सकते हैं।"
+   ]
+  },
+  "en": {
+   "headline": "Rajya Sabha passes railway bill, tougher on stone-throwing and theft from trains",
+   "summary": "The Opposition wanted it sent to a standing committee, while the minister denied any plan to privatise.",
+   "body": [
+    "The Rajya Sabha passed the Railways (Amendment) Bill, 2026 by voice vote on Monday. It provides penalties for throwing stones at trains and damaging railway property. Theft of items such as bed linen is covered too. The powers of the Railway Protection Force have also been widened.",
+    "The second part of the bill deals with high-speed trains. It sets out rules for building, running, securing and financing such lines. It also lays down how disputes will be settled.",
+    "Railway Minister Ashwini Vaishnaw said farmers would not be displaced and new lines would be built on railway land as far as possible. He rejected the charge of privatisation. The minister said the high-speed train was due to be running next year.",
+    "The Opposition had demanded that the bill first go to a standing committee. Tiruchi Siva of the DMK voiced fears of privatisation. Sanjay Singh of the Aam Aadmi Party said the railways had 17 lakh employees in 1990 and only 12 lakh now, although there were more trains. John Brittas of the CPI(M) asked for a white paper on the rising cost of the bullet train.",
+    "Amendments moved by Opposition members were rejected by voice vote. To become law, a bill needs the approval of both Houses and the President's assent. The current session of Parliament runs until December 30.",
+    "A large number of trains pass through Uttar Pradesh every day. Passengers who see someone throwing stones at a train can report it on the railway helpline, 139."
+   ]
+  },
+  "category": "Politics",
+  "importance": 4,
+  "photo": {
+   "url": "https://cdn.siasat.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-28T215459.725-1.jpg",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Siasat: RS passes Railways Bill",
+    "url": "https://www.siasat.com/rs-passes-railways-bill-despite-demand-for-house-panel-review-3609897/"
+   },
+   {
+    "name": "Times Now Navbharat: December 28 live blog",
+    "url": "https://www.timesnowhindi.com/india/aaj-ki-taza-khabar-28-december-2026-hindi-news-latest-breaking-news-or-mukhya-samachar-parliament-winter-session-jammu-kashmir-sheikh-hasina-liveblog-156731564"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.935Z",
+  "id": "rajya-sabha-passes-railway-bill-tougher-on-stone-throwing-dcc9cd"
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
+   "headline": "भारत के प्रणव वेंकटेश बने विश्व रैपिड शतरंज चैंपियन, कार्लसन पीछे छूटे",
+   "summary": "20 साल के खिलाड़ी ने आखिरी बाजी में प्रज्ञानानंद को हराया और 13 में से 10 अंक बनाए।",
+   "body": [
+    "भारत के 20 साल के ग्रैंडमास्टर प्रणव वेंकटेश विश्व रैपिड शतरंज चैंपियन बन गए हैं। उन्होंने सोमवार को इस्तांबुल में ओपन वर्ग का खिताब जीता। विश्वनाथन आनंद के बाद यह खिताब जीतने वाले वे पहले भारतीय हैं।",
+    "प्रणव ने 13 बाजियों में 10 अंक बनाए और एक भी मुकाबला नहीं हारे। आखिरी दौर में उनका सामना हमवतन आर प्रज्ञानानंद से था। सफेद मोहरों से खेलते हुए प्रणव ने 48 चालों में जीत हासिल की।",
+    "इसके बाद सबकी नजर नॉर्वे के मैग्नस कार्लसन की बाजी पर थी। छह बार यह खिताब जीत चुके कार्लसन पिछले चैंपियन थे। आखिरी दौर में वे उज्बेकिस्तान के नोदिरबेक अब्दुसत्तोरोव के खिलाफ बढ़त में थे, लेकिन बाजी बराबर रही। वे साढ़े नौ अंक पर रुक गए और प्रणव आधे अंक से आगे रह गए।",
+    "आखिरी दिन से पहले प्रज्ञानानंद और अर्जुन एरिगैसी संयुक्त बढ़त वालों में शामिल थे। प्रणव ने अंतिम दिन सबको पीछे छोड़ दिया।",
+    "विश्वनाथन आनंद ने यह खिताब 2003 और 2017 में जीता था। यानी भारत को नौ साल बाद फिर यह कामयाबी मिली है।",
+    "प्रणव अगस्त 2022 में ग्रैंडमास्टर बने थे। वे 2025 में विश्व जूनियर चैंपियन रहे और इसी साल नवंबर में उन्होंने विश्व जूनियर ब्लिट्ज खिताब भी जीता। रैपिड शतरंज में खिलाड़ियों को आम बाजियों से काफी कम समय मिलता है, इसलिए तेज सोच और सही फैसला दोनों जरूरी होते हैं।"
+   ]
+  },
+  "en": {
+   "headline": "India's Pranav Venkatesh is World Rapid Chess champion, edges out Carlsen",
+   "summary": "The 20-year-old beat Praggnanandhaa in the last round to finish with 10 points from 13 games.",
+   "body": [
+    "Pranav Venkatesh, a 20-year-old Indian grandmaster, is the new World Rapid Chess champion. He won the Open title in Istanbul on Monday. He is the first Indian to win it since Viswanathan Anand.",
+    "Pranav scored 10 points from 13 games and did not lose once. In the final round he faced fellow Indian R. Praggnanandhaa. Playing with the white pieces, he won in 48 moves.",
+    "All eyes then turned to the game of Norway's Magnus Carlsen, the defending champion and a six-time winner of the title. He was ahead against Uzbekistan's Nodirbek Abdusattorov in the last round but could only draw. That left him on 9.5 points, half a point behind Pranav.",
+    "Before the final day, Praggnanandhaa and Arjun Erigaisi were among the joint leaders. Pranav went past everyone on the last day.",
+    "Anand won this title in 2003 and 2017. That means India has had to wait nine years for another champion.",
+    "Pranav became a grandmaster in August 2022. He was World Junior Champion in 2025 and won the World Junior Blitz title in November this year. Players have far less time in rapid chess than in a classical game, so both quick thinking and sound decisions are needed."
+   ]
+  },
+  "category": "Sports",
+  "importance": 5,
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/28/paranaeva-vakatasha_e6af2c4a09da325b2a73937078a0126b.jpeg",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Amar Ujala: Pranav Venkatesh wins World Rapid",
+    "url": "https://www.amarujala.com/sports/pranav-venkatesh-becomes-first-indian-since-viswanathan-anand-to-win-world-rapid-championship-2026-12-28"
+   },
+   {
+    "name": "Deccan Herald: V Pranav triumphs in Istanbul",
+    "url": "https://www.deccanherald.com/sports/other-sports/unbeaten-grandmaster-pranav-pulls-off-stunning-world-rapid-triumph-follows-viswanathan-anands-footsteps-4270538"
+   },
+   {
+    "name": "UNI: Pranav dethrones Carlsen",
+    "url": "https://www.uniindia.com/sports/sports-chess-pranav-dethrones-carlsen/292620"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.932Z",
+  "id": "india-s-pranav-venkatesh-is-world-rapid-chess-champion-f91086"
+ },
+ {
+  "section": "up",
+  "positive": true,
+  "hi": {
+   "headline": "कानपुर की 30 महिला पुलिसकर्मी सीख रहीं ड्रोन उड़ाना, रैलियों पर रखेंगी नजर",
+   "summary": "15 दिन की ट्रेनिंग सोमवार से शुरू हुई, लखनऊ से आई टीम सिखा रही है।",
+   "body": [
+    "कानपुर में अब महिला पुलिसकर्मी ड्रोन कैमरे उड़ाकर भीड़ पर नजर रखेंगी। इसके लिए 30 महिला दरोगा और सिपाही चुनी गई हैं। उनकी 15 दिन की ट्रेनिंग सोमवार को पुलिस आयुक्त कार्यालय में शुरू हो गई।",
+    "पुलिस आयुक्त रघुबीर लाल ने बताया कि ट्रेनिंग देने के लिए लखनऊ से टीम आई है। ट्रेनिंग पूरी होने के बाद ये पुलिसकर्मी सबसे पहले विधानसभा चुनाव से जुड़ी रैलियों, जुलूसों और सभाओं की निगरानी करेंगी।",
+    "बाद में इन्हें मेलों, रामलीला और दूसरे धार्मिक या राजनीतिक आयोजनों में भी लगाया जाएगा। ऊपर से मिलने वाली तस्वीरों से पुलिस को पता चल जाता है कि भीड़ कहां बढ़ रही है और रास्ता कहां बंद है। इससे मौके पर मौजूद टीम को जल्दी भेजा जा सकता है।",
+    "नए साल को लेकर भी पुलिस तैयारी कर रही है। डीजीपी और अपर मुख्य सचिव गृह ने ऑनलाइन बैठक में निर्देश दिए हैं कि कार्यक्रमों पर अभी से नजर रखी जाए। रात में सड़कों पर हुड़दंग रोकने के लिए चेकिंग होगी। जिन होटल और रिसॉर्ट में खास कार्यक्रम हैं, उनके संचालकों के साथ मंगलवार को बैठक करने को कहा गया है।",
+    "राज्य में विधानसभा चुनाव करीब हैं और आने वाले हफ्तों में कानपुर में कई बड़ी सभाएं हो सकती हैं। ऐसे में ड्रोन चलाने वाली महिला टीम पुलिस के लिए काम की साबित हो सकती है। तकनीक से जुड़ा यह काम महिला पुलिसकर्मियों के लिए नई जिम्मेदारी का मौका भी है।"
+   ]
+  },
+  "en": {
+   "headline": "Thirty Kanpur policewomen learn to fly drones to watch over rallies",
+   "summary": "The 15-day training began on Monday, with a team from Lucknow teaching them.",
+   "body": [
+    "Policewomen in Kanpur will soon be flying drone cameras to keep watch on crowds. Thirty women sub-inspectors and constables have been selected for this. Their 15-day training began at the police commissioner's office on Monday.",
+    "Police Commissioner Raghubir Lal said a team had come from Lucknow to teach them. Once trained, they will first monitor rallies, processions and public meetings linked to the assembly election.",
+    "Later they will also be used at fairs, Ramlila shows and other religious or political events. Pictures from above help police see where a crowd is growing and where a road is blocked. Teams on the ground can then be sent there quickly.",
+    "Police are preparing for the New Year as well. The state police chief and the Additional Chief Secretary (Home) held an online meeting and gave instructions for events to be monitored from now on. There will be checks at night to stop rowdy behaviour on the roads. Officers have been told to meet the operators of hotels and resorts with special events on Tuesday.",
+    "The assembly election is approaching, and Kanpur may see many large gatherings in the coming weeks. A team of women who can operate drones could prove useful to the police. This technical work also gives the policewomen a chance to take on a new responsibility."
+   ]
+  },
+  "district": "Kanpur Nagar",
+  "division": "Kanpur",
+  "category": "Achievers",
+  "importance": 3,
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/28/mahal-palsa-karamaya-ka-darana-parashakashhanae-thaya-gaya_aff76d8d08c6d6e11f879f4b8ba39be3.jpeg",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Amar Ujala: Kanpur policewomen drone training",
+    "url": "https://www.amarujala.com/uttar-pradesh/kanpur/kanpur-30-female-police-personnel-to-operate-drone-cameras-training-has-begun-2026-12-28"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.930Z",
+  "id": "thirty-kanpur-policewomen-learn-to-fly-drones-to-watch-d9d846"
+ },
+ {
+  "section": "up",
+  "positive": true,
+  "hi": {
+   "headline": "शाहजहांपुर में लखनऊ ने जीता अंडर-19 क्रिकेट खिताब, समक ने बनाए 45 रन",
+   "summary": "बारिश से 15 ओवर के हुए फाइनल में मेजबान टीम 73 रन पर सिमटी, लखनऊ आठ विकेट से जीता।",
+   "body": [
+    "लखनऊ की टीम ने शाहजहांपुर में खेला गया राज्य स्तरीय अंडर-19 क्रिकेट टूर्नामेंट जीत लिया है। सोमवार को हुए फाइनल में उसने मेजबान शाहजहांपुर को आठ विकेट से हराया। यह टूर्नामेंट श्री प्रेमधर पाठक की याद में कराया गया था।",
+    "फाइनल कृभको फर्टिलाइजर के मैदान पर हुआ। सुबह बारिश हुई, इसलिए मैच 15-15 ओवर का कर दिया गया। शाहजहांपुर ने टॉस जीतकर पहले बल्लेबाजी चुनी, लेकिन पूरी टीम 15 ओवर में 73 रन पर आउट हो गई। रंजीत ने सबसे ज्यादा 39 रन बनाए।",
+    "लखनऊ के शाश्वत कृष्णा, राजवीर, शिवम यादव और आदित्य अग्रवाल ने दो-दो विकेट लिए। मेजबान टीम बड़ा स्कोर नहीं बना सकी।",
+    "जवाब में लखनऊ ने सिर्फ 10 ओवर में दो विकेट खोकर लक्ष्य पा लिया। समक संजय ने 45 और देवांश राय ने 18 रन बनाए। शाहजहांपुर के लिए सूरत सैनी और दिव्य विभु को एक-एक विकेट मिला।",
+    "समक संजय को मैन ऑफ द मैच और सबसे अच्छे बल्लेबाज का पुरस्कार मिला। दक्ष मैन ऑफ द सीरीज चुने गए। राम दीक्षित को सबसे अच्छा गेंदबाज माना गया। टूर्नामेंट के आयोजकों आनंद पाठक, अभिषेक शुक्ला, विष्णु भूषण जौहरी और मुक्ता पाठक ने खिलाड़ियों को शील्ड दी।",
+    "ऐसे टूर्नामेंट छोटे शहरों के युवा खिलाड़ियों को दूसरे जिलों की मजबूत टीमों के सामने खेलने का मौका देते हैं। इससे उन्हें आगे के चयन के लिए अनुभव मिलता है।"
+   ]
+  },
+  "en": {
+   "headline": "Lucknow win under-19 cricket title in Shahjahanpur, Samak hits 45",
+   "summary": "The hosts were all out for 73 in a rain-shortened 15-over final, and Lucknow won by eight wickets.",
+   "body": [
+    "Lucknow have won a state-level under-19 cricket tournament played in Shahjahanpur. They beat the hosts by eight wickets in the final on Monday. The tournament was held in memory of Shri Premdhar Pathak.",
+    "The final was played at the Kribhco fertiliser factory ground. It rained in the morning, so the match was cut to 15 overs a side. Shahjahanpur won the toss and chose to bat, but were all out for 73 in 15 overs. Ranjit made the most runs, 39.",
+    "Shashwat Krishna, Rajveer, Shivam Yadav and Aditya Agarwal took two wickets each for Lucknow. The hosts could not build a big score.",
+    "In reply, Lucknow reached the target in just 10 overs for the loss of two wickets. Samak Sanjay scored 45 and Devansh Rai 18. Surat Saini and Divya Vibhu took one wicket each for Shahjahanpur.",
+    "Samak Sanjay was named man of the match and best batsman. Daksh was man of the series and Ram Dixit was judged the best bowler. Organisers Anand Pathak, Abhishek Shukla, Vishnu Bhushan Johri and Mukta Pathak presented shields to the players.",
+    "Tournaments like this give young players from smaller towns the chance to play against strong teams from other districts. That gives them useful experience for selection at higher levels."
+   ]
+  },
+  "district": "Shahjahanpur",
+  "division": "Bareilly",
+  "category": "Sports",
+  "importance": 2,
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/28/team_ed48bb6ef1995c311cb09dba5c387b98.jpeg",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Amar Ujala: Lucknow win under-19 final",
+    "url": "https://www.amarujala.com/uttar-pradesh/shahjahanpur/lucknow-beat-shahjahanpur-by-eight-wickets-under-19-cricket-final-2026-12-28"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.928Z",
+  "id": "lucknow-win-under-19-cricket-title-in-shahjahanpur-samak-a1f385"
+ },
+ {
+  "section": "up",
+  "positive": true,
+  "hi": {
+   "headline": "लखनऊ: एकेटीयू में कागज की जगह टैबलेट पर मिला परीक्षा का प्रश्नपत्र",
+   "summary": "पहले दिन 219 छात्रों ने नौ कमरों में परीक्षा दी, चेहरे और क्यूआर कोड से पहचान जांची गई।",
+   "body": [
+    "लखनऊ के डॉ. एपीजे अब्दुल कलाम प्राविधिक विश्वविद्यालय यानी एकेटीयू में सोमवार को छात्रों को छपे हुए पर्चे की जगह टैबलेट पर प्रश्नपत्र दिया गया। यह अभी एक प्रयोग है। इसका मकसद पेपर लीक का खतरा कम करना है।",
+    "पहले दिन दो पालियों में 219 छात्रों ने नौ कमरों में परीक्षा दी। इसमें बीटेक पहले साल और दूसरे साल के तीसरे सेमेस्टर के छात्र शामिल हैं। छात्रों ने जवाब पहले की तरह कॉपी में ही लिखे। यह व्यवस्था आठ जनवरी तक होने वाली परीक्षाओं में रहेगी।",
+    "परीक्षा से पहले छात्र के प्रवेश पत्र का क्यूआर कोड स्कैन होता है। फिर बायोमेट्रिक जांच होती है और चेहरे का मिलान विश्वविद्यालय के रिकॉर्ड से किया जाता है। मिलान न होने पर सिस्टम चेतावनी देता है।",
+    "प्रश्नपत्र तब तक बंद रहता है जब तक सभी छात्र बैठ नहीं जाते। छात्र अपना रोल नंबर डालते हैं और समय पूरा होते ही स्क्रीन बंद हो जाती है। छपाई, पैकिंग और ढुलाई न होने से पर्चा बाहर जाने का खतरा घटता है।",
+    "यह सिस्टम विश्वविद्यालय में ही शुरू हुए एक स्टार्टअप ने तैयार किया है। कुलपति प्रो. जेपी पांडेय, कुलसचिव अर्चना गहरवार और सेंटर फॉर एडवांस्ड स्टडीज के निदेशक प्रो. एसपी शुक्ला ने इसकी शुरुआत की।",
+    "इसे दूसरे कॉलेजों में कब लागू किया जाएगा, इस पर अभी कोई फैसला सामने नहीं आया है। अगर प्रयोग सफल रहा तो राज्य की बड़ी परीक्षाओं के लिए भी यह एक रास्ता बन सकता है।"
+   ]
+  },
+  "en": {
+   "headline": "Lucknow: AKTU students get exam questions on tablets instead of paper",
+   "summary": "On day one 219 students sat the exam in nine rooms, with identity checked by face scan and QR code.",
+   "body": [
+    "Students at Lucknow's Dr APJ Abdul Kalam Technical University, or AKTU, were given their question papers on tablets instead of in print on Monday. It is a trial for now. The aim is to lower the risk of paper leaks.",
+    "On the first day 219 students took the exam in nine rooms over two shifts. They are first-year BTech students and second-year students in their third semester. They wrote their answers in answer books as before. The system will be used for exams held until January 8.",
+    "Before the exam, the QR code on a student's admit card is scanned. This is followed by a biometric check, and the face is matched with university records. The system gives a warning if there is no match.",
+    "The question paper stays locked until all the students are seated. Students enter their roll numbers, and the screen closes as soon as time is up. With no printing, packing or transport, there is less chance of a paper getting out.",
+    "The system was built by a start-up that began at the university itself. Vice-Chancellor Prof J.P. Pandey, Registrar Archana Gaharwar and Prof S.P. Shukla, director of the Centre for Advanced Studies, launched it.",
+    "No decision has been announced on when it will be extended to other colleges. If the trial succeeds, it could offer a way forward for the state's bigger examinations too."
+   ]
+  },
+  "district": "Lucknow",
+  "division": "Lucknow",
+  "category": "Education",
+  "importance": 3,
+  "photo": {
+   "url": "https://mediasaheb.com/wp-content/uploads/2026/12/3-37.jpg",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Mediasaheb: AKTU digital question papers",
+    "url": "https://mediasaheb.com/modernization-of-higher-education-under-the-yogi-government-aktu-conducts-examinations-using-digital-question-papers/"
+   },
+   {
+    "name": "City 24x7: AKTU digital question papers",
+    "url": "https://city24x7.news/2026/12/28/ai-based-identity-verification-digital-question-papers-and-live-monitoring-will-strengthen-the-integrity-of-examinations/"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.925Z",
+  "id": "lucknow-aktu-students-get-exam-questions-on-tablets-instead-b88b75"
+ },
+ {
+  "section": "up",
+  "positive": true,
+  "hi": {
+   "headline": "राष्ट्रीय जल पुरस्कार में यूपी देश में अव्वल, राष्ट्रपति ने किया सम्मानित",
+   "summary": "अलीगढ़, ललितपुर, मुजफ्फरनगर, चित्रकूट और जालौन को भी अलग-अलग श्रेणियों में सम्मान मिला।",
+   "body": [
+    "पानी बचाने और उसके बेहतर इस्तेमाल के लिए उत्तर प्रदेश को देश में पहला स्थान मिला है। राष्ट्रपति द्रौपदी मुर्मू ने सोमवार को नई दिल्ली के विज्ञान भवन में सातवें राष्ट्रीय जल पुरस्कार दिए। राज्य की ओर से अपर मुख्य सचिव अनुराग श्रीवास्तव ने यह सम्मान लिया।",
+    "राज्य के कई जिलों ने भी नाम कमाया है। जल संसाधन प्रबंधन में उत्तर क्षेत्र के जिलों में ललितपुर पहले और मुजफ्फरनगर दूसरे स्थान पर रहा। जल जीवन मिशन में अलीगढ़ को सम्मान मिला। जल संचय जन भागीदारी में चित्रकूट पहले और जालौन दूसरे नंबर पर रहा। इसी अभियान में गोरखपुर नगर निगम को उत्तर क्षेत्र में पहला स्थान मिला।",
+    "सरकारी आंकड़ों के मुताबिक राज्य में 35,206 सरकारी और अर्ध-सरकारी इमारतों पर बारिश का पानी जमा करने की व्यवस्था है। 28,439 पुराने तालाब और जलाशय फिर से ठीक किए गए हैं। पिछले वित्त वर्ष में पानी बचाने के 82 हजार से ज्यादा काम हुए।",
+    "जमीन के नीचे के पानी की हालत भी कुछ सुधरी है। जिन ब्लॉकों में जरूरत से ज्यादा पानी निकाला जा रहा था, उनकी संख्या 82 से घटकर 44 रह गई है। सुरक्षित ब्लॉक 540 से बढ़कर 563 हो गए हैं।",
+    "अलीगढ़ में 98 फीसदी से ज्यादा पात्र ग्रामीण घरों तक नल का कनेक्शन पहुंच चुका है। हालांकि जिले के 1,130 गांवों में से 864 में ही तय मानक के मुताबिक पानी मिल रहा है। यानी वहां अभी काम बाकी है।",
+    "अनुराग श्रीवास्तव ने इस सम्मान का श्रेय पानी के प्रबंधन, भूजल बचाने और बारिश का पानी जमा करने के लगातार काम को दिया।"
+   ]
+  },
+  "en": {
+   "headline": "UP ranked first in country at National Water Awards, honoured by President",
+   "summary": "Aligarh, Lalitpur, Muzaffarnagar, Chitrakoot and Jalaun also won honours in different categories.",
+   "body": [
+    "Uttar Pradesh has been ranked first in the country for saving water and managing it well. President Droupadi Murmu presented the seventh National Water Awards at Vigyan Bhawan in New Delhi on Monday. Additional Chief Secretary Anurag Srivastava received the honour for the state.",
+    "Several districts did well too. In water resource management, Lalitpur came first and Muzaffarnagar second among districts in the north zone. Aligarh was honoured under the Jal Jeevan Mission. In the public participation category for water storage, Chitrakoot was first and Jalaun second. The Gorakhpur Municipal Corporation was placed first in the north zone in the same campaign.",
+    "According to official figures, 35,206 government and semi-government buildings in the state have rooftop systems to collect rainwater. As many as 28,439 old ponds and water bodies have been revived. More than 82,000 water conservation works were carried out in the last financial year.",
+    "The state of groundwater has improved somewhat. The number of blocks where too much water was being drawn has come down from 82 to 44. Safe blocks have gone up from 540 to 563.",
+    "In Aligarh, more than 98 per cent of eligible rural homes now have a tap connection. However, water is being supplied to the required standard in only 864 of the district's 1,130 villages. That means there is still work to do there.",
+    "Srivastava credited the award to steady work on water management, protecting groundwater and harvesting rainwater."
+   ]
+  },
+  "district": "Uttar Pradesh",
+  "division": "State",
+  "category": "Achievers",
+  "importance": 4,
+  "photo": {
+   "url": "https://www.tarunmitra.in/media-webp/2026-12/whatsapp-image-2026-12-28-at-17.11.28.jpeg",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Tarun Mitra: UP gets first prize in National Water Awards",
+    "url": "https://www.tarunmitra.in/state/uttar-pradesh/up-got-first-prize-in-national-water-award-president-honored/article-178825"
+   },
+   {
+    "name": "Patrika: Gorakhpur honoured by the President",
+    "url": "https://www.patrika.com/gorakhpur-news/gorakhpur-nagar-nigam-big-achievement-21347246"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.923Z",
+  "id": "up-ranked-first-in-country-at-national-water-awards-8dd2eb"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "गाजियाबाद-सीतापुर नई रेल लाइन का सर्वे पूरा, छह नए स्टेशन बनेंगे",
+   "summary": "403 किलोमीटर की तीसरी और चौथी लाइन पर करीब 14,926 करोड़ खर्च होंगे, 2030-31 तक पूरा करने का लक्ष्य है।",
+   "body": [
+    "गाजियाबाद से सीतापुर के बीच तीसरी और चौथी रेल लाइन का सर्वे पूरा हो गया है। अब जमीन लेने के लिए रेलवे राज्य सरकार और जिला प्रशासन के साथ काम कर रहा है। 403 किलोमीटर की इस लाइन पर छह नए स्टेशन बनेंगे।",
+    "नए स्टेशनों के नाम नया हापुड़, नया मुरादाबाद, नया रामपुर, नया बरेली, नया शाहजहांपुर और नया सीतापुर रखे गए हैं। ये स्टेशन उन जगहों पर होंगे जहां लाइन शहर के बाहर से निकलेगी।",
+    "केंद्रीय मंत्रिमंडल की समिति ने इस परियोजना को अप्रैल 2026 में मंजूरी दी थी। इस पर करीब 14,926 करोड़ रुपये खर्च होने का अनुमान है। काम 2030-31 तक पूरा करने का लक्ष्य है। मुरादाबाद और अमरोहा जिलों में जमीन लेने के इरादे की अधिसूचना इसी महीने जारी हुई है।",
+    "यह लाइन हापुड़, अमरोहा, मुरादाबाद, रामपुर, बरेली, शाहजहांपुर और लखीमपुर खीरी होकर जाएगी। रेलवे के मुरादाबाद मंडल के वरिष्ठ वाणिज्य प्रबंधक महेश यादव ने कहा कि इससे दिल्ली-लखनऊ रास्ते पर ज्यादा ट्रेनें चल सकेंगी।",
+    "शाहजहांपुर और सीतापुर के बीच ट्रेनों की रफ्तार 160 किलोमीटर प्रति घंटा तक रखने का प्रस्ताव है। ट्रेनों को टक्कर से बचाने वाली कवच प्रणाली भी लगाई जाएगी।",
+    "अभी निर्माण शुरू नहीं हुआ है। जिन किसानों की जमीन रास्ते में आएगी, उन्हें अधिसूचना में अपना खसरा नंबर देख लेना चाहिए। आपत्ति हो तो तय समय में दर्ज करानी होगी।"
+   ]
+  },
+  "en": {
+   "headline": "Survey done for new Ghaziabad-Sitapur rail lines, six new stations planned",
+   "summary": "The 403-km third and fourth lines will cost about Rs 14,926 crore and are due by 2030-31.",
+   "body": [
+    "The survey for the third and fourth railway lines between Ghaziabad and Sitapur is complete. The railways are now working with the state government and district officials to acquire land. Six new stations will be built on the 403-km route.",
+    "They are to be called Naya Hapur, Naya Moradabad, Naya Rampur, Naya Bareilly, Naya Shahjahanpur and Naya Sitapur. They will come up where the lines pass outside the cities.",
+    "A committee of the Union Cabinet approved the project in April 2026. It is estimated to cost about Rs 14,926 crore. The target is to finish the work by 2030-31. A notification of the intention to acquire land in Moradabad and Amroha districts was issued this month.",
+    "The lines will pass through Hapur, Amroha, Moradabad, Rampur, Bareilly, Shahjahanpur and Lakhimpur Kheri. Mahesh Yadav, senior commercial manager of the railways' Moradabad division, said they would allow more trains to run on the Delhi-Lucknow route.",
+    "There is a proposal for trains to run at up to 160 kmph between Shahjahanpur and Sitapur. The Kavach system, which helps prevent collisions, will be installed as well.",
+    "Construction has not started yet. Farmers whose land falls along the route should check the notification for their plot numbers. Any objections will have to be filed within the time allowed."
+   ]
+  },
+  "district": "Moradabad",
+  "division": "Moradabad",
+  "category": "Transport",
+  "importance": 3,
+  "photo": {
+   "url": "https://upuklive.com/wp-content/uploads/2026/12/ghaziabad-sitapur-rail-line.webp",
+   "credit": "प्रतीकात्मक तस्वीर / Representative photo",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "UPUKLive: Ghaziabad-Sitapur rail line",
+    "url": "https://upuklive.com/national/ghaziabad-sitapur-rail-line-6-new-stations-progress-240434.html"
+   },
+   {
+    "name": "News Nation: six new stations on 403 km route",
+    "url": "https://www.newsnationtv.com/states/uttar-pradesh/up-to-receive-a-major-rail-boost-6-modern-railway-stations-to-be-built-along-a-403-km-route-12956641"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.920Z",
+  "id": "survey-done-for-new-ghaziabad-sitapur-rail-lines-six-8c6a20"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "गोरखपुर की सात सड़कें होंगी चौड़ी, केंद्र ने मंजूर किए 261 करोड़",
+   "summary": "केंद्रीय मंत्री नितिन गडकरी ने सांसद रवि किशन को पत्र भेजकर मंजूरी की जानकारी दी।",
+   "body": [
+    "गोरखपुर लोकसभा क्षेत्र की सात सड़कों को चौड़ा और मजबूत करने के लिए केंद्र सरकार ने 261 करोड़ 27 लाख रुपये मंजूर किए हैं। केंद्रीय सड़क परिवहन मंत्री नितिन गडकरी ने सांसद रवि किशन को पत्र लिखकर इसकी जानकारी दी है।",
+    "यह पैसा केंद्रीय सड़क एवं बुनियादी ढांचा निधि यानी सीआरआईएफ से मिलेगा। इसका मकसद शहर और गांवों के बीच आने-जाने को आसान बनाना है।",
+    "रवि किशन ने प्रधानमंत्री नरेंद्र मोदी, मुख्यमंत्री योगी आदित्यनाथ और नितिन गडकरी का आभार जताया। उन्होंने कहा, \"सड़कों के चौड़ीकरण से आम लोगों का सफर आसान होगा।\" उनके मुताबिक इससे किसानों, व्यापारियों और युवाओं को भी फायदा मिलेगा।",
+    "हाल ही में केंद्र ने उत्तर प्रदेश की 51 सड़कों के लिए 2,057 करोड़ रुपये मंजूर किए थे। खबरों के मुताबिक, इस सूची में सबसे ज्यादा सात सड़कें गोरखपुर की हैं।",
+    "गोरखपुर में पिछले कुछ सालों में सड़कों पर काफी काम हुआ है। गोरखपुर-वाराणसी फोरलेन, जंगल कौड़िया-मोहद्दीपुर फोरलेन और बाईपास इसके उदाहरण हैं। ट्रांसपोर्ट नगर से पैडलेगंज तक छह लेन का फ्लाईओवर भी इन कामों में गिना जाता है।",
+    "सातों सड़कों में से हर एक पर कितना खर्च होगा और काम कब शुरू होगा, यह जानकारी अभी सामने नहीं आई है। मंजूरी के बाद आम तौर पर टेंडर निकाले जाते हैं और उसके बाद काम शुरू होता है। काम के दौरान इन रास्तों पर कुछ समय के लिए ट्रैफिक बदला जा सकता है।"
+   ]
+  },
+  "en": {
+   "headline": "Seven Gorakhpur roads to be widened as Centre clears Rs 261 crore",
+   "summary": "Union minister Nitin Gadkari informed MP Ravi Kishan of the approval in a letter.",
+   "body": [
+    "The central government has approved Rs 261.27 crore to widen and strengthen seven roads in the Gorakhpur Lok Sabha constituency. Union Road Transport Minister Nitin Gadkari has written to MP Ravi Kishan to inform him of this.",
+    "The money will come from the Central Road and Infrastructure Fund, or CRIF. The aim is to make travel between the city and the villages easier.",
+    "Ravi Kishan thanked Prime Minister Narendra Modi, Chief Minister Yogi Adityanath and Gadkari. He said wider roads would make journeys easier for ordinary people. He added that farmers, traders and young people would benefit as well.",
+    "The Centre recently cleared Rs 2,057 crore for 51 roads in Uttar Pradesh. According to reports, Gorakhpur has the most roads on that list, with seven.",
+    "A good deal of road work has been done in Gorakhpur over the past few years. Examples are the Gorakhpur-Varanasi four-lane road, the Jungle Kaudiya-Mohaddipur four-lane road and the bypass. The six-lane flyover from Transport Nagar to Paidleganj is also counted among these projects.",
+    "It is not yet known how much will be spent on each of the seven roads or when work will begin. Tenders are usually invited after approval, and construction starts after that. Traffic on these routes may be diverted for some time while the work is going on."
+   ]
+  },
+  "district": "Gorakhpur",
+  "division": "Gorakhpur",
+  "category": "Transport",
+  "importance": 3,
+  "photo": {
+   "url": "https://cms.patrika.com/wp-content/uploads/2026/12/IMG-20261228-WA0119.webp",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Patrika: seven road projects for Gorakhpur",
+    "url": "https://www.patrika.com/gorakhpur-news/gorakhpur-get-network-of-road-21346863"
+   },
+   {
+    "name": "Media24: Gorakhpur gets seven road projects",
+    "url": "https://media24news.in/?p=129399"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.918Z",
+  "id": "seven-gorakhpur-roads-to-be-widened-as-centre-clears-a7ddad"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "बांदा में योगी का सपा पर हमला, कहा- मंदिरों का पैसा कब्रिस्तान पर खर्च हुआ",
+   "summary": "तिंदवारी की सभा में मुख्यमंत्री ने कालिंजर किले और चित्रकूट के विकास की बात भी कही।",
+   "body": [
+    "मुख्यमंत्री योगी आदित्यनाथ ने सोमवार को बांदा की तिंदवारी विधानसभा सीट के मटौंध में जनसभा की। वे भाजपा की जन आशीर्वाद यात्रा में शामिल होने आए थे। सभा में उन्होंने समाजवादी पार्टी, बसपा और कांग्रेस पर हमला बोला।",
+    "योगी ने आरोप लगाया कि सपा सरकार में मंदिरों और युवाओं के टैबलेट के लिए रखा पैसा कब्रिस्तान की चारदीवारी पर खर्च किया गया। उन्होंने कहा, \"हिंदुस्तान को कब्रिस्तान की जरूरत नहीं है, कब्रिस्तान तो पाकिस्तान में जाएगा।\" उन्होंने अपने आरोप के साथ खर्च के आंकड़े दिए हों, ऐसा खबरों में नहीं है।",
+    "मुख्यमंत्री ने कहा कि कालिंजर किला, नीलकंठ महादेव मंदिर, चित्रकूट और महोबा के गोरखगिरि धाम को संवारा जा रहा है। उनका दावा है कि बुंदेलखंड में रंगदारी, अपहरण और जमीन पर कब्जे के मामले कम हुए हैं।",
+    "उन्होंने दोहराया कि जनवरी से मुफ्त राशन के साथ तेल, दाल और नमक भी मिलेगा। मुख्यमंत्री कमल योजना में महिलाओं के खाते में 31 दिसंबर को 10 हजार रुपये की किस्त भेजने की बात भी कही। उन्होंने लोगों से फॉर्म भरवाने के लिए किसी को पैसा न देने को कहा।",
+    "योगी ने बताया कि सेना के लिए तोपें झांसी और चित्रकूट में बनेंगी। झांसी में 56 हजार एकड़ का औद्योगिक इलाका दो साल में तैयार करने का लक्ष्य है।",
+    "सोमवार को ही वे झांसी में छात्राओं को स्कूटी देने के कार्यक्रम में भी गए थे। मंगलवार को उनका अयोध्या और आजमगढ़ का दौरा तय है।"
+   ]
+  },
+  "en": {
+   "headline": "In Banda, Yogi accuses SP of spending temple money on graveyards",
+   "summary": "At the Tindwari rally the Chief Minister also spoke of work on Kalinjar fort and Chitrakoot.",
+   "body": [
+    "Chief Minister Yogi Adityanath addressed a public meeting on Monday at Mataundh, in Banda's Tindwari assembly seat. He had come to join the BJP's Jan Ashirwad Yatra. At the meeting he attacked the Samajwadi Party, the BSP and the Congress.",
+    "Adityanath alleged that the SP government had spent money meant for temples and for tablets for young people on boundary walls for graveyards. \"India does not need graveyards, the graveyards will go to Pakistan,\" he said. Reports of the speech do not mention any spending figures to support the charge.",
+    "The Chief Minister said Kalinjar fort, the Neelkanth Mahadev temple, Chitrakoot and Gorakhgiri Dham in Mahoba were being restored. He claimed that extortion, kidnapping and land grabbing had come down in Bundelkhand.",
+    "He repeated that oil, pulses and salt would be given with free rations from January. He also said an instalment of Rs 10,000 would be sent to women's accounts on December 31 under the Chief Minister's Kamal scheme. He asked people not to pay anyone to fill in the form.",
+    "Adityanath said guns for the Army would be made in Jhansi and Chitrakoot. The target is to develop a 56,000-acre industrial area in Jhansi within two years.",
+    "Earlier on Monday he attended an event in Jhansi to give scooters to girl students. He is due to visit Ayodhya and Azamgarh on Tuesday."
+   ]
+  },
+  "district": "Banda",
+  "division": "Chitrakoot",
+  "category": "Politics",
+  "importance": 3,
+  "photo": {
+   "url": "https://lalluram.com/wp-content/uploads/2026/12/banda.jpeg",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Lalluram: Yogi's Banda rally",
+    "url": "https://lalluram.com/yogi-adityanath-banda-rally-bundelkhand-address/"
+   },
+   {
+    "name": "Times Now Navbharat: Yogi in Banda",
+    "url": "https://www.timesnowhindi.com/cities/yogi-adityanath-targets-opposition-in-banda-announces-free-ration-add-ons-and-womens-benefits-article-156734941"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.915Z",
+  "id": "in-banda-yogi-accuses-sp-of-spending-temple-money-c75178"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "मुरादाबाद में धक्का-मुक्की पर भड़के आजम खान, बोले- 'मुझे कुचल दें आप'",
+   "summary": "अगवानपुर के कार्यक्रम में सपा नेता ने मंच से शांति रखने को कहा और एकजुट रहने की अपील की।",
+   "body": [
+    "समाजवादी पार्टी के वरिष्ठ नेता आजम खान सोमवार को मुरादाबाद के अगवानपुर में एक कार्यक्रम के दौरान नाराज हो गए। भीड़ के शोर और धक्का-मुक्की पर उन्होंने मंच से ही कार्यकर्ताओं को टोका।",
+    "आजम खान ने कहा, \"मुझे कुचल दें आप... मैं तो दस बरस से कुचला ही जा रहा हूं।\" उन्होंने बताया कि तबीयत ठीक न होने और थकान के बाद भी वे लोगों से मिलने आए हैं। उन्होंने यह भी कहा कि अगर उनका आना पसंद नहीं है तो वे लौट जाएंगे।",
+    "उन्होंने कहा कि जिस समाज में अनुशासन नहीं होता, वह टिक नहीं सकता। उनके मुताबिक देश नाजुक दौर से गुजर रहा है और लोग एक साथ नहीं आए तो आगे और मुश्किल समय आ सकता है।",
+    "सपा नेता ने भाजपा पर भी हमला बोला। उन्होंने कहा कि जिस पार्टी के पास सदन में अपना बहुमत नहीं है, उसने दो दूसरे दलों के सहारे संविधान में बदलाव कर दिया। उन्होंने आज के हालात की तुलना अंग्रेजों के राज से की। यह उनका राजनीतिक आरोप है।",
+    "अपने भाषण में उन्होंने जेल में बिताए दिनों को याद किया और गंगा-जमुनी तहजीब की बात की। उन्होंने पार्टी नेतृत्व से कहा कि नेताओं की राजनीतिक उम्मीदों को कम न किया जाए।",
+    "कार्यक्रम यूसुफ मलिक ने कराया था। वे कांठ विधानसभा सीट से सपा का टिकट चाहते हैं। आजम खान इसमें मुख्य अतिथि थे। राज्य में 2027 के विधानसभा चुनाव के लिए दल इन दिनों उम्मीदवार तय कर रहे हैं।"
+   ]
+  },
+  "en": {
+   "headline": "'Go ahead and crush me': Azam Khan loses temper over jostling in Moradabad",
+   "summary": "The SP leader asked the crowd in Agwanpur to keep calm and urged people to stay united.",
+   "body": [
+    "Senior Samajwadi Party leader Azam Khan lost his temper at an event in Agwanpur in Moradabad on Monday. Upset by the noise and jostling in the crowd, he rebuked party workers from the stage.",
+    "\"Go ahead and crush me... I have been getting crushed for ten years,\" he said. He told them he had come to meet people even though he was unwell and tired. He added that he would go back if his presence was not welcome.",
+    "Khan said a community without discipline could not survive. He said the country was going through a delicate phase and that harder times could follow if people did not come together.",
+    "He attacked the BJP as well. He said a party that did not have a majority of its own in the House had changed the Constitution with the help of two other parties. He compared the present situation with British rule. This is his political allegation.",
+    "In his speech he recalled his days in jail and spoke of the shared Ganga-Jamuni culture. He asked the party leadership not to cut down the political hopes of its leaders.",
+    "The event was organised by Yusuf Malik, who is seeking the SP ticket for the Kanth assembly seat. Azam Khan was the chief guest. The remarks come as parties across the state are choosing their candidates for the 2027 assembly election."
+   ]
+  },
+  "district": "Moradabad",
+  "division": "Moradabad",
+  "category": "Politics",
+  "importance": 3,
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/28/azam-khan_5f959e204066d2d79444a3b02f9836fe.jpeg",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Amar Ujala: Azam Khan at Agwanpur",
+    "url": "https://www.amarujala.com/uttar-pradesh/moradabad/go-ahead-and-crush-me-i-have-been-getting-crushed-for-the-last-ten-years-azam-khan-2026-12-28"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.913Z",
+  "id": "go-ahead-and-crush-me-azam-khan-loses-temper-ce0056"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "यूपी चुनाव: भाजपा ने बनाई चुनाव प्रबंधन समिति, अरुण सिंह संयोजक",
+   "summary": "जेपीएस राठौर समेत चार नेताओं को सह-संयोजक बनाया गया है, इससे पहले चुनाव समिति बन चुकी है।",
+   "body": [
+    "भाजपा ने 2027 के उत्तर प्रदेश विधानसभा चुनाव के लिए चुनाव प्रबंधन समिति बना दी है। पार्टी के वरिष्ठ नेता अरुण सिंह को इसका संयोजक बनाया गया है। इसकी घोषणा सोमवार को हुई।",
+    "समिति में चार सह-संयोजक भी रखे गए हैं। इनमें राज्य सरकार के मंत्री जेपीएस राठौर और वाराणसी के पूर्व महापौर कौशलेंद्र पटेल हैं। भाजपा के प्रदेश उपाध्यक्ष देवेश कोरी और पूर्व राज्य मंत्री मीना चौबे को भी यह जिम्मेदारी मिली है।",
+    "अरुण सिंह भाजपा के राष्ट्रीय महामंत्री रह चुके हैं। ऐसी समिति आम तौर पर चुनाव के दौरान प्रचार, सभाओं और कार्यकर्ताओं के काम में तालमेल देखती है।",
+    "पार्टी इससे पहले कोर कमेटी और प्रदेश चुनाव समिति बना चुकी है। चुनाव समिति 16 दिसंबर को घोषित हुई थी। उसमें मुख्यमंत्री योगी आदित्यनाथ, प्रदेश अध्यक्ष पंकज चौधरी और दोनों उप मुख्यमंत्री केशव प्रसाद मौर्य और ब्रजेश पाठक शामिल हैं।",
+    "उत्तर प्रदेश विधानसभा में 403 सीटें हैं। भाजपा 2022 की जीत दोहराना चाहती है और इन दिनों अलग-अलग इलाकों में जन आशीर्वाद यात्रा निकाल रही है। दूसरी तरफ समाजवादी पार्टी और कांग्रेस के बीच सीटों के बंटवारे पर बात चल रही है। कांग्रेस नेता प्रियंका गांधी ने कहा है कि उन्हें सपा के जवाब का इंतजार है। बसपा अब तक 101 उम्मीदवारों के नाम घोषित कर चुकी है। भाजपा के सहयोगी दल भी सीटों को लेकर अपनी मांगें रख रहे हैं।"
+   ]
+  },
+  "en": {
+   "headline": "UP polls: BJP forms election management committee, Arun Singh is convener",
+   "summary": "Four leaders including minister JPS Rathore are co-conveners, and an election committee is already in place.",
+   "body": [
+    "The BJP has set up an election management committee for the 2027 Uttar Pradesh assembly election. Senior leader Arun Singh has been made its convener. The announcement came on Monday.",
+    "The committee also has four co-conveners. They are state minister JPS Rathore, former Varanasi mayor Kaushalendra Patel, the BJP's state vice-president Devesh Kori and former minister of state Meena Chaubey.",
+    "Arun Singh has served as the party's national general secretary. Such a committee usually coordinates campaigning, public meetings and the work of party workers during an election.",
+    "The party had earlier formed a core committee and a state election committee. The latter was announced on December 16. Its members include Chief Minister Yogi Adityanath, state president Pankaj Chaudhary and the two deputy chief ministers, Keshav Prasad Maurya and Brajesh Pathak.",
+    "The Uttar Pradesh assembly has 403 seats. The BJP wants to repeat its 2022 win and is taking its Jan Ashirwad Yatra through different regions of the state. On the other side, the Samajwadi Party and the Congress are discussing how to share seats. Congress leader Priyanka Gandhi has said she is waiting for the SP's reply. The BSP has named 101 candidates so far. The BJP's allies have also been putting forward their demands for seats."
+   ]
+  },
+  "district": "Lucknow",
+  "division": "Lucknow",
+  "category": "Politics",
+  "importance": 3,
+  "photo": {
+   "url": "https://static.newstrack.com/h-upload/2026/12/28/2077466-1200-720-2026-12-28t230847660.jpg",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Newstrack: BJP election management committee",
+    "url": "https://newstrack.com/uttar-pradesh/bjp-up-election-management-committee-arun-singh-appointed-convener-658616"
+   },
+   {
+    "name": "India TV Hindi: BJP election management committee",
+    "url": "https://www.indiatv.in/uttar-pradesh/bjp-announced-election-management-committee-arun-singh-appointed-as-convener-for-up-elections-2027-2026-12-28-1262020"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.911Z",
+  "id": "up-polls-bjp-forms-election-management-committee-arun-singh-0a73a7"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "दो साल से लापता बेटी की तलाश में कानपुर पुलिस दफ्तर पहुंचे माता-पिता",
+   "summary": "दंपती ने गले में मुख्यमंत्री की तस्वीर टांगकर धरना दिया, जांच अब बिल्हौर क्राइम ब्रांच को दी गई।",
+   "body": [
+    "कानपुर में एक बुजुर्ग दंपती सोमवार को पुलिस आयुक्त के दफ्तर के गेट पर धरने पर बैठ गए। उनकी 26 साल की बेटी आकांक्षा दुबे दो साल से ज्यादा समय से लापता है। परिवार का कहना है कि उसकी तलाश ठहर गई है।",
+    "पिता राकेश दुबे बिल्हौर इलाके के रहने वाले हैं। वे पत्नी और दूसरी बेटी के साथ आए थे। तीनों ने गले में मुख्यमंत्री योगी आदित्यनाथ की तस्वीर टांग रखी थी। दंपती ने कहा कि अब तक उन्हें सिर्फ जांच का भरोसा मिला है।",
+    "पुलिस आयुक्त रघुबीर लाल ने परिवार से मुलाकात की। उन्होंने बिल्हौर पुलिस से तुरंत बात की और मामला बिल्हौर की क्राइम ब्रांच को सौंप दिया। उन्होंने कहा कि आकांक्षा की तलाश तेज की जाएगी।",
+    "आकांक्षा अगस्त 2024 में शिवराजपुर के खेरेश्वर सरैया घाट पर दीपदान के लिए गई थीं। सीसीटीवी में वे दोपहर करीब 2:20 बजे घाट की तरफ जाती दिखीं। करीब तीन बजे वे नीले रंग के ई-रिक्शा से लौटती नजर आईं। कुछ मिनट बाद वही ई-रिक्शा खाली दिखा। इसके बाद उनका पता नहीं चला।",
+    "परिवार ने अक्टूबर 2024 में शिवराजपुर थाने में मुकदमा दर्ज कराया था। पुलिस ने दो दर्जन से ज्यादा लोगों से पूछताछ की, पर कोई सुराग नहीं मिला। परिवार पहले भी धरना दे चुका है। अगर किसी को आकांक्षा के बारे में कोई जानकारी हो तो वह 112 या नजदीकी थाने को बता सकता है।"
+   ]
+  },
+  "en": {
+   "headline": "Parents of woman missing for two years sit outside Kanpur police office",
+   "summary": "The couple wore the Chief Minister's picture around their necks, and the case has now gone to the Bilhaur crime branch.",
+   "body": [
+    "An elderly couple sat in protest at the gate of the police commissioner's office in Kanpur on Monday. Their daughter Akanksha Dubey, 26, has been missing for more than two years. The family says the search for her has stalled.",
+    "Her father, Rakesh Dubey, lives in the Bilhaur area. He came with his wife and another daughter. All three wore a picture of Chief Minister Yogi Adityanath around their necks. The couple said all they had received so far was a promise of an inquiry.",
+    "Police Commissioner Raghubir Lal met the family. He spoke to the Bilhaur police at once and handed the case to the crime branch there. He said the search for Akanksha would be stepped up.",
+    "In August 2024 Akanksha went to the Khereshwar Saraiya ghat in Shivrajpur to offer lamps. CCTV footage shows her going towards the ghat at about 2.20 pm. At around 3 pm she was seen returning in a blue e-rickshaw. A few minutes later the same e-rickshaw was seen empty. There has been no trace of her since.",
+    "The family registered a case at the Shivrajpur police station in October 2024. Police questioned more than two dozen people but found no lead. The family has staged a protest before as well. Anyone with information about Akanksha can call 112 or contact the nearest police station."
+   ]
+  },
+  "district": "Kanpur Nagar",
+  "division": "Kanpur",
+  "category": "Civic",
+  "importance": 3,
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/28/thharana-para-btha-thapata_298bf70707c6f2f1c399c7398f0c61d7.jpeg",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Amar Ujala: couple at Kanpur police commissioner's office",
+    "url": "https://www.amarujala.com/uttar-pradesh/kanpur/couple-arrives-at-police-commissioner-s-office-wearing-portraits-of-the-chief-minister-around-their-necks-2026-12-28"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.908Z",
+  "id": "parents-of-woman-missing-for-two-years-sit-outside-db7969"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "वाराणसी में चीनी मांझे से चार घायल, बाइक सवार के गले में छह टांके",
+   "summary": "पुलिस ने प्रतिबंधित मांझा बेचने के आरोप में 65 साल के दुकानदार को पकड़ा है।",
+   "body": [
+    "वाराणसी में प्रतिबंधित चीनी मांझे से रविवार को चार लोग घायल हो गए। इनमें एक बाइक सवार का गला कट गया और डॉक्टरों को छह टांके लगाने पड़े। पुलिस ने मांझा बेचने के आरोप में एक दुकानदार को गिरफ्तार किया है।",
+    "नई सड़क के रहने वाले अरशद जमाल खान बाइक से चेतगंज से बेनिया की तरफ जा रहे थे। रास्ते में मांझा उनके गले में फंस गया। उन्हें मंडलीय अस्पताल ले जाया गया।",
+    "तीन और लोग भी अस्पताल पहुंचे। इनमें एक पुरुष और एक महिला की उंगलियां कट गई थीं। एक और व्यक्ति की गर्दन के एक तरफ चोट थी। सभी का अस्पताल में इलाज किया गया।",
+    "पुलिस ने गोलाघाट के दुकानदार काजिम हुसैन को गिरफ्तार किया है। उनकी उम्र 65 साल है। पुलिस के मुताबिक वह अपनी दुकान पर मांझा रखकर ग्राहकों को बेच रहे थे। एक जगह से चार किलो मांझा मिला। दूसरी जगह एक बोरे से मांझे के आठ अंटे बरामद हुए। थाना प्रभारी रवींद्र सिंह ने गिरफ्तारी की पुष्टि की है।",
+    "मकर संक्रांति करीब आने के साथ पतंगबाजी बढ़ जाती है। नायलॉन जैसे धागे से बना यह मांझा आसानी से टूटता नहीं है और गले या हाथ को गहरा काट सकता है। पक्षियों के लिए भी यह जानलेवा है। बाइक चलाते समय हेलमेट पहनें, गले पर मफलर या कपड़ा लपेटें और रफ्तार कम रखें। कहीं यह मांझा बिकता दिखे तो 112 पर सूचना दें।"
+   ]
+  },
+  "en": {
+   "headline": "Four hurt by Chinese kite string in Varanasi, biker gets six stitches in neck",
+   "summary": "Police have arrested a 65-year-old shopkeeper on the charge of selling the banned string.",
+   "body": [
+    "Four people were injured by banned Chinese kite string in Varanasi on Sunday. One of them, a man on a motorcycle, was cut on the neck and needed six stitches. Police have arrested a shopkeeper on the charge of selling the string.",
+    "Arshad Jamal Khan, who lives in Nai Sadak, was riding from Chetganj towards Benia when the string caught him around the neck. He was taken to the divisional hospital.",
+    "Three more people came to the hospital. A man and a woman had cuts on their fingers, and another man was hurt on the side of his neck. All of them were treated there.",
+    "Police have arrested Kazim Hussain, 65, a shopkeeper from Golaghat. They say he kept the string at his shop and sold it to customers. Four kilograms of it was found in one place. Eight reels were recovered from a sack in another. Station in-charge Ravindra Singh confirmed the arrest.",
+    "Kite flying picks up as Makar Sankranti approaches. This string is made of nylon-like thread that does not snap easily, and it can cut deep into the neck or hands. It is deadly for birds as well. When riding a motorcycle, wear a helmet, wrap a muffler or cloth around your neck and keep your speed down. If you see this string on sale, inform the police on 112."
+   ]
+  },
+  "district": "Varanasi",
+  "division": "Varanasi",
+  "category": "Crime",
+  "importance": 3,
+  "photo": {
+   "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqheoap5cQgqtEXBphVq5YhTV980LajuyA3rJYKH6fhCV8fGn-h8cpWwlgRKgTlznTPeNrcS2yruYpWQ1wabXoPDs-KlXGN7WvkHQRDdUXfTwqScCvnyyXtGMm-gEy7YPg6l8JYJG5sLiHgMH_JCQHCo7smUTmgMw3zTxNCGS1XeXznorUPAf7qQnipm5e/w1600/WhatsApp%20Image%202026-12-28%20at%2015.19.05.jpeg",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "KTV Varanasi: Chinese kite string injures four",
+    "url": "https://www.ktvvaranasi.com/2026/12/Havoc%20caused%20by%20Chinese%20kite%20string%20in%20Varanasi%20four%20people%20injured%20one%20shopkeeper%20arrested.html"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.906Z",
+  "id": "four-hurt-by-chinese-kite-string-in-varanasi-biker-ca634e"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "मेरठ: चलती कार की छत पर नहाने वाले तीन युवक गिरफ्तार, गाड़ी जब्त",
+   "summary": "वीडियो रविवार को वायरल हुआ था, युवकों ने पुलिस से कहा कि लाइक और फॉलोअर के लिए ऐसा किया।",
+   "body": [
+    "मेरठ के परीक्षितगढ़ इलाके में चलती कार की छत पर बैठकर नहाने का वीडियो वायरल होने के बाद पुलिस ने तीन युवकों को गिरफ्तार किया है। उनकी कार भी जब्त कर ली गई है।",
+    "वीडियो रविवार को सोशल मीडिया पर फैला था। इसमें कड़ाके की ठंड में एक युवक कार की छत पर बैठा दिखता है। उसके पास बाल्टी और मग है और वह चलती गाड़ी पर नहा रहा है। साथ में कुछ बाइक सवार भी चलते नजर आते हैं।",
+    "पहले खबर आई थी कि युवक ने 5,100 रुपये की शर्त जीतने के लिए ऐसा किया। पुलिस पूछताछ में युवकों ने कहा कि वे सोशल मीडिया पर लाइक और फॉलोअर बढ़ाना चाहते थे।",
+    "सोमवार को पुलिस ने शेरपुरा के साजिद, शाहिद और विकास को पकड़ा। तीनों पर शांति भंग करने की धारा में कार्रवाई की गई है। सीओ सदर देहात सौम्या सिंह ने कहा कि तेज रफ्तार सड़क पर ऐसे स्टंट से बड़ा हादसा हो सकता था। इससे युवकों के साथ सड़क पर चल रहे दूसरे लोगों की जान भी खतरे में पड़ी।",
+    "चलती गाड़ी की छत पर बैठना या सड़क पर स्टंट करना कानून के खिलाफ है। इसमें चालान के साथ गाड़ी भी जब्त हो सकती है। सर्दियों में बारिश और कोहरे से सड़कें फिसलन भरी रहती हैं और ऐसे में खतरा और बढ़ जाता है। ऐसा कोई स्टंट होता दिखे तो 112 पर पुलिस को बताया जा सकता है।"
+   ]
+  },
+  "en": {
+   "headline": "Meerut: Three held for bathing on roof of moving car, vehicle seized",
+   "summary": "The video went viral on Sunday, and the men told police they did it for likes and followers.",
+   "body": [
+    "Police in Meerut have arrested three men after a video showed one of them bathing on the roof of a moving car in the Parikshitgarh area. Their car has been seized too.",
+    "The video spread on social media on Sunday. It shows a young man sitting on the roof of a car in biting cold. He has a bucket and a mug and is bathing as the vehicle moves. Some motorcyclists can be seen riding alongside.",
+    "Earlier reports said he had done it to win a bet of Rs 5,100. When questioned by police, the men said they wanted more likes and followers on social media.",
+    "On Monday police caught Sajid, Shahid and Vikas, all from Sherpura. Action has been taken against the three for breach of peace. Circle Officer (Sadar Dehat) Saumya Singh said such a stunt on a fast road could have led to a major accident. It put the lives of the men and of other people on the road at risk.",
+    "Sitting on the roof of a moving vehicle or performing stunts on the road is against the law. It can lead to a fine and the vehicle can be seized as well. Rain and fog make roads slippery in winter, and the danger is then even greater. Anyone who sees such a stunt can inform the police on 112."
+   ]
+  },
+  "district": "Meerut",
+  "division": "Meerut",
+  "category": "Crime",
+  "importance": 2,
+  "photo": {
+   "url": "https://royalbulletin.in/media-webp/2026-12/screenshot-2026-12-28-131346.png",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Royal Bulletin: Meerut car roof bath",
+    "url": "https://royalbulletin.in/uttar-pradesh/meerut/young-man-bathed-on-the-roof-of-a-moving-car/article-275008"
+   },
+   {
+    "name": "Amar Ujala: three youths arrested",
+    "url": "https://www.amarujala.com/uttar-pradesh/meerut/three-youths-arrested-for-bathing-on-a-moving-car-meerut-news-c-72-1-mct1011-165168-2026-12-28"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.904Z",
+  "id": "meerut-three-held-for-bathing-on-roof-of-moving-17ed2d"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "बुलंदशहर में किसान की हत्या, बेटी और उसका दोस्त हिरासत में",
+   "summary": "पहासू इलाके के गांव में शव बोरे में मिला, बेटे ने भी अपनी बहन पर आरोप लगाया है।",
+   "body": [
+    "बुलंदशहर के पहासू थाना इलाके के खंदार गांव में 55 साल के किसान चंद्रपाल की हत्या कर दी गई। उनका शव एक बोरे में मिला। पुलिस ने उनकी बेटी और गांव के ही एक युवक ललित को हिरासत में लिया है।",
+    "घटना रविवार रात करीब साढ़े 12 बजे की बताई गई है। पुलिस के मुताबिक चंद्रपाल घर के बाहर सो रहे थे। नींद खुली तो उन्होंने पास के खाली प्लॉट में बेटी को ललित के साथ देखा। उन्होंने इसका विरोध किया और झगड़ा शुरू हो गया।",
+    "आरोप है कि ललित ने उनके सिर पर भारी चीज से वार किया। इसके बाद दोनों ने उनका गला दबा दिया और शव को बोरे में रख दिया। जब वे बोरा वहां से ले जा रहे थे, तब एक पड़ोसी की नजर पड़ गई। ललित बोरा छोड़कर भाग गया और बेटी घर लौट गई।",
+    "सूचना मिलने पर पुलिस गांव पहुंची और परिवार से पूछताछ की। पुलिस का कहना है कि बेटी ने घटना की बात मानी और उसकी जानकारी पर ललित को पकड़ा गया। चंद्रपाल के बेटे नरेंद्र सिंह ने भी अपनी बहन और ललित पर हत्या का आरोप लगाया है।",
+    "एसपी देहात अंतरिक्ष जैन ने बताया कि फोरेंसिक टीम ने मौके से सबूत जुटाए हैं और दोनों से पूछताछ चल रही है। पोस्टमार्टम रिपोर्ट और जांच के आधार पर आगे की कार्रवाई होगी। पुलिस के सामने दिए गए बयान को अदालत में सबूतों से साबित करना जरूरी होता है। इसलिए अभी ये सिर्फ आरोप हैं।"
+   ]
+  },
+  "en": {
+   "headline": "Farmer killed in Bulandshahr, daughter and her friend in custody",
+   "summary": "The body was found in a sack in a village in the Pahasu area, and the man's son has also accused his sister.",
+   "body": [
+    "Chandrapal, a 55-year-old farmer, was killed in Khandar village in the Pahasu police station area of Bulandshahr. His body was found in a sack. Police have detained his daughter and Lalit, a young man from the same village.",
+    "The incident is said to have taken place at around 12.30 am on Sunday night. According to police, Chandrapal was sleeping outside his house. When he woke up he saw his daughter with Lalit on an empty plot nearby. He objected, and a fight broke out.",
+    "Lalit is alleged to have hit him on the head with a heavy object. The two are then accused of strangling him and putting the body in a sack. A neighbour noticed them as they were carrying it away. Lalit left the sack and ran, and the daughter went back home.",
+    "Police reached the village after being informed and questioned the family. They say the daughter admitted to what had happened and that Lalit was caught on the basis of what she told them. Chandrapal's son Narendra Singh has also accused his sister and Lalit of the murder.",
+    "Superintendent of Police (Rural) Antriksh Jain said a forensic team had collected evidence at the scene and both were being questioned. Further action will depend on the post-mortem report and the investigation. A statement made to the police has to be backed by evidence in court, so these remain allegations for now."
+   ]
+  },
+  "district": "Bulandshahr",
+  "division": "Meerut",
+  "category": "Crime",
+  "importance": 3,
+  "photo": {
+   "url": "https://media.assettype.com/navbharatlive%2F2026-12-28%2Fcvxnyna4%2FFather-Murder.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&mode=crop",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Navbharat Live: Bulandshahr Pahasu murder",
+    "url": "https://navbharatlive.com/uttar-pradesh/lucknow/bulandshahr-pahasu-daughter-boyfriend-father-murder-rhv05"
+   },
+   {
+    "name": "Lalluram: Bulandshahr farmer killed",
+    "url": "https://lalluram.com/bulandshahr-daughter-kills-father-with-boyfriend-pahasu-up/"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.901Z",
+  "id": "farmer-killed-in-bulandshahr-daughter-and-her-friend-in-149a00"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "सोनभद्र में कार से 423 किलो गांजा पकड़ा, नोएडा ले जा रहे दो गिरफ्तार",
+   "summary": "पुलिस ने इसकी कीमत करीब 2.12 करोड़ रुपये बताई है, माल सीट हटाकर बोरों में छिपाया गया था।",
+   "body": [
+    "सोनभद्र पुलिस ने एक कार से करीब 423 किलो गांजा पकड़ा है। पुलिस के मुताबिक इसकी कीमत लगभग 2.12 करोड़ रुपये है। इसे बेचने के लिए नोएडा ले जाया जा रहा था। दो लोगों को गिरफ्तार किया गया है।",
+    "यह कार्रवाई रॉबर्ट्सगंज कोतवाली पुलिस और एसओजी की टीम ने मिलकर की। टीम ने शक्तिनगर-वाराणसी मार्ग पर लोढ़ी के पास घसिया बस्ती में लाल रंग की एमजी हेक्टर कार रोकी। कार की सीट हटाकर वहां दस बोरों में गांजा छिपाया गया था। कार का रजिस्ट्रेशन नोएडा का है।",
+    "गिरफ्तार लोगों के नाम अखिलेश कुमार सरोज और इंद्र कुमार बताए गए हैं। अखिलेश प्रतापगढ़ के रहने वाले हैं। इंद्र कुमार मूल रूप से बिहार के सारण के हैं और गौतमबुद्ध नगर की खोड़ा कॉलोनी में रहते हैं।",
+    "पुलिस का कहना है कि पूछताछ में दोनों ने नोएडा के एक व्यक्ति के इशारे पर काम करने की बात कही। उन्हें रास्ते में कोड वाले संदेश के जरिए पैसा मिलता था। गांजा कहां से खरीदा गया, इस पर अलग-अलग जानकारी है। एक जगह छत्तीसगढ़ के अंबिकापुर का नाम आया है और दूसरी जगह ओडिशा का।",
+    "पुलिस ने कार, दो मोबाइल फोन और 200 रुपये भी जब्त किए हैं। कार की कीमत करीब 26 लाख रुपये बताई गई है। दोनों पर नशीले पदार्थों से जुड़े कानून एनडीपीएस एक्ट के तहत मुकदमा दर्ज हुआ है। अपर पुलिस अधीक्षक अनूप कुमार ने बताया कि पूरे नेटवर्क की जांच की जा रही है।"
+   ]
+  },
+  "en": {
+   "headline": "423 kg cannabis found in car in Sonbhadra, two held on way to Noida",
+   "summary": "Police put its value at about Rs 2.12 crore and say it was hidden in sacks where a seat had been removed.",
+   "body": [
+    "Police in Sonbhadra have seized about 423 kg of cannabis from a car. They say it is worth about Rs 2.12 crore and was being taken to Noida for sale. Two men have been arrested.",
+    "The operation was carried out by the Robertsganj police and the Special Operations Group. The team stopped a red MG Hector at Ghasiya Basti near Lodhi on the Shaktinagar-Varanasi road. A seat had been taken out and the cannabis hidden there in ten sacks. The car is registered in Noida.",
+    "The arrested men have been named as Akhilesh Kumar Saroj and Indra Kumar. Akhilesh is from Pratapgarh. Indra Kumar is originally from Saran in Bihar and lives in Khoda Colony in Gautam Buddh Nagar.",
+    "Police say the two told them during questioning that they were working for a man in Noida. They were given money along the way through coded messages. There are differing accounts of where the cannabis was bought. One names Ambikapur in Chhattisgarh and another Odisha.",
+    "Police have also seized the car, two mobile phones and Rs 200 in cash. The car is said to be worth about Rs 26 lakh. A case has been registered against the two under the NDPS Act, the law on narcotic drugs. Additional Superintendent of Police Anup Kumar said the whole network was being investigated."
+   ]
+  },
+  "district": "Sonbhadra",
+  "division": "Mirzapur",
+  "category": "Crime",
+  "importance": 3,
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/28/gaja-tasakara-ka-garafatara-aarapa_ff427b7b6cfbfd5d48742447f9beeb1d.jpeg",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Amar Ujala: Sonbhadra cannabis seizure",
+    "url": "https://www.amarujala.com/uttar-pradesh/sonebhadra/sonbhadra-cannabis-2-crore-12-lakha-smuggled-noida-hidden-under-seats-car-operation-carried-behest-pintu-2026-12-28"
+   },
+   {
+    "name": "Aaj Tak: Sonbhadra ganja racket",
+    "url": "https://www.aajtak.in/uttar-pradesh/story/sonbhadra-major-ganja-smuggling-racket-revealed-cannabis-worth-2-crore-rupees-seized-two-arrested-lcln-dskc-2733322-2026-12-28"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.899Z",
+  "id": "423-kg-cannabis-found-in-car-in-sonbhadra-two-8c4074"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "अलीगढ़: नाले में गिरी स्कॉर्पियो, वृंदावन जा रही ट्रेनी पायलट की मौत",
+   "summary": "26 साल की दीक्षा राजस्थान के भीलवाड़ा की थीं और अलीगढ़ एयरपोर्ट पर उड़ान की ट्रेनिंग ले रही थीं।",
+   "body": [
+    "अलीगढ़ में रविवार रात एक स्कॉर्पियो बेकाबू होकर नाले में पलट गई। हादसे में 26 साल की ट्रेनी पायलट दीक्षा की मौत हो गई। उनके साथी अंकित घायल हैं। दोनों घूमने के लिए वृंदावन जा रहे थे।",
+    "हादसा रात करीब 12 बजे मडराक थाना इलाके में दौलरा गांव के पास हुआ। उस समय हल्की बारिश शुरू हो चुकी थी। अंकित ने बताया कि अचानक एक कुत्ता गाड़ी के सामने आ गया। उसे बचाने की कोशिश में गाड़ी नाले में जा गिरी।",
+    "अंकित के मुताबिक, वे खिड़की से बाहर निकले और शोर मचाकर गांव वालों को बुलाया। दोनों को बाहर निकालने में करीब आधा घंटा लगा। गांव के लोग उन्हें बाइक से अस्पताल ले गए, जहां डॉक्टरों ने दीक्षा को मृत बता दिया।",
+    "दीक्षा राजस्थान के भीलवाड़ा की रहने वाली थीं। उन्होंने एमबीए किया था और हैदराबाद की एक कंपनी में काम करती थीं। करीब डेढ़ साल पहले उन्होंने पायलट बनने के लिए नौकरी छोड़ दी थी। वे करीब दो महीने पहले भिवानी से अलीगढ़ आई थीं और यहां एक निजी संस्था से ट्रेनिंग ले रही थीं। अंकित हरियाणा के रोहतक के हैं।",
+    "पुलिस को रात में हादसे की सूचना नहीं दी गई थी। सोमवार सुबह करीब साढ़े 11 बजे नाले में खाली गाड़ी पड़ी होने की खबर मिली। इसके बाद क्रेन से गाड़ी निकलवाई गई और परिवार को बताया गया। सीओ इगलास संजीव शर्मा ने कहा कि पोस्टमार्टम कराया गया है और हर पहलू की जांच हो रही है। परिवार शिकायत देगा तो आगे कार्रवाई होगी।"
+   ]
+  },
+  "en": {
+   "headline": "Aligarh: Trainee pilot heading to Vrindavan dies as Scorpio falls into drain",
+   "summary": "Diksha, 26, was from Bhilwara in Rajasthan and was learning to fly at Aligarh airport.",
+   "body": [
+    "A Scorpio went out of control and overturned into a drain in Aligarh on Sunday night. Trainee pilot Diksha, 26, died in the accident. Her companion Ankit is injured. The two were on their way to visit Vrindavan.",
+    "It happened at around midnight near Daulara village in the Mandrak police station area. Light rain had started by then. Ankit said a dog suddenly came in front of the vehicle, and that it fell into the drain as they tried to avoid the animal.",
+    "He said he got out through a window and shouted for villagers to come. It took about half an hour to bring both of them out. Villagers took them to hospital on a motorcycle, where doctors declared Diksha dead.",
+    "Diksha was from Bhilwara in Rajasthan. She had an MBA and used to work for a company in Hyderabad. She gave up the job about a year and a half ago to become a pilot. She had moved from Bhiwani to Aligarh about two months ago and was training with a private institute here. Ankit is from Rohtak in Haryana.",
+    "Police were not told about the accident that night. At around 11.30 am on Monday they received word of an empty vehicle lying in a drain. It was then pulled out with a crane and the family was informed. Circle Officer (Iglas) Sanjeev Sharma said a post-mortem had been done and every aspect was being looked into. Further action will be taken if the family lodges a complaint."
+   ]
+  },
+  "district": "Aligarh",
+  "division": "Aligarh",
+  "category": "Crime",
+  "importance": 3,
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/28/tarana-payalta-thakashha-kashhatagarasata-sakarapaya_720e486bcf2747cb2fd9a4654a02ca8d.jpeg",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Amar Ujala: Scorpio falls into drain, trainee pilot dies",
+    "url": "https://www.amarujala.com/uttar-pradesh/aligarh/scorpio-falls-into-a-drain-trainee-pilot-dies-2026-12-28"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.896Z",
+  "id": "aligarh-trainee-pilot-heading-to-vrindavan-dies-as-scorpio-e77132"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "बरेली चाकू हमला: भाई के बाद घायल बहन की भी मौत, रिश्तेदार हिरासत में",
+   "summary": "दोनों नवाबगंज में अपनी ननिहाल आए थे, पुलिस के मुताबिक आरोपी से पूछताछ चल रही है।",
+   "body": [
+    "बरेली के नवाबगंज इलाके में सोमवार को हुए चाकू हमले में घायल किशोरी ने भी दम तोड़ दिया। उसके छोटे भाई की मौत मौके पर ही हो गई थी। इस तरह हमले में दोनों भाई-बहन की जान चली गई।",
+    "हमला सोमवार दोपहर एक गांव में हुआ। दोनों बच्चे करीब पांच दिन पहले अपनी ननिहाल आए थे। घायल किशोरी को पहले पास के सरकारी अस्पताल ले जाया गया। वहां से उसे जिला अस्पताल भेजा गया, जहां इलाज के दौरान उसकी मौत हो गई।",
+    "आरोपी प्रमोद बच्चों का रिश्तेदार है और पुलिस की हिरासत में है। शुरुआती जानकारी में सामने आया है कि वह किशोरी से एकतरफा लगाव रखता था। सोमवार को पहले उसकी लड़के से कहासुनी हुई और फिर उसने हमला कर दिया। बताया गया कि इसके बाद वह छत पर चढ़ गया और उसने खुद 112 पर फोन करके पुलिस को बुलाया।",
+    "वरिष्ठ पुलिस अधीक्षक अनुराग आर्य ने बताया कि आरोपी से पूछताछ की जा रही है। परिवार की लिखित शिकायत मिलते ही मुकदमा दर्ज होगा। पुलिस उसका पुराना रिकॉर्ड भी देख रही है। एसएसपी ने कहा कि अदालत से कड़ी से कड़ी सजा दिलाने की कोशिश होगी।",
+    "दोनों बच्चों की उम्र को लेकर अलग-अलग जानकारी आई है। नाबालिग होने के कारण उनकी पहचान नहीं बताई जा रही है। अगर कोई किसी लड़की का पीछा करे या उसे परेशान करे तो 1090 पर शिकायत की जा सकती है। बच्चों की मदद के लिए 1098 और आपात स्थिति में 112 नंबर है।"
+   ]
+  },
+  "en": {
+   "headline": "Bareilly knife attack: Injured sister also dies after brother, relative in custody",
+   "summary": "The two were visiting their mother's family in Nawabganj, and police say the accused is being questioned.",
+   "body": [
+    "The teenage girl injured in Monday's knife attack in Bareilly's Nawabganj area has also died. Her younger brother had died on the spot. The attack has thus taken the lives of both siblings.",
+    "It took place in a village on Monday afternoon. The two had come to their mother's family home about five days earlier. The girl was first taken to a nearby government hospital and then referred to the district hospital, where she died during treatment.",
+    "The accused, Pramod, is a relative of the children and is in police custody. Early information suggests he had a one-sided attachment to the girl. On Monday he first argued with the boy and then attacked. He is said to have climbed onto the roof afterwards and called the police himself on 112.",
+    "Senior Superintendent of Police Anurag Arya said the accused was being questioned. A case will be registered as soon as the family gives a written complaint. Police are also looking into his past record. The officer said they would press for the strictest punishment in court.",
+    "Reports differ on the ages of the two children. They are not being identified because they were minors. Anyone who sees a girl being followed or harassed can complain on 1090. The number to call for help for children is 1098, and for emergencies it is 112."
+   ]
+  },
+  "district": "Bareilly",
+  "division": "Bareilly",
+  "category": "Crime",
+  "importance": 4,
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/28/ssp_1352b3bb29ba8ea415dce69b635d14a3.jpeg",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Amar Ujala: Bareilly double murder",
+    "url": "https://www.amarujala.com/uttar-pradesh/bareilly/bareilly-double-murder-uncle-kills-minor-nephew-niece-one-sided-attachment-2026-12-28"
+   },
+   {
+    "name": "Varta24 (Bhasha): siblings killed in Bareilly",
+    "url": "https://www.varta24live.com/state/--737908"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.892Z",
+  "id": "bareilly-knife-attack-injured-sister-also-dies-after-brother-81a815"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "नोएडा प्राधिकरण पर किसानों का प्रदर्शन, 70 से ज्यादा हिरासत में",
+   "summary": "81 गांवों के किसान दफ्तर के गेट पर ताला लगाने पहुंचे थे, पुलिस से धक्का-मुक्की हुई।",
+   "body": [
+    "नोएडा प्राधिकरण के सेक्टर-96 वाले मुख्य दफ्तर पर सोमवार को 81 गांवों के किसानों ने प्रदर्शन किया। किसानों ने मुख्य गेट पर ताला लगाने की कोशिश की। पुलिस ने रोका तो दोनों तरफ से धक्का-मुक्की हुई। इसके बाद 70 से ज्यादा लोगों को हिरासत में ले लिया गया।",
+    "हिरासत में लिए गए लोगों में भारतीय किसान परिषद के अध्यक्ष सुखबीर खलीफा और किसान नेता रूपेश वर्मा भी हैं। इनमें 20 से ज्यादा महिलाएं बताई गई हैं। सभी को बसों से पुलिस लाइन ले जाया गया। खबरों के मुताबिक, धक्का-मुक्की के दौरान एक महिला बेहोश हो गई।",
+    "किसानों ने तालाबंदी का एलान पहले ही कर दिया था, इसलिए वहां करीब 200 पुलिसकर्मी तैनात थे। दफ्तर के आसपास बैरिकेड लगाए गए थे।",
+    "किसानों की मुख्य मांग है कि जिनकी जमीन ली गई, उन्हें 10 फीसदी विकसित प्लॉट मिलें। वे 64 फीसदी अतिरिक्त मुआवजा और नए जमीन अधिग्रहण कानून के फायदे भी चाहते हैं। गांव की आबादी की जमीन और पुश्तैनी मकानों से जुड़े मामले जल्दी निपटाने की मांग भी है।",
+    "किसानों का कहना है कि पिछली बैठक में अफसरों ने एक हफ्ते में कार्रवाई और प्राधिकरण के सीईओ से अलग बातचीत का भरोसा दिया था, लेकिन कुछ ठोस नहीं हुआ। उन्होंने कहा है कि मांगें पूरी होने तक आंदोलन चलता रहेगा। इन मांगों को लेकर इसी महीने एक और किसान संगठन ने भी यहां महापंचायत की थी।"
+   ]
+  },
+  "en": {
+   "headline": "Farmers protest at Noida Authority, more than 70 detained",
+   "summary": "Farmers from 81 villages had come to lock the office gate, and there was a scuffle with police.",
+   "body": [
+    "Farmers from 81 villages protested on Monday at the Noida Authority's main office in Sector 96. They tried to put a lock on the main gate. When police stopped them there was pushing on both sides, and more than 70 people were then detained.",
+    "Those detained include Bharatiya Kisan Parishad president Sukhbir Khalifa and farmer leader Rupesh Verma. More than 20 are reported to be women. All were taken to the police lines in buses. One woman is reported to have fainted during the scuffle.",
+    "The farmers had announced the lockout in advance, so about 200 police personnel were posted there. Barricades had been put up around the office.",
+    "Their main demand is that those whose land was acquired should be given 10 per cent developed plots. They also want 64 per cent additional compensation and the benefits of the new land acquisition law. Another demand is the quick settlement of cases over village residential land and ancestral homes.",
+    "The farmers say officials had promised action within a week at an earlier meeting, along with separate talks with the Authority's chief executive, but that nothing concrete followed. They have said the agitation will go on until the demands are met. Another farmers' union held a large gathering here over similar demands earlier this month."
+   ]
+  },
+  "district": "Gautam Buddh Nagar",
+  "division": "Meerut",
+  "category": "Farming",
+  "importance": 4,
+  "photo": {
+   "url": "https://royalbulletin.in/media-webp/2026-12/tmpteobxp2r.webp",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Royal Bulletin: Noida farmers protest",
+    "url": "https://royalbulletin.in/delhi-ncr/noida/noida-farmers-protest-over-70-detained-including-sukhbir-khalifa-during-lockout-attempt-at-sector-96-office/article-275206"
+   },
+   {
+    "name": "State Mirror: farmers of 81 villages protest",
+    "url": "https://www.statemirror.com/state/uttar-pradesh/noida-authority-81-villages-farmer-protest-police-180210"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.889Z",
+  "id": "farmers-protest-at-noida-authority-more-than-70-detained-abcf94"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "यूपी के 99 आईएएस अफसरों को प्रमोशन, लखनऊ के डीएम भी बने सचिव",
+   "summary": "आदेश एक जनवरी 2027 से लागू होगा, 2011 बैच के 21 अफसर सचिव स्तर पर पहुंचे।",
+   "body": [
+    "उत्तर प्रदेश सरकार ने नए साल से पहले 99 आईएएस अफसरों को प्रमोशन दिया है। नियुक्ति विभाग ने सोमवार को इसका आदेश जारी किया। नया पद और वेतनमान एक जनवरी 2027 से लागू होगा।",
+    "2011 बैच के 21 अफसर विशेष सचिव से सचिव स्तर पर पहुंचे हैं। इनमें लखनऊ के जिलाधिकारी विशाख जी, प्रयागराज के जिलाधिकारी मनीष कुमार वर्मा और गोरखपुर के जिलाधिकारी दीपक मीणा शामिल हैं। पुलकित खरे, नवनीत चहल, अमित किशोर, कुणाल सिल्कू और श्रुति के नाम भी सूची में हैं। इस स्तर के लिए 16 साल की सेवा जरूरी होती है।",
+    "2002 बैच के पांच अफसर प्रमुख सचिव बने हैं। इनमें गौरी शंकर प्रियदर्शी और संजय कुमार हैं। पंकज कुमार, डॉ. सेंथिल पांडियन सी और मनीषा त्रिघाटिया को भी प्रमोशन मिला है, जो अभी केंद्र सरकार में तैनात हैं। इसी बैच के अफसर समीर का प्रमोशन फिलहाल रोक दिया गया है।",
+    "2014 बैच के 54 अफसरों को चयन वेतनमान मिला है। इनमें नेहा जैन, मेधा रूपम, रविरंजन और कृतिका ज्योत्स्ना जैसे नाम हैं। 2012 बैच के रण विजय यादव को भी यही लाभ दिया गया है। 2023 बैच के 19 अफसरों को वरिष्ठ समयमान वेतनमान मिला है।",
+    "जिन जिलाधिकारियों को सचिव स्तर मिला है, उनकी नई तैनाती के बारे में अभी कोई जानकारी नहीं दी गई है। जब तक नया आदेश नहीं आता, जिलों में कामकाज पहले की तरह चलता रहेगा।"
+   ]
+  },
+  "en": {
+   "headline": "UP promotes 99 IAS officers, Lucknow DM among 21 new secretaries",
+   "summary": "The order takes effect on January 1, 2027, with 21 officers of the 2011 batch rising to secretary rank.",
+   "body": [
+    "The Uttar Pradesh government has promoted 99 IAS officers ahead of the New Year. The appointment department issued the order on Monday. The new ranks and pay scales will apply from January 1, 2027.",
+    "Twenty-one officers of the 2011 batch have moved from special secretary to secretary rank. They include Lucknow District Magistrate Vishakh G., Prayagraj District Magistrate Manish Kumar Verma and Gorakhpur District Magistrate Deepak Meena. Pulkit Khare, Navneet Chahal, Amit Kishor, Kunal Silku and Shruti are also on the list. This rank requires 16 years of service.",
+    "Five officers of the 2002 batch have become principal secretaries. Among them are Gauri Shankar Priyadarshi and Sanjay Kumar. Pankaj Kumar, Dr Senthil Pandian C. and Manisha Trighatiya, who are now posted with the central government, have been promoted too. The promotion of Sameer, an officer of the same batch, has been put on hold for now.",
+    "Fifty-four officers of the 2014 batch have been given the selection grade. They include Neha Jain, Medha Rupam, Ravi Ranjan and Kritika Jyotsna. Ran Vijay Yadav of the 2012 batch has received the same benefit. Nineteen officers of the 2023 batch have been given the senior time scale.",
+    "Nothing has been said so far about new postings for the district magistrates who are now at secretary rank. Work in their districts will carry on as before until any fresh order is issued."
+   ]
+  },
+  "district": "Uttar Pradesh",
+  "division": "State",
+  "category": "Civic",
+  "importance": 3,
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2024/06/26/parana-pashana-ka-lkara-yaga-kabnata-ka-fasal_6bc947012829dc5b0e4d2d9a9f0bcadc.jpeg",
+   "credit": "प्रतीकात्मक तस्वीर / Representative photo",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Amar Ujala: 99 IAS officers promoted",
+    "url": "https://www.amarujala.com/lucknow/up-99-ias-officers-in-the-state-have-been-promoted-21-including-vishakh-g-and-pulkit-khare-have-been-app-2026-12-28"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.886Z",
+  "id": "up-promotes-99-ias-officers-lucknow-dm-among-21-64acd0"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "यूपी की 76 सीटों पर दूसरे राज्यों के वोटर, सपा ने की जांच की मांग",
+   "summary": "पार्टी ने मुख्य निर्वाचन अधिकारी को ज्ञापन देकर दो जगह दर्ज नामों के उदाहरण भी सौंपे।",
+   "body": [
+    "समाजवादी पार्टी ने आरोप लगाया है कि उत्तर प्रदेश की 76 विधानसभा सीटों की वोटर लिस्ट में दूसरे राज्यों के लोगों के नाम भी दर्ज हैं। पार्टी ने सोमवार को राज्य के मुख्य निर्वाचन अधिकारी को ज्ञापन दिया और तुरंत जांच की मांग की।",
+    "ज्ञापन में यूपी से लगे नौ राज्यों का जिक्र है। इनमें बिहार, उत्तराखंड, हिमाचल प्रदेश, दिल्ली, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, हरियाणा और झारखंड शामिल हैं। सपा का दावा है कि बिहार की 20 विधानसभा सीटों के वोटरों के नाम यूपी की 19 सीटों पर भी दर्ज हैं।",
+    "पार्टी ने कुछ उदाहरण भी दिए हैं। उसके मुताबिक कुछ लोगों के नाम बिहार के ब्रह्मपुर के साथ बलिया जिले की सीटों पर भी मिले। इसी तरह मध्य प्रदेश के भिंड के साथ इटावा और भरथना में, और राजस्थान के भरतपुर के साथ मथुरा के बलदेव और गोवर्धन में नाम होने का दावा किया गया है। सपा का कहना है कि दोनों जगह वोटर कार्ड के नंबर अलग हैं।",
+    "पार्टी चाहती है कि हर विधानसभा सीट पर मिलान हो, ऐसे नाम हटाए जाएं और गलत जानकारी देने वालों पर कानून के तहत कार्रवाई हो। अखिलेश यादव की ओर से यह ज्ञापन प्रदेश सचिव केके श्रीवास्तव और दूसरे नेताओं ने सौंपा।",
+    "ये आरोप सपा के हैं और इनकी जांच होनी बाकी है। उधर, चुनाव कार्यालय भी दो जगह दर्ज नामों की जांच करा रहा है। खबरों के मुताबिक, उसने 30 सीमावर्ती जिलों को निर्देश दिए हैं और आठ पड़ोसी राज्यों से मदद मांगी है। एक व्यक्ति का नाम सिर्फ एक जगह की वोटर लिस्ट में हो सकता है।"
+   ]
+  },
+  "en": {
+   "headline": "SP says voters from other states are on rolls in 76 UP seats",
+   "summary": "The party gave the Chief Electoral Officer a memorandum with examples of names it says appear in two places.",
+   "body": [
+    "The Samajwadi Party has alleged that people from other states are on the voter lists of 76 assembly seats in Uttar Pradesh. It gave a memorandum to the state's Chief Electoral Officer on Monday and asked for an immediate inquiry.",
+    "The memorandum refers to nine states around UP: Bihar, Uttarakhand, Himachal Pradesh, Delhi, Rajasthan, Madhya Pradesh, Chhattisgarh, Haryana and Jharkhand. The party claims that voters from 20 assembly seats in Bihar are also registered in 19 seats in UP.",
+    "It has given some examples. It says certain names listed in Brahmpur in Bihar were also found in seats in Ballia district. It makes similar claims about names in Bhind in Madhya Pradesh and in Etawah and Bharthana, and about names in Bharatpur in Rajasthan and in Baldev and Goverdhan in Mathura. The party says the voter card numbers differ in the two places.",
+    "The SP wants the lists checked in every assembly seat, such names removed, and legal action against those who gave false information. State secretary K.K. Srivastava and other leaders submitted the memorandum on behalf of party chief Akhilesh Yadav.",
+    "These are the party's allegations and have yet to be verified. The election office is itself checking for names registered in two places. According to reports, it has issued instructions to 30 border districts and sought help from eight neighbouring states. A person's name can be on the voter list in only one place."
+   ]
+  },
+  "district": "Uttar Pradesh",
+  "division": "State",
+  "category": "Politics",
+  "importance": 4,
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/28/akhalsha-yathava-ka-aarapa_eaa070589c54b655594989cf9700697b.jpeg",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Amar Ujala: Akhilesh on voters from other states",
+    "url": "https://www.amarujala.com/lucknow/up-akhilesh-makes-a-major-allegation-people-from-other-states-have-become-voters-in-76-assembly-constituencie-2026-12-28"
+   },
+   {
+    "name": "Prabhat Khabar: check on voters registered in two states",
+    "url": "https://www.prabhatkhabar.com/state/uttar-pradesh/up-election-commission-to-verify-voters-registered-in-two-states"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.882Z",
+  "id": "sp-says-voters-from-other-states-are-on-rolls-b58937"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "यूपी में बारिश के बाद घने कोहरे का खतरा, 24 जिलों में रेड अलर्ट",
+   "summary": "सोमवार को सबसे ज्यादा 10 मिलीमीटर बारिश हाथरस में हुई, बुधवार से कोहरा बढ़ेगा और पारा गिरेगा।",
+   "body": [
+    "उत्तर प्रदेश के कई जिलों में सोमवार को हल्की से मध्यम बारिश हुई और ठंड बढ़ गई। अब मौसम विभाग ने बहुत घने कोहरे की चेतावनी दी है। अगले दो दिन के लिए 24 जिलों में रेड अलर्ट बताया गया है।",
+    "इन जिलों में सहारनपुर, मुजफ्फरनगर, मेरठ, गाजियाबाद, हापुड़, गौतमबुद्ध नगर, बुलंदशहर, बिजनौर, अमरोहा, मुरादाबाद, रामपुर, बरेली, पीलीभीत, शाहजहांपुर, संभल और बदायूं शामिल हैं। लखीमपुर खीरी, बहराइच, गोरखपुर, देवरिया, कुशीनगर, आजमगढ़, मऊ और अंबेडकर नगर भी सूची में हैं। बलिया, सीतापुर, हरदोई और अलीगढ़ समेत दस जिलों में ऑरेंज अलर्ट है।",
+    "सोमवार को सबसे ज्यादा 10 मिलीमीटर बारिश हाथरस में दर्ज की गई। लखनऊ में हल्की बूंदाबांदी हुई। राजधानी में दिन का तापमान 24 डिग्री और रात का 15.2 डिग्री सेल्सियस रहा।",
+    "वरिष्ठ मौसम वैज्ञानिक अतुल कुमार ने बताया कि मंगलवार को भी प्रदेश में कहीं-कहीं हल्की बूंदाबांदी हो सकती है। इसकी वजह अफगानिस्तान और पाकिस्तान के ऊपर बना पश्चिमी विक्षोभ है। बुधवार से कोहरा शुरू होगा और तापमान गिरेगा।",
+    "खबरों के मुताबिक, वाराणसी प्रशासन ने 30 और 31 दिसंबर को स्कूल बंद रखने का फैसला किया है। अभिभावक अपने स्कूल से इसकी पुष्टि कर लें। कोहरे में गाड़ी धीरे चलाएं, फॉग लाइट जलाएं और आगे वाली गाड़ी से दूरी रखें। ट्रेन या उड़ान पकड़ने से पहले उसका समय जरूर जांच लें।"
+   ]
+  },
+  "en": {
+   "headline": "Dense fog threat in UP after rain, red alert in 24 districts",
+   "summary": "Hathras had the most rain on Monday at 10 mm, and fog will thicken from Wednesday as temperatures fall.",
+   "body": [
+    "Light to moderate rain fell in many districts of Uttar Pradesh on Monday and made it colder. The weather department has now warned of very dense fog, with a red alert reported for 24 districts over the next two days.",
+    "The districts include Saharanpur, Muzaffarnagar, Meerut, Ghaziabad, Hapur, Gautam Buddh Nagar, Bulandshahr, Bijnor, Amroha, Moradabad, Rampur, Bareilly, Pilibhit, Shahjahanpur, Sambhal and Budaun. Lakhimpur Kheri, Bahraich, Gorakhpur, Deoria, Kushinagar, Azamgarh, Mau and Ambedkar Nagar are also on the list. Ten districts, among them Ballia, Sitapur, Hardoi and Aligarh, are under an orange alert.",
+    "Hathras recorded the highest rainfall on Monday, 10 mm. Lucknow had a light drizzle. The capital's maximum temperature was 24 degrees Celsius and the minimum 15.2 degrees.",
+    "Senior weather scientist Atul Kumar said light drizzle was possible in places on Tuesday as well. The cause is a western disturbance over Afghanistan and Pakistan. Fog will set in from Wednesday and temperatures will drop.",
+    "According to reports, the Varanasi administration has decided to keep schools closed on December 30 and 31. Parents should confirm this with their school. Drive slowly in fog, use fog lights and keep your distance from the vehicle ahead. Check the timing of your train or flight before leaving home."
+   ]
+  },
+  "district": "Uttar Pradesh",
+  "division": "State",
+  "category": "Weather",
+  "importance": 4,
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/11/12/yapa-ka-masama-ma-haga-bthalva_a9aa966838091754f0b86aa8d7f91c9c.jpeg",
+   "credit": "प्रतीकात्मक तस्वीर / Representative photo",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Amar Ujala: rain lowers temperature",
+    "url": "https://www.amarujala.com/lucknow/up-mercury-drops-following-rainfall-in-several-districts-meteorological-department-issues-a-warning-for-tu-2026-12-28"
+   },
+   {
+    "name": "Gulistan News: red alert in 24 districts",
+    "url": "https://gulistannewstv.com/rain-hits-western-up-drizzle-in-lucknow-imd-issues-red-alert-for-very-dense-fog-in-24-districts/"
+   },
+   {
+    "name": "Udaipur Kiran: UP weather December 29",
+    "url": "https://udaipurkiran.com/up-weather-december-29-2026-red-alert-12-districts-varanasi-schools-closed/"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.879Z",
+  "id": "dense-fog-threat-in-up-after-rain-red-alert-de93a7"
+ },
+ {
+  "section": "up",
+  "positive": false,
+  "hi": {
+   "headline": "यूपी के सभी राशन कार्ड परिवारों को मिलेगा मुफ्त इलाज, डाटा जुटाना शुरू",
+   "summary": "करीब 2.04 करोड़ नए परिवार जुड़ेंगे, सरकार का अनुमान है कि 90 फीसदी से ज्यादा आबादी दायरे में आ जाएगी।",
+   "body": [
+    "उत्तर प्रदेश में अब राशन कार्ड वाले उन परिवारों को भी मुफ्त इलाज मिलेगा, जो अभी किसी सरकारी स्वास्थ्य योजना में नहीं हैं। सरकार ने इसकी तैयारी शुरू कर दी है। खाद्य विभाग से राशन कार्ड परिवारों का डाटा लिया जा रहा है।",
+    "खाद्य विभाग ने करीब 4.46 करोड़ परिवारों की जानकारी दी है। इनमें से लगभग 2.42 करोड़ परिवारों को पहले से लाभ मिल रहा है। बाकी करीब 2.04 करोड़ परिवार अब जोड़े जाएंगे। सरकार का कहना है कि इसके बाद राज्य की 90 फीसदी से ज्यादा आबादी के पास सरकारी स्वास्थ्य सुरक्षा होगी।",
+    "उप मुख्यमंत्री ब्रजेश पाठक ने बताया कि छूटे हुए परिवारों को मुख्यमंत्री जन आरोग्य अभियान के तहत जोड़ा जा रहा है। अंत्योदय राशन कार्ड वाले परिवार पहले ही इस अभियान में शामिल हैं। विस्तार पर करीब 10 हजार करोड़ रुपये खर्च होने का अनुमान है। यह पूरा खर्च राज्य सरकार उठाएगी।",
+    "योजना चलाने वाली एजेंसी की मुख्य कार्यपालक अधिकारी अर्चना वर्मा के मुताबिक, शुरू में पात्र परिवार सामाजिक, आर्थिक और जाति जनगणना के आंकड़ों से चुने गए थे। उनमें गड़बड़ियां थीं और कई जरूरतमंद परिवार छूट गए थे। इसलिए जिन परिवारों का पता नहीं चला, उनकी जगह छह या उससे ज्यादा सदस्यों वाले राशन कार्ड परिवार जोड़े गए।",
+    "मुख्यमंत्री योगी आदित्यनाथ ने रविवार को बाराबंकी में छह सदस्यों वाली शर्त हटाने की घोषणा की थी। नए परिवारों के कार्ड किस तारीख से बनेंगे, यह अभी साफ नहीं है। तब तक परिवार अपने राशन कार्ड में सभी सदस्यों के नाम और आधार की जानकारी जांच लें।"
+   ]
+  },
+  "en": {
+   "headline": "All ration card families in UP to get free treatment, data collection begins",
+   "summary": "About 2.04 crore more families will be added, and the government says over 90% of the population will then be covered.",
+   "body": [
+    "Ration card families in Uttar Pradesh who are not covered by any government health scheme will now get free treatment too. The state has begun preparations and is collecting data on ration card holders from the food department.",
+    "The department has shared details of about 4.46 crore families. Around 2.42 crore of them already receive the benefit, and the remaining 2.04 crore or so will now be added. The government says more than 90 per cent of the state's population will then have public health cover.",
+    "Deputy Chief Minister Brajesh Pathak said the families left out so far were being brought under the Mukhyamantri Jan Arogya Abhiyan. Families with Antyodaya ration cards are already part of it. The expansion is estimated to cost about Rs 10,000 crore, all of which the state government will pay.",
+    "Archana Verma, chief executive of the agency that runs the scheme, said eligible families were first picked from the socio-economic and caste census. That data had errors, and many needy families were missed. Families who could not be traced were therefore replaced by ration card families with six or more members.",
+    "Chief Minister Yogi Adityanath had announced in Barabanki on Sunday that the six-member condition would go. It is not yet clear from what date cards will be made for the new families. Until then, families should check that the names and Aadhaar details of all members are correct on their ration cards."
+   ]
+  },
+  "district": "Uttar Pradesh",
+  "division": "State",
+  "category": "Health",
+  "importance": 5,
+  "photo": {
+   "url": "https://staticimg.amarujala.com/assets/images/2026/12/28/rashanakarada-thharaka-ka-bugdha-tahafa_6cd4964172473bb22dd36a6c7d083ff2.jpeg",
+   "credit": "",
+   "caption": ""
+  },
+  "sources": [
+   {
+    "name": "Amar Ujala: Ayushman benefits for ration card holders",
+    "url": "https://www.amarujala.com/lucknow/up-preparations-underway-to-extend-ayushman-benefits-to-ration-card-holders-data-to-be-sourced-from-the-food-2026-12-28"
+   },
+   {
+    "name": "Navbharat Live: ration card free treatment",
+    "url": "https://navbharatlive.com/uttar-pradesh/ration-card-holder-free-treatment-scheme-families-uttar-pradesh-yogi-npp09"
+   }
+  ],
+  "time": "2026-12-28T18:04:50.872Z",
+  "id": "all-ration-card-families-in-up-to-get-free-c2d1fb"
+ },
+ {
+  "section": "national",
+  "positive": false,
+  "hi": {
    "headline": "शुरुआती गिरावट से संभला शेयर बाजार, सेंसेक्स 340 अंक चढ़कर बंद",
    "summary": "बैंक, आईटी और रियल्टी शेयरों में खरीदारी से निफ्टी 25,390 के ऊपर पहुंचा, छोटी कंपनियों के शेयर गिरे।",
    "body": [
